@@ -373,13 +373,13 @@
        "q": "Bread & Butter Breakfast Brunch Pędzichów 23 Kraków"
       },
       {
-       "n": "Café Camelot, Św. Tomasza 17",
-       "s": "candle-lit café tucked into a side street, with the Loch Camelot cabaret cellar below",
+       "n": "Gossip Cafe, Św. Jana 30",
+       "s": "homemade sweet and savoury breakfasts all day from 08:00 and good coffee; popular, so expect a wait",
        "ll": [
-        50.0627,
-        19.9386
+        50.06466,
+        19.9394
        ],
-       "q": "Cafe Camelot Świętego Tomasza 17 Kraków"
+       "q": "Gossip Cafe Świętego Jana 30 Kraków"
       },
       {
        "n": "Milkbar Tomasza, Św. Tomasza 24",
@@ -770,7 +770,7 @@
      "t": "21:30",
      "k": "bar",
      "name": "Bar and club night",
-     "d": "Black Gallery is on the same street as Moaburger; the two clubs are 5 minutes away. Check the clubs' programme and entry fee on their pages.",
+     "d": "Black Gallery and Wódka are on the same street as Moaburger, a minute apart; Prozak 2.0 is 5 minutes away. Start with vodka shots, then go on. Check Prozak's programme and entry fee on its page.",
      "opts": [
       {
        "n": "Black Gallery, Mikołajska 24",
@@ -782,6 +782,15 @@
        "q": "Black Gallery Mikołajska 24 Kraków"
       },
       {
+       "n": "Wódka Cafe Bar, Mikołajska 5",
+       "s": "tiny vodka bar with about a hundred flavoured vodkas, from fig and wild rose to salted caramel; order a tasting flight of shots",
+       "ll": [
+        50.06127,
+        19.94152
+       ],
+       "q": "Wódka Cafe Bar Mikołajska 5 Kraków"
+      },
+      {
        "n": "Prozak 2.0, Plac Dominikański 6",
        "s": "electronic club in a cellar labyrinth",
        "ll": [
@@ -789,15 +798,6 @@
         19.9389
        ],
        "q": "Prozak 2.0 Plac Dominikański 6 Kraków"
-      },
-      {
-       "n": "Frantic, Szewska 5",
-       "s": "big cellar club with two dance floors",
-       "ll": [
-        50.0618,
-        19.9352
-       ],
-       "q": "Frantic Club Szewska 5 Kraków"
       }
      ],
      "go": {
