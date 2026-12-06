@@ -116,7 +116,7 @@
    "id": "d1",
    "n": "Mon 28 Dec",
    "title": "Land, check in and a first evening",
-   "theme": "The flight lands at 12:20. A ride across the city to the hotel, then straight into the Old Town for a late lunch, the Planty at dusk, the Christmas market, dinner and one drink.",
+   "theme": "The flight lands at 12:20. A ride across the city to the hotel, then tram 12 to the Florian Gate, a late lunch, the Planty at dusk, the Christmas market and a game at Pixel Planet. Dinner on the square and cocktails at TAG.",
    "stops": [
     {
      "t": "12:20",
@@ -148,10 +148,39 @@
     },
     {
      "t": "14:15",
+     "k": "landmark",
+     "name": "The Barbican and the Florian Gate",
+     "d": "Two minutes from the Basztowa LOT stop: the round brick Barbican and the Florian Gate, the only one of the eight medieval city gates still standing. Walk through it onto Floriańska, the start of the Royal Route to the Main Square; painters sell their work along the old wall beside the gate. The walk along the walls is seasonal and usually closed in winter. Right by the stop, Chimney Cake Bakery (Basztowa 26A) sells kürtőskalács, a warm pastry baked on a spit, to eat on the way.",
+     "ll": [
+      50.06485,
+      19.94135
+     ],
+     "q": "Brama Floriańska Kraków"
+    },
+    {
+     "t": "14:30",
      "k": "eat",
-     "name": "Late lunch at the Old Town's north edge",
-     "d": "All three are a few minutes from the Basztowa LOT stop.",
+     "name": "Late lunch in the Old Town",
+     "d": "All three are 5 to 10 minutes from the gate.",
      "opts": [
+      {
+       "n": "Pizzatopia, Szewska 22",
+       "s": "build-your-own pizza baked in a few minutes; quick, cheap and easy for seven",
+       "ll": [
+        50.06284,
+        19.93385
+       ],
+       "q": "Pizzatopia Szewska 22 Kraków"
+      },
+      {
+       "n": "Mr Pancake, Krupnicza 21A",
+       "s": "thick American pancakes with sweet and savoury toppings; one listing says it opens at 11:00, so check",
+       "ll": [
+        50.06385,
+        19.92838
+       ],
+       "q": "Mr Pancake Krupnicza 21A Kraków"
+      },
       {
        "n": "Przypiecek, Sławkowska 32",
        "s": "pierogi bar open around the clock, quick and cheap",
@@ -160,29 +189,11 @@
         19.9395
        ],
        "q": "Przypiecek Sławkowska 32 Kraków"
-      },
-      {
-       "n": "Milkbar Tomasza, Św. Tomasza 24",
-       "s": "all-day breakfasts, a modern take on the milk bar",
-       "ll": [
-        50.0634,
-        19.9408
-       ],
-       "q": "Milkbar Tomasza Kraków"
-      },
-      {
-       "n": "Café Camelot, Św. Tomasza 17",
-       "s": "candle-lit café tucked into a side street, with the Loch Camelot cabaret cellar below",
-       "ll": [
-        50.0627,
-        19.9386
-       ],
-       "q": "Cafe Camelot Świętego Tomasza 17 Kraków"
       }
      ]
     },
     {
-     "t": "15:15",
+     "t": "15:30",
      "k": "walk",
      "name": "Planty park and the Collegium Maius courtyard",
      "d": "Walk through the Planty, the green ring around the Old Town, to the Gothic courtyard of the oldest university building (Jagiellońska 15), just as the light goes (sunset around 15:40). The courtyard is free; if the gate is shut, look through it and carry on.",
@@ -213,19 +224,39 @@
      "q": "Rynek Główny Kraków Christmas market"
     },
     {
-     "t": "18:30",
+     "t": "17:15",
+     "k": "play",
+     "name": "Pixel Planet",
+     "d": "An interactive game venue on the Main Square (Rynek Główny 30), good fun for a group of seven and the same whatever the weather; plan about 1.5 hours. Book a slot ahead and check the opening hours, which we could not confirm.",
+     "ll": [
+      50.06208,
+      19.93577
+     ],
+     "q": "Pixel Planet Rynek Główny 30 Kraków"
+    },
+    {
+     "t": "19:00",
      "k": "eat",
-     "name": "Dinner off the square",
-     "d": "Book a table for seven; December evenings fill up. An early dinner after the early flight.",
+     "name": "Dinner on the square",
+     "d": "All three are on or just off the Main Square. Book a table for seven; December evenings fill up.",
      "opts": [
       {
-       "n": "Chimera, Św. Anny 3",
-       "s": "Polish dishes in a brick cellar, plus a cheap salad bar upstairs",
+       "n": "Hard Rock Cafe, Plac Mariacki 9",
+       "s": "burgers, ribs and steaks among rock memorabilia, right by St Mary's; one listing says open until midnight, 01:00 at weekends",
        "ll": [
-        50.0613,
-        19.9345
+        50.06133,
+        19.93901
        ],
-       "q": "Chimera Restauracja Św. Anny 3 Kraków"
+       "q": "Hard Rock Cafe Plac Mariacki 9 Kraków"
+      },
+      {
+       "n": "Moo Moo Steak & Wine, Sienna 9",
+       "s": "steakhouse with a wine list, a few steps from the square; book for seven",
+       "ll": [
+        50.06061,
+        19.94034
+       ],
+       "q": "Moo Moo Steak & Wine Sienna 9 Kraków"
       },
       {
        "n": "Morskie Oko, Plac Szczepański 8",
@@ -235,41 +266,32 @@
         19.9353
        ],
        "q": "Morskie Oko restauracja Plac Szczepański 8 Kraków"
-      },
-      {
-       "n": "Gospoda Koko, Gołębia 8",
-       "s": "cheap Polish home cooking, soup and pierogi, students' favourite",
-       "ll": [
-        50.0607,
-        19.9357
-       ],
-       "q": "Gospoda Koko Gołębia 8 Kraków"
       }
      ]
     },
     {
-     "t": "20:30",
+     "t": "21:00",
      "k": "bar",
-     "name": "One drink, then back to the hotel",
-     "d": "All three are a few minutes from the square.",
+     "name": "Cocktails, then back to the hotel",
+     "d": "Three bars within 5 minutes of the square.",
      "opts": [
       {
-       "n": "Pauza In Garden, Rajska 12",
-       "s": "bar and small club with a hidden courtyard, DJs at weekends; 5 minutes from the square",
+       "n": "TAG, Podwale 7",
+       "s": "one of the World's 50 Best Bars and called the best bar in Poland: classic cocktails with a twist in a gallery-like room. Small, so book for seven (tagcocktails.com); smart casual; tram 12 stops outside",
        "ll": [
-        50.0641,
-        19.9303
+        50.06339,
+        19.9324
        ],
-       "q": "Pauza In Garden Rajska 12 Kraków"
+       "q": "TAG cocktail bar Podwale 7 Kraków"
       },
       {
-       "n": "Weźże Krafta, Dolnych Młynów 10",
-       "s": "craft beer bar in the Tytano complex, a former tobacco factory, 15 minutes' walk west of the square",
+       "n": "Kolba Resto-bar, Wiślna 5",
+       "s": "small bar set up like a chemistry lab, drinks in lab glassware; deep in the courtyard of the building. Only one listing gives the address, so check it",
        "ll": [
-        50.0655,
-        19.9282
+        50.06099,
+        19.93481
        ],
-       "q": "Weźże Krafta Dolnych Młynów 10 Kraków"
+       "q": "Kolba Resto-bar Wiślna 5 Kraków"
       },
       {
        "n": "Piwnica pod Baranami, Rynek Główny 27",
@@ -282,14 +304,14 @@
       }
      ],
      "go": {
-      "m": "taxi",
-      "by": "Two Bolt or Uber cars to the hotel",
-      "time": "about 15 min",
-      "d": "From the Old Town, about 4–5 km. Before about 23:00 tram 12 from Basztowa LOT to Park Wodny also works, about 20 minutes."
+      "m": "tram",
+      "by": "Tram 12 from Podwale or Basztowa to Park Wodny",
+      "time": "about 20–25 min",
+      "d": "Tram 12 runs along Podwale, right outside TAG. After about 23:00, two Bolt or Uber cars, about 15 minutes."
      }
     },
     {
-     "t": "22:00",
+     "t": "22:45",
      "k": "home",
      "name": "Back to the hotel",
      "d": "Early night after the flight.",
@@ -304,8 +326,8 @@
   {
    "id": "d2",
    "n": "Tue 29 Dec",
-   "title": "Wawel, Kazimierz and a sunset on Krakus Mound",
-   "theme": "Tram 12 into town, a local market, the quiet streets up to Wawel Hill, lunch in Kazimierz, then over the footbridge to Podgórze for sunset from the oldest mound in the city. Dinner and bars in Kazimierz, a taxi back.",
+   "title": "Wawel Castle, Kazimierz and a sunset on Krakus Mound",
+   "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy in Kazimierz, over the footbridge for sunset from the oldest mound in the city, steak at Moo Moo and the Kazimierz bars.",
    "stops": [
     {
      "t": "08:45",
@@ -336,11 +358,20 @@
      "q": "Stary Kleparz Rynek Kleparski Kraków"
     },
     {
-     "t": "09:45",
+     "t": "09:30",
      "k": "eat",
      "name": "Breakfast in the Old Town",
-     "d": "Three places on the way south.",
+     "d": "Bread & Butter is 3 minutes from the market; the other two are on the way south.",
      "opts": [
+      {
+       "n": "Bread & Butter, Pędzichów 23",
+       "s": "breakfast and brunch: Turkish eggs, shakshuka and avocado toast on sourdough; expect a queue",
+       "ll": [
+        50.07109,
+        19.93917
+       ],
+       "q": "Bread & Butter Breakfast Brunch Pędzichów 23 Kraków"
+      },
       {
        "n": "Café Camelot, Św. Tomasza 17",
        "s": "candle-lit café tucked into a side street, with the Loch Camelot cabaret cellar below",
@@ -358,36 +389,23 @@
         19.9408
        ],
        "q": "Milkbar Tomasza Kraków"
-      },
-      {
-       "n": "Nowa Prowincja, Bracka 3",
-       "s": "old bohemian café, hot chocolate and cake",
-       "ll": [
-        50.0603,
-        19.9372
-       ],
-       "q": "Nowa Prowincja Bracka 3 Kraków"
       }
      ]
     },
     {
      "t": "10:45",
      "k": "palace",
-     "name": "Wawel Hill, then the river path to Skałka",
-     "d": "On the way, step into St Francis Basilica (free) for Stanisław Wyspiański's stained-glass window 'God the Father', then walk down Kanonicza, the quietest and oldest street in the Old Town, up to Wawel. The castle courtyards and the hill are free; the cathedral, state rooms and Dragon's Den are paid, and on 1 January many of them may be closed, so today is the day. Leave by the path down to the Vistula and walk along the river to Skałka, a Pauline church on a rock with a crypt where Polish poets and painters are buried. Few tourists get this far.",
+     "name": "Wawel Castle",
+     "d": "Walk the Royal Route down Grodzka; Chimney Cake Bakery at Św. Gertrudy 24 is on the way. The hill and the arcaded courtyard are free. Inside the castle, the State Rooms, Royal Private Apartments and the Treasury and Armoury each need a timed ticket: buy them ahead on the official site, bilety.wawel.krakow.pl, as the daily tickets run out. The cathedral, with the royal tombs and the climb to the Sigismund Bell, has its own ticket. Today is the day: the castle is closed on 1 January, and in winter some rooms close early, so go in the morning. Leave down the path to the Vistula and the dragon statue, then walk along the river to Kazimierz.",
      "ll": [
       50.054,
       19.9354
      ],
      "q": "Wawel Royal Castle Kraków",
      "b": {
-      "name": "Wawel Cathedral",
-      "d": "Spend the time indoors: the coronation cathedral, the royal tombs in the crypt and the climb to the Sigismund Bell. Paid; check hours on katedra-wawelska.pl.",
-      "ll": [
-       50.0545,
-       19.9351
-      ],
-      "q": "Wawel Cathedral Kraków"
+      "name": "More time inside the castle",
+      "d": "If it rains, spend longer in the castle rooms and the cathedral, then take a Bolt to Plac Nowy.",
+      "q": "Wawel Royal Castle Kraków"
      }
     },
     {
@@ -406,13 +424,13 @@
        "q": "Endzior zapiekanki Plac Nowy Kraków"
       },
       {
-       "n": "Zapiekanki Królewskie, Okrąglak, Plac Nowy",
-       "s": "another window in the same hall, the one TikTok creators feature most",
+       "n": "Pizzatopia, Plac Nowy 4",
+       "s": "build-your-own pizza on the same square, if you would rather sit down",
        "ll": [
-        50.0518,
-        19.9449
+        50.05126,
+        19.94462
        ],
-       "q": "Zapiekanki Królewskie Plac Nowy Kraków"
+       "q": "Pizzatopia Plac Nowy 4 Kraków"
       },
       {
        "n": "Cytat Café, Miodowa 23 (from the TikTok food guide)",
@@ -447,13 +465,9 @@
      ],
      "q": "Kopiec Krakusa Kraków",
      "b": {
-      "name": "MOCAK, Lipowa 4",
-      "d": "Museum of Contemporary Art in the old Schindler factory complex, 15 minutes from the bridge. Check opening hours.",
-      "ll": [
-       50.0475,
-       19.9615
-      ],
-      "q": "MOCAK Lipowa 4 Kraków"
+      "name": "A café on Plac Nowy",
+      "d": "If it rains, skip the mound and sit it out in one of the cafés around Plac Nowy until dinner.",
+      "q": "Plac Nowy Kraków"
      },
      "go": {
       "m": "walk",
@@ -468,6 +482,15 @@
      "name": "Dinner in Kazimierz",
      "d": "Book for seven.",
      "opts": [
+      {
+       "n": "Moo Moo Steak & Wine, Szeroka 3",
+       "s": "steakhouse on the main square of Kazimierz; book for seven",
+       "ll": [
+        50.05319,
+        19.94788
+       ],
+       "q": "Moo Moo Steak & Wine Szeroka 3 Kraków"
+      },
       {
        "n": "Starka, Józefa 14",
        "s": "Polish food and house-flavoured vodkas",
@@ -485,15 +508,6 @@
         19.9413
        ],
        "q": "Kuchnia u Doroty Augustiańska 4 Kraków"
-      },
-      {
-       "n": "Zakładka Food & Wine, Józefińska 2",
-       "s": "bistro across the footbridge in Podgórze",
-       "ll": [
-        50.0471,
-        19.9478
-       ],
-       "q": "Zakładka Food and Wine Józefińska 2 Kraków"
       }
      ]
     },
@@ -589,102 +603,108 @@
   {
    "id": "d3",
    "n": "Wed 30 Dec",
-   "title": "Nowa Huta, the communist model town",
-   "theme": "Nowa Huta is close to the hotel: a short tram ride east to the planned socialist-realist town of the 1950s, with a grand square, a milk bar unchanged since then and a church shaped like an ark. The big shop next to the hotel, a rest, then a club night in the Old Town.",
+   "title": "The Wieliczka Salt Mine and a shooting range",
+   "theme": "The main event: the Wieliczka Salt Mine, 3.5 km of chambers and lakes carved in salt deep underground. Lunch by the mine and the brine graduation tower, then real guns at the Cracow Shooting Academy on the way back. The big shop next to the hotel, a rest, then a bar and club night in the Old Town.",
    "stops": [
     {
-     "t": "09:00",
+     "t": "08:30",
      "k": "home",
-     "name": "Breakfast at the hotel",
-     "d": "The buffet is a paid extra (see Good to know). Leave by 09:45.",
+     "name": "Leave the hotel",
+     "d": "Have breakfast at the hotel first if you booked it (buffet from 07:00).",
      "ll": [
       50.0891,
       19.9808
      ],
      "q": "Hotel Swing Dobrego Pasterza 124 Kraków",
      "go": {
-      "m": "tram",
-      "by": "Tram 16 east towards Pleszów, to Plac Centralny im. R. Reagana",
-      "time": "about 20–25 min",
-      "d": "From the Park Wodny stop the tram runs out through Mistrzejowice and Bieńczyce into Nowa Huta, much closer than from the centre. Check the exact stop in Jakdojade. Two Bolt cars take about 15 minutes."
+      "m": "taxi",
+      "by": "Two Bolt or Uber cars to Wieliczka",
+      "time": "about 30 min",
+      "d": "About 20 km to the salt mine, south-east of the city. By public transport: tram 16 to Dworzec Główny Tunel, then the SKA1 train to Wieliczka Rynek-Kopalnia (about 25 minutes; every 30 to 60 minutes, so check the timetable), then 5 minutes on foot; about an hour in all."
      }
     },
     {
-     "t": "10:15",
-     "k": "landmark",
-     "name": "Plac Centralny and Aleja Róż",
-     "d": "The central square of the town planned in the 1950s, framed by grand socialist-realist blocks. Walk up Aleja Róż (Avenue of Roses), where a Lenin statue stood until 1989.",
+     "t": "09:15",
+     "k": "mine",
+     "name": "Wieliczka Salt Mine: the Tourist Route",
+     "d": "The main event of the day. A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours. It is 17–18 °C underground, so wear layers and good shoes. Your tour company, Discover Cracow, is at Dembowskiego 7, two minutes from the Daniłowicz Shaft where the tours go down: check the start time and meeting point on your booking. If you buy tickets yourselves, book an English tour on wieliczka-saltmine.com; the mine is open 09:00–17:00.",
      "ll": [
-      50.0722,
-      20.0378
+      49.98458,
+      20.05668
      ],
-     "q": "Plac Centralny Nowa Huta Kraków"
+     "q": "Salt Mines Tour Krakow by Discover Cracow Dembowskiego 7 Wieliczka"
     },
     {
-     "t": "10:45",
-     "k": "museum",
-     "name": "Museum of Nowa Huta",
-     "d": "Branch of the Museum of Kraków in the former Światowid cinema (Osiedle Centrum E 1): life in the communist years. Check hours on mhk.pl. Guided tours of the Cold-War shelters under the town are run by private companies; book them a day ahead.",
-     "ll": [
-      50.0723,
-      20.04
-     ],
-     "q": "Muzeum Nowej Huty Światowid Osiedle Centrum E 1 Kraków"
-    },
-    {
-     "t": "12:00",
-     "k": "church",
-     "name": "Arka Pana (Lord's Ark)",
-     "d": "Twenty minutes' walk north through the housing estates. A modernist church shaped like Noah's ark, finished in 1977 after a 20-year fight with the communist authorities. Free; be quiet during mass.",
-     "ll": [
-      50.0838,
-      20.026
-     ],
-     "q": "Arka Pana Obrońców Krzyża 1 Kraków"
-    },
-    {
-     "t": "13:00",
+     "t": "12:30",
      "k": "eat",
-     "name": "Lunch on the square",
-     "d": "Back on Plac Centralny. Milk bars are cash only.",
+     "name": "Lunch by the mine",
+     "d": "All three are at the mine.",
      "opts": [
       {
-       "n": "Bar Mleczny Centralny, Osiedle Centrum C 1",
-       "s": "milk bar on the square since the early 1950s, soup and a main for very little",
+       "n": "Karczma Halit, Daniłowicza 9",
+       "s": "Polish inn in a 17th-century building, 50 m from the mine entrance; out of season it closes early, so eat by 16:00",
        "ll": [
-        50.0728,
-        20.0383
+        49.98271,
+        20.0569
        ],
-       "q": "Bar Mleczny Centralny Nowa Huta Kraków"
+       "q": "Karczma Halit Daniłowicza 9 Wieliczka"
       },
       {
-       "n": "Restauracja Stylowa, Osiedle Centrum C 3",
-       "s": "restaurant open since 1956, with the interior to match",
+       "n": "Warzelnia Smaków, Daniłowicza 13",
+       "s": "next to the Daniłowicz Shaft; reviewers praise the big portions and the cheesecake",
        "ll": [
-        50.0733,
-        20.037
+        49.98328,
+        20.0567
        ],
-       "q": "Restauracja Stylowa Nowa Huta Kraków"
+       "q": "Warzelnia Smaków Daniłowicza 13 Wieliczka"
       },
       {
-       "n": "Good Lood, Aleja Róż",
-       "s": "Kraków's favourite ice cream, for dessert",
+       "n": "Miners' Inn (Karczma Górnicza), underground",
+       "s": "restaurant on level III of the mine, open only to visitors on the Tourist Route: eat at the end of the tour, before the lift up",
        "ll": [
-        50.0745,
-        20.0375
+        49.98304,
+        20.0557
        ],
-       "q": "Good Lood Nowa Huta Aleja Róż Kraków"
+       "q": "Karczma Górnicza Kopalnia Soli Wieliczka"
       }
+     ]
+    },
+    {
+     "t": "13:45",
+     "k": "park",
+     "name": "The brine graduation tower",
+     "d": "Five minutes from the mine: a tall wooden tower over which salt water from the mine trickles, so the air around it feels like sea air. Paid entry; open every day except 1 January; check the ticket office hours on kopalnia.pl.",
+     "ll": [
+      49.98438,
+      20.05212
      ],
+     "q": "Tężnia solankowa Wieliczka",
      "go": {
-      "m": "tram",
-      "by": "Tram 16 back towards the centre, to Park Wodny",
-      "time": "about 20–25 min",
-      "d": "The same line as this morning, the other way; check the stop in Jakdojade. Two Bolt cars take about 15 minutes."
+      "m": "taxi",
+      "by": "Two Bolt or Uber cars to the Cracow Shooting Academy",
+      "time": "about 15–20 min",
+      "d": "About 10 km back towards Kraków, in Rybitwy."
      }
     },
     {
-     "t": "14:15",
+     "t": "15:00",
+     "k": "play",
+     "name": "Cracow Shooting Academy",
+     "d": "A shooting range with real pistols, rifles and assault rifles, under an instructor; you pick a package by the number of guns and rounds. Open every day 09:00–20:00 and booking is required, so book a slot for seven. Bring passports or ID cards; most sources say the minimum age is 18. No alcohol before.",
+     "ll": [
+      50.03801,
+      20.01037
+     ],
+     "q": "Cracow Shooting Academy Jana Surzyckiego 16 Kraków",
+     "go": {
+      "m": "taxi",
+      "by": "Two Bolt or Uber cars back to the hotel",
+      "time": "about 20 min",
+      "d": "About 8 km; stop at the shopping centre next to the hotel for the big shop."
+     }
+    },
+    {
+     "t": "16:30",
      "k": "shop",
      "name": "The big shop next to the hotel",
      "d": "Shops close early on 31 December and nearly all are closed on 1 January, so buy food and drinks for New Year's Eve and New Year's Day now at a supermarket in the Krokus or Serenada shopping centre (Bora-Komorowskiego 37 and 41), a short walk from the hotel. Check their 30 December hours on Google Maps.",
@@ -695,10 +715,10 @@
      "q": "Centrum Handlowe Krokus Bora-Komorowskiego 37 Kraków"
     },
     {
-     "t": "15:15",
+     "t": "17:15",
      "k": "home",
      "name": "Rest at the hotel",
-     "d": "Put the shopping away and rest; the sun sets around 15:40.",
+     "d": "Put the shopping away and rest.",
      "ll": [
       50.0891,
       19.9808
@@ -747,11 +767,20 @@
      ]
     },
     {
-     "t": "22:00",
+     "t": "21:30",
      "k": "bar",
-     "name": "Club night",
-     "d": "Three Old Town clubs within 5 minutes of each other. Check the night's programme and entry fee on their pages.",
+     "name": "Bar and club night",
+     "d": "Black Gallery is on the same street as Moaburger; the two clubs are 5 minutes away. Check the clubs' programme and entry fee on their pages.",
      "opts": [
+      {
+       "n": "Black Gallery, Mikołajska 24",
+       "s": "cellar bar with a courtyard, rock music, open late; takes cards",
+       "ll": [
+        50.06153,
+        19.94242
+       ],
+       "q": "Black Gallery Mikołajska 24 Kraków"
+      },
       {
        "n": "Prozak 2.0, Plac Dominikański 6",
        "s": "electronic club in a cellar labyrinth",
@@ -760,15 +789,6 @@
         19.9389
        ],
        "q": "Prozak 2.0 Plac Dominikański 6 Kraków"
-      },
-      {
-       "n": "Szpitalna 1, Szpitalna 1",
-       "s": "bar and club, from indie to dance nights",
-       "ll": [
-        50.0636,
-        19.9418
-       ],
-       "q": "Szpitalna 1 Kraków"
       },
       {
        "n": "Frantic, Szewska 5",
@@ -861,8 +881,8 @@
     {
      "t": "11:30",
      "k": "walk",
-     "name": "Salwator and the Norbertine convent",
-     "d": "Walk west along the Vistula to Salwator, an old village inside the city: the fortress-like Norbertine convent on the river and the little wooden church of St Margaret on the hill.",
+     "name": "Salwator and the Vistula bank",
+     "d": "Walk west along the Vistula to Salwator, an old village inside the city, with views up and down the river and the fortress-like walls of the convent on the bank.",
      "ll": [
       50.0545,
       19.9105
@@ -880,13 +900,9 @@
      ],
      "q": "Kopiec Kościuszki Kraków",
      "b": {
-      "name": "National Museum, Al. 3 Maja 1",
-      "d": "Polish 20th-century art and design, at the east end of Błonia; tram 12 runs past it on the way back. Hours on 31 December may be shorter; check mnk.pl.",
-      "ll": [
-       50.0603,
-       19.9235
-      ],
-      "q": "Muzeum Narodowe Gmach Główny Al. 3 Maja 1 Kraków"
+      "name": "Tram 12 back from Cichy Kącik",
+      "d": "If it rains, skip the climb: walk to the Cichy Kącik loop, ride tram 12 back towards Krupnicza and warm up in a café.",
+      "q": "Cichy Kącik tram stop Kraków"
      }
     },
     {

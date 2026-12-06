@@ -93,6 +93,8 @@ The day `n` label is shown in the day bar. With more than four days, or with a `
 | `transit` | Transit | an airport, tram ride or taxi; the leg after it is ridden and not counted in the walking distance |
 | `party` | Party | a New Year's Eve or other one-night event, with three `opts` to choose from |
 | `shop` | Shop | a supermarket or shopping centre, for example the big shop before a holiday |
+| `play` | Play | a game or activity: an interactive game room, a shooting range, an escape room |
+| `mine` | Mine | a mine, cave or other underground route |
 
 New kinds can be added whenever a stop fits none of these. Add the kind to `KIND` in `assets/app.js`, add `--<kind>` and `--<kind>-bg` colours to the `:root` block in `assets/style.css` plus a `.k-<kind>` rule, add a row to this table, and bump the `?v=` and `CACHE` versions.
 
