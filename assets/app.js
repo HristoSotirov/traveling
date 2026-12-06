@@ -293,16 +293,17 @@
 
 
   // ---------- map of the whole trip ----------
-  // One schematic map per city: every place of every day as a dot, one colour per day (--day1 to --day8), no routes.
-  // All days: "Zoom to centre" switches between the whole area and the centre. One day: the map fits that day's places.
-  // Places more than 7 km from the middle of the trip (a salt mine, an airport) are left off and named in the corner.
+  // One schematic map per city: every place of every day as a dot, no routes. The area is always the whole trip
+  // (places more than 7 km from the middle, such as a salt mine or an airport, are left off and named in the corner).
+  // Colour by day (--day1 to --day8) or by category (the kind colours); a day button dims the other days, and the
+  // burger menu in the corner picks the colouring and which categories show. A tapped dot is named bottom left on the map.
   function tripMap(C) {
     var pts = [];
     (C.days || []).forEach(function (D, i) {
       D.stops.forEach(function (p) {
         if (p.k === "home" || p.k === "transit") return;   // the hotel is drawn once; flights and transfers are not places
-        if (p.opts) p.opts.forEach(function (o) { if (o.ll) pts.push({ day: i, big: false, name: o.n, t: p.t, ll: o.ll }); });
-        else if (p.ll) pts.push({ day: i, big: true, name: p.name, t: p.t, ll: p.ll });
+        if (p.opts) p.opts.forEach(function (o) { if (o.ll) pts.push({ day: i, big: false, k: p.k, name: o.n, t: p.t, ll: o.ll }); });
+        else if (p.ll) pts.push({ day: i, big: true, k: p.k, name: p.name, t: p.t, ll: p.ll });
       });
     });
     if (!pts.length) return null;
@@ -310,68 +311,102 @@
     var cla = med(pts.map(function (p) { return p.ll[0]; })), clo = med(pts.map(function (p) { return p.ll[1]; }));
     var mx = 111320 * Math.cos(C.lat * Math.PI / 180), my = 110574, W = 360, H = 300, M = 26;
     function dist(ll) { return Math.sqrt(Math.pow((ll[1] - clo) * mx, 2) + Math.pow((ll[0] - cla) * my, 2)); }
-    var hotel = C.stay && C.stay.ll ? C.stay.ll : null;
-    var sel = -1, zoomed = false;
-    var box = el("div", "mapbox tripmap"), svg = sv("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Map of all places of the trip, one colour per day" });
-    var chips = el("div", "dchips"), cap = el("div", "tmcap"), zoom = el("button", "dchip zoom", "Zoom to centre");
-    zoom.type = "button";
-    function say(strong, small, link) {
+    var hotel = C.stay && C.stay.ll && dist(C.stay.ll) <= 7000 ? C.stay.ll : null;
+    var near = pts.filter(function (p) { return dist(p.ll) <= 7000; }), far = pts.filter(function (p) { return dist(p.ll) > 7000; });
+    if (!near.length) { near = pts; far = []; }
+    var all = near.map(function (p) { return p.ll; }); if (hotel) all.push(hotel);
+    var la = all.map(function (x) { return x[0]; }), lo = all.map(function (x) { return x[1]; });
+    var laMin = Math.min.apply(0, la), laMax = Math.max.apply(0, la), loMin = Math.min.apply(0, lo), loMax = Math.max.apply(0, lo);
+    var dx = Math.max((loMax - loMin) * mx, 300), dy = Math.max((laMax - laMin) * my, 300);
+    var sc = Math.min((W - 2 * M) / dx, (H - 2 * M) / dy), ox = (W - (loMax - loMin) * mx * sc) / 2, oy = (H - (laMax - laMin) * my * sc) / 2;
+    function X(l) { return ox + (l - loMin) * mx * sc; }
+    function Y(l) { return oy + (laMax - l) * my * sc; }
+    var cats = Object.keys(KIND).filter(function (k) { return pts.some(function (p) { return p.k === k; }); }), count = {};
+    pts.forEach(function (p) { count[p.k] = (count[p.k] || 0) + 1; });
+    var sel = -1, by = "day", off = {}, picked = null, menuOpen = false;
+    var seen = {}, names = []; far.forEach(function (p) { var n = p.name.split(",")[0]; if (!seen[n]) { seen[n] = 1; names.push(n); } });
+    var offText = names.length ? "Off the map: " + names.slice(0, 2).join(", ") + (names.length > 2 ? " +" + (names.length - 2) : "") : "";
+
+    var wrap = el("section", "tm"), box = el("div", "mapbox tripmap"), mw = el("div", "mapw");
+    var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Map of all places of the trip" });
+    var lab = el("div", "tmlab"), burger = el("button", "tmburger"), menu = el("div", "tmmenu");
+    var chips = el("div", "dchips"), leg = el("div", "tmleg"), cap = el("div", "tmcap");
+    lab.hidden = true; menu.hidden = true;
+    burger.type = "button"; burger.setAttribute("aria-label", "Map options"); burger.setAttribute("aria-expanded", "false"); burger.appendChild(iconSvg("M4 7h16M4 12h16M4 17h16"));
+
+    function colorOf(p) { return by === "kind" ? kcol(p.k) : "var(--day" + (p.day % 8 + 1) + ")"; }
+    function showCap() {
       cap.replaceChildren();
-      if (strong) cap.appendChild(el("b", null, strong));
-      if (small) cap.appendChild(el("small", null, small));
-      if (link) { var a = el("a", "map", "Open day →"); a.href = link; cap.appendChild(a); }
+      if (sel < 0) { cap.appendChild(el("b", null, "All " + C.days.length + " days")); cap.appendChild(el("small", null, "Tap a day to highlight it, or a dot to see its name.")); return; }
+      var D = C.days[sel]; cap.appendChild(el("b", null, D.n + " · " + D.title));
+      var a = el("a", "map", "Open day →"); a.href = "#/" + C.id + "/" + D.id; cap.appendChild(a);
+    }
+    function showLabel() {
+      lab.replaceChildren();
+      if (!picked) { lab.hidden = true; return; }
+      var b = el("b"), d = el("i"); d.style.background = kcol(picked.k); b.appendChild(d); b.appendChild(document.createTextNode(picked.name));
+      lab.appendChild(b); lab.appendChild(el("small", null, (KIND[picked.k] || picked.k) + " · " + C.days[picked.day].n + " · " + picked.t)); lab.hidden = false;
     }
     function draw() {
-      var r = sel >= 0 ? 7000 : zoomed ? 2200 : 7000, shown = [], hidden = [];
-      pts.forEach(function (p) { if ((sel < 0 || p.day === sel)) { if (dist(p.ll) <= r) shown.push(p); else hidden.push(p); } });
-      if (!shown.length) { shown = pts.filter(function (p) { return sel < 0 || p.day === sel; }); hidden = []; }
-      var showHotel = hotel && dist(hotel) <= r, all = shown.map(function (p) { return p.ll; });
-      if (showHotel) all.push(hotel);
-      var la = all.map(function (x) { return x[0]; }), lo = all.map(function (x) { return x[1]; });
-      var laMin = Math.min.apply(0, la), laMax = Math.max.apply(0, la), loMin = Math.min.apply(0, lo), loMax = Math.max.apply(0, lo);
-      var dx = Math.max((loMax - loMin) * mx, 300), dy = Math.max((laMax - laMin) * my, 300);
-      var sc = Math.min((W - 2 * M) / dx, (H - 2 * M) / dy), ox = (W - (loMax - loMin) * mx * sc) / 2, oy = (H - (laMax - laMin) * my * sc) / 2;
-      function X(l) { return ox + (l - loMin) * mx * sc; }
-      function Y(l) { return oy + (laMax - l) * my * sc; }
       svg.replaceChildren();
       svg.appendChild(sv("rect", { width: W, height: H, fill: "var(--stone-bg)" }));
       if (C.river && C.river.length > 1) svg.appendChild(sv("polyline", { points: C.river.map(function (q) { return X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1); }).join(" "), fill: "none", stroke: "var(--water)", "stroke-width": 14, "stroke-linecap": "round", "stroke-linejoin": "round" }));
-      shown.forEach(function (p) {
-        var cx = X(p.ll[1]).toFixed(1), cy = Y(p.ll[0]).toFixed(1), col = "var(--day" + (p.day % 8 + 1) + ")";
-        svg.appendChild(sv("circle", { cx: cx, cy: cy, r: p.big ? 6 : 3.6, fill: col, stroke: "var(--card)", "stroke-width": 1.5 }));
+      near.forEach(function (p) {
+        if (off[p.k]) return;
+        var on = sel < 0 || p.day === sel, cx = X(p.ll[1]).toFixed(1), cy = Y(p.ll[0]).toFixed(1);
+        if (p === picked) svg.appendChild(sv("circle", { cx: cx, cy: cy, r: 13, fill: "none", stroke: "var(--ink)", "stroke-width": 2 }));
+        svg.appendChild(sv("circle", { cx: cx, cy: cy, r: p.big ? 6 : 3.8, fill: colorOf(p), "fill-opacity": on ? 1 : 0.12, stroke: "var(--card)", "stroke-width": 1.5, "stroke-opacity": on ? 1 : 0.2 }));
+        if (!on) return;
         var hit = sv("circle", { cx: cx, cy: cy, r: 10, fill: "transparent", style: "cursor:pointer" });
         var tt = sv("title", {}); tt.textContent = p.name; hit.appendChild(tt);
-        hit.addEventListener("click", function () { say(p.name, C.days[p.day].n + " · " + p.t); });
+        hit.addEventListener("click", function () { picked = p; setMenu(false); draw(); showLabel(); });
         svg.appendChild(hit);
       });
-      if (showHotel) {
+      if (hotel) {
         svg.appendChild(sv("rect", { x: (X(hotel[1]) - 8).toFixed(1), y: (Y(hotel[0]) - 8).toFixed(1), width: 16, height: 16, rx: 4, fill: "var(--ink)", stroke: "var(--card)", "stroke-width": 2 }));
         var ht = sv("text", { x: X(hotel[1]).toFixed(1), y: (Y(hotel[0]) + 4).toFixed(1), "text-anchor": "middle", "font-size": 11, "font-weight": 600, "font-family": "JetBrains Mono, monospace", fill: "var(--bg)" }); ht.textContent = "H"; svg.appendChild(ht);
       }
       var nt = sv("text", { x: W - 14, y: 20, "text-anchor": "end", "font-size": 11, "font-family": "JetBrains Mono, monospace", fill: "var(--muted)" }); nt.textContent = "N ↑"; svg.appendChild(nt);
-      if (hidden.length) {
-        var seen = {}, names = []; hidden.forEach(function (p) { var n = p.name.split(",")[0]; if (!seen[n]) { seen[n] = 1; names.push(n); } });
-        var off = "Off the map: " + names.slice(0, 2).join(", ") + (names.length > 2 ? " +" + (names.length - 2) : "");
-        var ot = sv("text", { x: 10, y: H - 10, "font-size": 10, "font-family": "JetBrains Mono, monospace", fill: "var(--muted)" }); ot.textContent = off.length > 52 ? off.slice(0, 51) + "…" : off; svg.appendChild(ot);
-      }
-      Array.prototype.forEach.call(chips.querySelectorAll(".day"), function (b, j) { b.setAttribute("aria-pressed", String(j === sel)); b.classList.toggle("on", j === sel); });
-      zoom.hidden = sel >= 0; zoom.textContent = zoomed ? "Whole area" : "Zoom to centre";
+      if (offText) { var ot = sv("text", { x: 10, y: 20, "font-size": 10, "font-family": "JetBrains Mono, monospace", fill: "var(--muted)" }); ot.textContent = offText.length > 40 ? offText.slice(0, 39) + "…" : offText; svg.appendChild(ot); }
+      Array.prototype.forEach.call(chips.children, function (b, j) { b.setAttribute("aria-pressed", String(j === sel)); b.classList.toggle("on", j === sel); });
+      leg.replaceChildren(); leg.hidden = by !== "kind";
+      if (by === "kind") cats.filter(function (k) { return !off[k]; }).forEach(function (k) { var s = el("span"), d = el("i"); d.style.background = kcol(k); s.appendChild(d); s.appendChild(document.createTextNode(KIND[k])); leg.appendChild(s); });
     }
+    function setMenu(open) { menuOpen = open; menu.hidden = !open; burger.setAttribute("aria-expanded", String(open)); burger.classList.toggle("on", open); }
+    function drawMenu() {
+      menu.replaceChildren();
+      menu.appendChild(el("h4", null, "Colour by"));
+      var seg = el("div", "seg");
+      [["day", "Day"], ["kind", "Category"]].forEach(function (o) {
+        var b = el("button", by === o[0] ? "on" : "", o[1]); b.type = "button"; b.setAttribute("aria-pressed", String(by === o[0]));
+        b.addEventListener("click", function () { by = o[0]; drawMenu(); draw(); }); seg.appendChild(b);
+      });
+      menu.appendChild(seg);
+      var head = el("div", "tmhead"); head.appendChild(el("h4", null, "Show"));
+      var all2 = el("button", "lnk", "All"), none = el("button", "lnk", "None"); all2.type = none.type = "button";
+      all2.addEventListener("click", function () { off = {}; drawMenu(); draw(); });
+      none.addEventListener("click", function () { cats.forEach(function (k) { off[k] = 1; }); drawMenu(); draw(); });
+      var lk = el("span"); lk.appendChild(all2); lk.appendChild(document.createTextNode(" · ")); lk.appendChild(none); head.appendChild(lk); menu.appendChild(head);
+      var cc = el("div", "cc");
+      cats.forEach(function (k) {
+        var b = el("button", "kchip" + (off[k] ? " off" : "")), d = el("i"); b.type = "button"; b.setAttribute("aria-pressed", String(!off[k]));
+        d.style.background = kcol(k); b.appendChild(d); b.appendChild(document.createTextNode(KIND[k] + " ")); b.appendChild(el("em", null, String(count[k])));
+        b.addEventListener("click", function () { if (off[k]) delete off[k]; else off[k] = 1; if (picked && off[picked.k]) { picked = null; showLabel(); } drawMenu(); draw(); });
+        cc.appendChild(b);
+      });
+      menu.appendChild(cc);
+    }
+    burger.addEventListener("click", function () { setMenu(!menuOpen); });
     C.days.forEach(function (D, i) {
       var b = el("button", "dchip day"); b.type = "button"; b.setAttribute("aria-pressed", "false");
       var dot = el("i"); dot.style.background = "var(--day" + (i % 8 + 1) + ")"; b.appendChild(dot); b.appendChild(document.createTextNode(D.n));
-      b.addEventListener("click", function () {
-        sel = sel === i ? -1 : i; draw();
-        if (sel >= 0) say(D.title, null, "#/" + C.id + "/" + D.id); else say("All " + C.days.length + " days", "Tap a day to show only it, or a dot to see its name.");
-      });
+      b.addEventListener("click", function () { sel = sel === i ? -1 : i; if (picked && sel >= 0 && picked.day !== sel) { picked = null; showLabel(); } draw(); showCap(); });
       chips.appendChild(b);
     });
-    zoom.addEventListener("click", function () { zoomed = !zoomed; draw(); });
-    chips.appendChild(zoom);
-    box.appendChild(svg); box.appendChild(chips); box.appendChild(cap);
-    say("All " + C.days.length + " days", "Tap a day to show only it, or a dot to see its name.");
-    draw();
-    var wrap = el("section", "tm"); wrap.appendChild(el("h2", null, "Map of the trip")); wrap.appendChild(box);
+    mw.appendChild(svg); mw.appendChild(lab); mw.appendChild(menu); mw.appendChild(burger);
+    box.appendChild(mw); box.appendChild(leg); box.appendChild(chips); box.appendChild(cap);
+    drawMenu(); showCap(); draw();
+    wrap.appendChild(el("h2", null, "Map of the trip")); wrap.appendChild(box);
     return wrap;
   }
 
