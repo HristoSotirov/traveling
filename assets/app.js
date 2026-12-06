@@ -321,12 +321,13 @@
     function wy(lat) { var s = Math.sin(lat * Math.PI / 180); return 0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); }
     function scale() { return TS * Math.pow(2, view.z); }
     function P(ll) { var s = scale(); return [(wx(ll[1]) - view.x) * s + vw / 2, (wy(ll[0]) - view.y) * s + vh / 2]; }
-    var xs = all.map(function (q) { return wx(q[1]); }), ys = all.map(function (q) { return wy(q[0]); });
-    var bnd = { x0: Math.min.apply(0, xs), x1: Math.max.apply(0, xs), y0: Math.min.apply(0, ys), y1: Math.max.apply(0, ys) };
-    function fit() {   // the whole trip: every place and the hotel, with room for the buttons
-      var pad = 36, dx = Math.max(bnd.x1 - bnd.x0, 1e-4), dy = Math.max(bnd.y1 - bnd.y0, 1e-4);
+    function fit() {   // the shown places (the chosen day, the chosen categories) and the hotel, with room for the buttons
+      var q = near.filter(shown).map(function (p) { return p.ll; }); if (hotel) q.push(hotel); if (!q.length) q = all;
+      var xs = q.map(function (a) { return wx(a[1]); }), ys = q.map(function (a) { return wy(a[0]); });
+      var x0 = Math.min.apply(0, xs), x1 = Math.max.apply(0, xs), y0 = Math.min.apply(0, ys), y1 = Math.max.apply(0, ys);
+      var pad = 36, dx = Math.max(x1 - x0, 1e-4), dy = Math.max(y1 - y0, 1e-4);
       view.z = Math.min(16, Math.log(Math.min((vw - 2 * pad) / (TS * dx), (vh - 2 * pad) / (TS * dy))) / Math.LN2);
-      view.x = (bnd.x0 + bnd.x1) / 2; view.y = (bnd.y0 + bnd.y1) / 2;
+      view.x = (x0 + x1) / 2; view.y = (y0 + y1) / 2;
     }
     function zoomAt(px, py, dz) {   // zoom keeping the point under (px, py) where it is
       var s0 = scale(), ax = view.x + (px - vw / 2) / s0, ay = view.y + (py - vh / 2) / s0;
@@ -435,7 +436,7 @@
     C.days.forEach(function (D, i) {
       var b = el("button", "dchip day"); b.type = "button"; b.setAttribute("aria-pressed", "false");
       var dot = el("i"); dot.style.background = "var(--day" + (i % 8 + 1) + ")"; b.appendChild(dot); b.appendChild(document.createTextNode(D.n));
-      b.addEventListener("click", function () { sel = sel === i ? -1 : i; if (picked && sel >= 0 && picked.day !== sel) { picked = null; showLabel(); } draw(); showCap(); });
+      b.addEventListener("click", function () { sel = sel === i ? -1 : i; if (picked && sel >= 0 && picked.day !== sel) { picked = null; showLabel(); } fit(); draw(); showCap(); });
       chips.appendChild(b);
     });
     [["+", "Zoom in", 1], ["−", "Zoom out", -1]].forEach(function (z) {
