@@ -304,7 +304,6 @@
         if (p.k === "home" || p.k === "transit") return;   // the hotel is drawn once; flights and transfers are not places
         if (p.opts) p.opts.forEach(function (o) { if (o.ll) pts.push({ day: i, big: false, k: p.k, name: o.n, t: p.t, ll: o.ll }); });
         else if (p.ll) pts.push({ day: i, big: true, k: p.k, name: p.name, t: p.t, ll: p.ll });
-        if (p.b && p.b.ll) pts.push({ day: i, big: false, k: "planb", name: p.b.name, t: p.t, ll: p.b.ll });   // the rain plan, drawn hollow
       });
     });
     if (!pts.length) return null;
@@ -341,7 +340,7 @@
       view.z = Math.max(3, Math.min(19, view.z + dz));
       var s1 = scale(); view.x = ax - (px - vw / 2) / s1; view.y = Math.max(0, Math.min(1, ay - (py - vh / 2) / s1));
     }
-    var cats = Object.keys(KIND).concat("planb").filter(function (k) { return pts.some(function (p) { return p.k === k; }); }), count = {};
+    var cats = Object.keys(KIND).filter(function (k) { return pts.some(function (p) { return p.k === k; }); }), count = {};
     pts.forEach(function (p) { count[p.k] = (count[p.k] || 0) + 1; });
     var sel = -1, by = "day", off = {}, picked = null, menuOpen = false;
 
@@ -354,8 +353,8 @@
     lab.hidden = true; menu.hidden = true;
     burger.type = "button"; burger.setAttribute("aria-label", "Map options"); burger.setAttribute("aria-expanded", "false"); burger.appendChild(iconSvg("M4 7h16M4 12h16M4 17h16"));
 
-    function kname(k) { return k === "planb" ? "Plan B" : (KIND[k] || k); }
-    function kc(k) { return k === "planb" ? "var(--ink)" : kcol(k); }
+    function kname(k) { return KIND[k] || k; }
+    function kc(k) { return kcol(k); }
     function dayCol(d) { return "var(--day" + (d % 8 + 1) + ")"; }
     function alive(g) { return g.items.filter(function (i) { return !off[i.k]; }); }       // not hidden by a category
     function active(g) { return alive(g).filter(function (i) { return sel < 0 || i.day === sel; }); }   // and in the chosen day
@@ -408,12 +407,11 @@
         var on = shown(g), its = on ? active(g) : al, cx = +q[0].toFixed(1), cy = +q[1].toFixed(1), r = g.big ? 6 : 3.8;
         var cols = [];
         its.forEach(function (i) { var c = by === "kind" ? kc(i.k) : dayCol(i.day); if (cols.indexOf(c) < 0) cols.push(c); });
-        var hollow = its.every(function (i) { return i.k === "planb"; }), op = on ? 1 : 0.15;
+        var op = on ? 1 : 0.15;
         if (g === picked) svg.appendChild(sv("circle", { cx: cx, cy: cy, r: 13, fill: "none", stroke: "var(--ink)", "stroke-width": 2 }));
         svg.appendChild(sv("circle", { cx: cx, cy: cy, r: r + 1.5, fill: "var(--card)", "fill-opacity": op }));
         var grp = sv("g", { opacity: op });
-        if (hollow) grp.appendChild(sv("circle", { cx: cx, cy: cy, r: r - 0.5, fill: "none", stroke: cols[0], "stroke-width": 2 }));
-        else if (cols.length === 1) grp.appendChild(sv("circle", { cx: cx, cy: cy, r: r, fill: cols[0] }));
+        if (cols.length === 1) grp.appendChild(sv("circle", { cx: cx, cy: cy, r: r, fill: cols[0] }));
         else cols.forEach(function (c, j) { var a0 = -Math.PI / 2 + j * 2 * Math.PI / cols.length; grp.appendChild(slice(cx, cy, r, a0, a0 + 2 * Math.PI / cols.length, c)); });
         svg.appendChild(grp);
       });
