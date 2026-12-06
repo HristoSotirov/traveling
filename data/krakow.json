@@ -454,9 +454,13 @@
      ],
      "q": "Kopiec Krakusa Kraków",
      "b": {
-      "name": "A café on Plac Nowy",
-      "d": "If it rains, skip the mound and sit it out in one of the cafés around Plac Nowy until dinner.",
-      "q": "Plac Nowy Kraków"
+      "name": "Free museum: the art gallery in the Cloth Hall",
+      "d": "If it rains, skip the mound and take a Bolt to the Main Square (about 10 min). 29 Dec is a Tuesday, the free day: the Gallery of 19th-Century Polish Art upstairs in the Cloth Hall (Sukiennice, National Museum) is free for the permanent rooms on Tuesdays; open 10:00 to 18:00, last entry 20 minutes before closing. Big paintings and a terrace café over the square. Free tickets are given at the box office on the day and it gets busy; holiday hours were not confirmed, so check mnk.pl. Then a Bolt to the light park.",
+      "ll": [
+       50.0617,
+       19.9373
+      ],
+      "q": "Galeria Sztuki Polskiej XIX wieku Sukiennice Kraków"
      },
      "go": {
       "m": "taxi",
