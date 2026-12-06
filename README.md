@@ -120,7 +120,7 @@ Chats such as Instagram, WhatsApp and Messenger build a preview (picture, title,
 - `node tools/make-share-pages.js` writes the share pages from `data/`. Run it after adding a city or changing a city title, lead, day name, day title or day theme.
 - `node tools/make-share-images.js` draws `assets/share/home.png` and one picture per city (needs Playwright). Run it after adding a city.
 - The picture address in each page ends in `?v=<hash of the file>` (also in `index.html`), so chats that remember pictures by address, such as Instagram, fetch a changed picture again. `make-share-pages.js` sets it; run it again after `make-share-images.js`.
-- The copy-link button adds `?s=<SHARE_V>` (a constant in `assets/app.js`). Bump `SHARE_V` whenever a preview changes, so the copied link is a new address and chats show the new preview instead of the remembered one.
+- The copy-link button adds `?s=<SHARE_V>` (a constant in `assets/app.js`). Set `SHARE_V` to the current date and hour (YYYYMMDDHH) whenever a preview changes, so the copied link is a new address and chats show the new preview instead of the remembered one.
 - The pages use the site address in `BASE` at the top of `make-share-pages.js`; set `SITE_URL` to build for another address.
 
 ## Run locally
