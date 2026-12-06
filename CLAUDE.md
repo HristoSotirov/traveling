@@ -21,7 +21,6 @@ Read `README.md` first. It explains the loading behaviour, the file layout and t
 - **One page per day.** A city opens on a list of its days (`#/<city>`); each day has its own page (`#/<city>/<day>`) with a back button to the days. Keep this for every city.
 - **Rides between stops.** When a stop is far from the next one (for example the hotel is out of the centre), give it a `go` with the tram line or taxi, where to get off and how long it takes (see "City data format" in `README.md`).
 - **Mobile first.** The layout is a single column, max 600px, with a 16px side gutter.
-- **Link previews.** Every city and day has a share page (`<city>/index.html`, `<city>/<day>/index.html`) made by `node tools/make-share-pages.js`, and each city has a picture in `assets/share/` made by `node tools/make-share-images.js`. After adding a city or changing a city title, lead, or a day's name, title or theme, run both and commit the output. See "Link previews" in `README.md`.
 - When you change `assets/app.js` or `assets/style.css`, bump the `?v=` number in `index.html` and in the `SHELL` list in `sw.js`, and bump `CACHE` in `sw.js`, so returning visitors get the new files.
 
 ## Adding a city
@@ -54,4 +53,4 @@ Push to `main`. `.github/workflows/pages.yml` publishes the repository root to G
 
 Paste this when you start a session on this repository:
 
-> Read CLAUDE.md and README.md. Add <city> as a 3-day itinerary in `data/<id>.json`, following the same format as `data/prague.json`. Use the dates and daylight for the travel month. Give three food options at every meal stop, with real places and coordinates. Add the city to `data/cities.json` with its flag in `assets/flags/` and `ready: true`, then run the two share tools. Run the checks from CLAUDE.md, then commit and push to a branch and open a pull request.
+> Read CLAUDE.md and README.md. Add <city> as a 3-day itinerary in `data/<id>.json`, following the same format as `data/prague.json`. Use the dates and daylight for the travel month. Give three food options at every meal stop, with real places and coordinates. Add the city to `data/cities.json` with its flag in `assets/flags/` and `ready: true`. Run the checks from CLAUDE.md, then commit and push to a branch and open a pull request.
