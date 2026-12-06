@@ -15,6 +15,7 @@
   --bar:#ec8fbf; --bar-bg:#3a1a2b; --zoo:#b5d66f; --zoo-bg:#26300f;
   --home:#f2f5f8; --home-bg:#2b3a4a; --transit:#7f93a6; --transit-bg:#1c2733; --party:#ff6f91; --party-bg:#40142a;
   --shop:#c99cf5; --shop-bg:#2d1d42;
+  --play:#ff9e5e; --play-bg:#3d220f; --mine:#d8cfbd; --mine-bg:#2f2b24;
   --display:"Unbounded","Onest",system-ui,sans-serif; --body:"Onest",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box}
@@ -81,6 +82,8 @@ h2{font-family:var(--display);font-weight:500;font-size:19px;line-height:1.25;ma
 .k-transit{background:var(--transit-bg);color:var(--transit)}
 .k-party{background:var(--party-bg);color:var(--party)}
 .k-shop{background:var(--shop-bg);color:var(--shop)}
+.k-play{background:var(--play-bg);color:var(--play)}
+.k-mine{background:var(--mine-bg);color:var(--mine)}
 .stop h3{margin:0;font-size:16px;font-weight:500;line-height:1.35}
 .stop p{margin:4px 0 0;color:var(--muted);font-size:14px;max-width:52ch}
 .opts{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
