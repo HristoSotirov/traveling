@@ -327,7 +327,7 @@
    "id": "d2",
    "n": "Tue 29 Dec",
    "title": "Wawel Castle, Kazimierz and a sunset on Krakus Mound",
-   "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy in Kazimierz, over the footbridge for sunset from the oldest mound in the city, steak at Moo Moo and the Kazimierz bars.",
+   "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy in Kazimierz, sunset from the oldest mound in the city and the Park of a Million Lights after dark. Steak at Moo Moo and the Kazimierz bars.",
    "stops": [
     {
      "t": "08:45",
@@ -348,20 +348,9 @@
     },
     {
      "t": "09:15",
-     "k": "market",
-     "name": "Stary Kleparz market",
-     "d": "Locals' food market since the Middle Ages, open Monday to Saturday from early morning: fruit, pickles, cheese, sausage and pączki (Polish doughnuts). Partly covered. Buy an obwarzanek, the braided Kraków bagel, from one of the blue street carts on the way; about 3 zł. Two minutes from the Basztowa LOT stop.",
-     "ll": [
-      50.0681,
-      19.9405
-     ],
-     "q": "Stary Kleparz Rynek Kleparski Kraków"
-    },
-    {
-     "t": "09:30",
      "k": "eat",
-     "name": "Breakfast in the Old Town",
-     "d": "Bread & Butter is 3 minutes from the market; the other two are on the way south.",
+     "name": "Stary Kleparz market and breakfast",
+     "d": "Walk through Stary Kleparz, the locals' food market since the Middle Ages, two minutes from the Basztowa LOT stop: fruit, pickles, cheese and pączki (Polish doughnuts). Buy an obwarzanek, the braided Kraków bagel, from a blue street cart for about 3 zł. Bread & Butter is 3 minutes from the market; the other two are on the way south.",
      "opts": [
       {
        "n": "Bread & Butter, Pędzichów 23",
@@ -470,10 +459,27 @@
       "q": "Plac Nowy Kraków"
      },
      "go": {
-      "m": "walk",
-      "by": "Walk back down to Kazimierz",
-      "time": "about 30 min",
-      "d": "Down the hill, over the Bernatek footbridge and into Kazimierz. The hotel is too far to go back before dinner; warm up in a café on Józefa or Szeroka until 19:30."
+      "m": "taxi",
+      "by": "Two Bolt or Uber cars to the Park of a Million Lights",
+      "time": "about 15 min",
+      "d": "About 4 km from the foot of the mound to al. Pokoju. Tram stop for the park: Ogród Doświadczeń."
+     }
+    },
+    {
+     "t": "17:00",
+     "k": "park",
+     "name": "Park of a Million Lights: Kingdom of Animals",
+     "d": "A light show in the Ogród Doświadczeń garden (al. Pokoju 68): giant glowing animals, tunnels and paths of light, best after dark; about 1 to 1.5 hours. Open from 6 November 2026 to 31 January 2027, Monday to Friday 17:00–20:00, ticket office until 19:30. Tickets 49 zł at the gate, 47.50 zł online at parkmilionaswiatel.pl/krakow.",
+     "ll": [
+      50.066667,
+      19.997304
+     ],
+     "q": "Park Miliona Świateł Ogród Doświadczeń al. Pokoju 68 Kraków",
+     "go": {
+      "m": "taxi",
+      "by": "Two Bolt or Uber cars to Kazimierz",
+      "time": "about 15 min",
+      "d": "About 4 km back west to dinner on Szeroka."
      }
     },
     {
