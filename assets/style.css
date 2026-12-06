@@ -152,7 +152,15 @@ nav a[aria-current="page"]{border-color:var(--river);color:var(--river);backgrou
 
 .tm h2{font-family:var(--display);font-weight:500;font-size:17px;margin:0 0 8px}
 .tripmap{gap:10px}
-.mapw{position:relative}
+.mapw{position:relative;height:340px;overflow:hidden;border-radius:8px;background:var(--stone-bg);touch-action:none;user-select:none;-webkit-user-select:none}
+.tmtiles{position:absolute;inset:0;overflow:hidden;filter:invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.55)}
+.tmtiles img{position:absolute;max-width:none;display:block;pointer-events:none}
+.mapw>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;border-radius:0}
+.tmattr{position:absolute;left:0;top:0;padding:1px 6px;font-size:9px;color:var(--muted);background:color-mix(in srgb,var(--bg) 70%,transparent);border-radius:0 0 6px 0}
+.tmzoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:color-mix(in srgb,var(--card) 94%,transparent)}
+.tmzoom button{width:30px;height:30px;padding:0;border:0;background:none;color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+.tmzoom button+button{border-top:1px solid var(--line)}
+.tmzoom .fit{font-size:15px}
 .tmlab{position:absolute;left:8px;bottom:8px;max-width:62%;background:color-mix(in srgb,var(--card) 94%,transparent);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:12px;line-height:1.3}
 .tmlab[hidden],.tmmenu[hidden],.tmleg[hidden]{display:none}
 .tmlab b{display:block;font-weight:500;font-size:13px;overflow-wrap:anywhere}

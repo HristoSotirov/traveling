@@ -309,24 +309,38 @@
     if (!pts.length) return null;
     function med(a) { a = a.slice().sort(function (x, y) { return x - y; }); return a[a.length >> 1]; }
     var cla = med(pts.map(function (p) { return p.ll[0]; })), clo = med(pts.map(function (p) { return p.ll[1]; }));
-    var mx = 111320 * Math.cos(C.lat * Math.PI / 180), my = 110574, W = 360, H = 300, M = 26;
+    var mx = 111320 * Math.cos(C.lat * Math.PI / 180), my = 110574;
     function dist(ll) { return Math.sqrt(Math.pow((ll[1] - clo) * mx, 2) + Math.pow((ll[0] - cla) * my, 2)); }
     var hotel = C.stay && C.stay.ll && dist(C.stay.ll) <= 30000 ? C.stay.ll : null;
     var near = pts.filter(function (p) { return dist(p.ll) <= 30000; }), far = pts.filter(function (p) { return dist(p.ll) > 30000; });
     if (!near.length) { near = pts; far = []; }
     var all = near.map(function (p) { return p.ll; }); if (hotel) all.push(hotel);
-    var la = all.map(function (x) { return x[0]; }), lo = all.map(function (x) { return x[1]; });
-    var laMin = Math.min.apply(0, la), laMax = Math.max.apply(0, la), loMin = Math.min.apply(0, lo), loMax = Math.max.apply(0, lo);
-    var dx = Math.max((loMax - loMin) * mx, 300), dy = Math.max((laMax - laMin) * my, 300);
-    var sc = Math.min((W - 2 * M) / dx, (H - 2 * M) / dy), ox = (W - (loMax - loMin) * mx * sc) / 2, oy = (H - (laMax - laMin) * my * sc) / 2;
-    function X(l) { return ox + (l - loMin) * mx * sc; }
-    function Y(l) { return oy + (laMax - l) * my * sc; }
+    // Web Mercator: a place is (0..1, 0..1) on the world; the view is a centre (x, y) and a zoom z (256 px tiles).
+    var TS = 256, vw = 360, vh = 340, view = { x: 0.5, y: 0.5, z: 3 }, fitted = false;
+    function wx(lon) { return (lon + 180) / 360; }
+    function wy(lat) { var s = Math.sin(lat * Math.PI / 180); return 0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); }
+    function scale() { return TS * Math.pow(2, view.z); }
+    function P(ll) { var s = scale(); return [(wx(ll[1]) - view.x) * s + vw / 2, (wy(ll[0]) - view.y) * s + vh / 2]; }
+    var xs = all.map(function (q) { return wx(q[1]); }), ys = all.map(function (q) { return wy(q[0]); });
+    var bnd = { x0: Math.min.apply(0, xs), x1: Math.max.apply(0, xs), y0: Math.min.apply(0, ys), y1: Math.max.apply(0, ys) };
+    function fit() {   // the whole trip: every place and the hotel, with room for the buttons
+      var pad = 36, dx = Math.max(bnd.x1 - bnd.x0, 1e-4), dy = Math.max(bnd.y1 - bnd.y0, 1e-4);
+      view.z = Math.min(16, Math.log(Math.min((vw - 2 * pad) / (TS * dx), (vh - 2 * pad) / (TS * dy))) / Math.LN2);
+      view.x = (bnd.x0 + bnd.x1) / 2; view.y = (bnd.y0 + bnd.y1) / 2;
+    }
+    function zoomAt(px, py, dz) {   // zoom keeping the point under (px, py) where it is
+      var s0 = scale(), ax = view.x + (px - vw / 2) / s0, ay = view.y + (py - vh / 2) / s0;
+      view.z = Math.max(3, Math.min(19, view.z + dz));
+      var s1 = scale(); view.x = ax - (px - vw / 2) / s1; view.y = Math.max(0, Math.min(1, ay - (py - vh / 2) / s1));
+    }
     var cats = Object.keys(KIND).filter(function (k) { return pts.some(function (p) { return p.k === k; }); }), count = {};
     pts.forEach(function (p) { count[p.k] = (count[p.k] || 0) + 1; });
     var sel = -1, by = "day", off = {}, picked = null, menuOpen = false;
 
     var wrap = el("section", "tm"), box = el("div", "mapbox tripmap"), mw = el("div", "mapw");
-    var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Map of all places of the trip" });
+    var tl = el("div", "tmtiles"), tiles = {}, raf = 0, ptrs = {}, tap = null;
+    var svg = sv("svg", { viewBox: "0 0 " + vw + " " + vh, role: "img", "aria-label": "Map of all places of the trip" });
+    var zoomBox = el("div", "tmzoom"), attr = el("div", "tmattr", "© OpenStreetMap contributors");
     var lab = el("div", "tmlab"), burger = el("button", "tmburger"), menu = el("div", "tmmenu");
     var chips = el("div", "dchips"), leg = el("div", "tmleg"), cap = el("div", "tmcap");
     lab.hidden = true; menu.hidden = true;
@@ -345,26 +359,50 @@
       var b = el("b"), d = el("i"); d.style.background = kcol(picked.k); b.appendChild(d); b.appendChild(document.createTextNode(picked.name));
       lab.appendChild(b); lab.appendChild(el("small", null, (KIND[picked.k] || picked.k) + " · " + C.days[picked.day].n + " · " + picked.t)); lab.hidden = false;
     }
-    function draw() {
-      svg.replaceChildren();
-      svg.appendChild(sv("rect", { width: W, height: H, fill: "var(--stone-bg)" }));
-      if (C.river && C.river.length > 1) svg.appendChild(sv("polyline", { points: C.river.map(function (q) { return X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1); }).join(" "), fill: "none", stroke: "var(--water)", "stroke-width": 14, "stroke-linecap": "round", "stroke-linejoin": "round" }));
+    function drawTiles() {   // OpenStreetMap tiles (darkened with a CSS filter), only the ones in view
+      var tz = Math.max(0, Math.min(19, Math.round(view.z))), n = Math.pow(2, tz), ts = TS * Math.pow(2, view.z - tz);
+      var cx = view.x * n, cy = view.y * n, hw = vw / 2 / ts, hh = vh / 2 / ts, keep = {};
+      for (var x = Math.floor(cx - hw); x <= Math.floor(cx + hw); x++) {
+        for (var y = Math.max(0, Math.floor(cy - hh)); y <= Math.min(n - 1, Math.floor(cy + hh)); y++) {
+          var key = tz + "/" + x + "/" + y, im = tiles[key];
+          if (!im) {
+            im = el("img"); im.alt = ""; im.draggable = false;
+            im.onerror = function () { this.style.visibility = "hidden"; };
+            im.src = "https://tile.openstreetmap.org/" + tz + "/" + (((x % n) + n) % n) + "/" + y + ".png";
+            tl.appendChild(im); tiles[key] = im;
+          }
+          keep[key] = 1;
+          im.style.left = ((x - cx) * ts + vw / 2).toFixed(1) + "px"; im.style.top = ((y - cy) * ts + vh / 2).toFixed(1) + "px";
+          im.style.width = im.style.height = (ts + 0.6).toFixed(1) + "px";
+        }
+      }
+      for (var k in tiles) if (!keep[k]) { tl.removeChild(tiles[k]); delete tiles[k]; }
+    }
+    function render() { if (!raf) raf = requestAnimationFrame(function () { raf = 0; drawTiles(); drawDots(); }); }
+    function shown(p) { return !off[p.k] && (sel < 0 || p.day === sel); }
+    function drawDots() {
+      svg.replaceChildren(); svg.setAttribute("viewBox", "0 0 " + vw + " " + vh);
       near.forEach(function (p) {
         if (off[p.k]) return;
-        var on = sel < 0 || p.day === sel, cx = X(p.ll[1]).toFixed(1), cy = Y(p.ll[0]).toFixed(1);
+        var on = sel < 0 || p.day === sel, q = P(p.ll);
+        if (q[0] < -20 || q[1] < -20 || q[0] > vw + 20 || q[1] > vh + 20) return;
+        var cx = q[0].toFixed(1), cy = q[1].toFixed(1);
         if (p === picked) svg.appendChild(sv("circle", { cx: cx, cy: cy, r: 13, fill: "none", stroke: "var(--ink)", "stroke-width": 2 }));
-        svg.appendChild(sv("circle", { cx: cx, cy: cy, r: p.big ? 6 : 3.8, fill: colorOf(p), "fill-opacity": on ? 1 : 0.12, stroke: "var(--card)", "stroke-width": 1.5, "stroke-opacity": on ? 1 : 0.2 }));
-        if (!on) return;
-        var hit = sv("circle", { cx: cx, cy: cy, r: 10, fill: "transparent", style: "cursor:pointer" });
-        var tt = sv("title", {}); tt.textContent = p.name; hit.appendChild(tt);
-        hit.addEventListener("click", function () { picked = p; setMenu(false); draw(); showLabel(); });
-        svg.appendChild(hit);
+        svg.appendChild(sv("circle", { cx: cx, cy: cy, r: p.big ? 6 : 3.8, fill: colorOf(p), "fill-opacity": on ? 1 : 0.15, stroke: "var(--card)", "stroke-width": 1.5, "stroke-opacity": on ? 1 : 0.2 }));
       });
       if (hotel) {
-        svg.appendChild(sv("rect", { x: (X(hotel[1]) - 8).toFixed(1), y: (Y(hotel[0]) - 8).toFixed(1), width: 16, height: 16, rx: 4, fill: "var(--ink)", stroke: "var(--card)", "stroke-width": 2 }));
-        var ht = sv("text", { x: X(hotel[1]).toFixed(1), y: (Y(hotel[0]) + 4).toFixed(1), "text-anchor": "middle", "font-size": 11, "font-weight": 600, "font-family": "JetBrains Mono, monospace", fill: "var(--bg)" }); ht.textContent = "H"; svg.appendChild(ht);
+        var h = P(hotel);
+        svg.appendChild(sv("rect", { x: (h[0] - 8).toFixed(1), y: (h[1] - 8).toFixed(1), width: 16, height: 16, rx: 4, fill: "var(--ink)", stroke: "var(--card)", "stroke-width": 2 }));
+        var ht = sv("text", { x: h[0].toFixed(1), y: (h[1] + 4).toFixed(1), "text-anchor": "middle", "font-size": 11, "font-weight": 600, "font-family": "JetBrains Mono, monospace", fill: "var(--bg)" }); ht.textContent = "H"; svg.appendChild(ht);
       }
-      var nt = sv("text", { x: W - 14, y: 20, "text-anchor": "end", "font-size": 11, "font-family": "JetBrains Mono, monospace", fill: "var(--muted)" }); nt.textContent = "N ↑"; svg.appendChild(nt);
+    }
+    function pick(px, py) {   // the nearest shown dot within a finger's reach
+      var best = null, bd = 22;
+      near.forEach(function (p) { if (!shown(p)) return; var q = P(p.ll), d = Math.hypot(q[0] - px, q[1] - py) - (p.big ? 3 : 0); if (d < bd) { bd = d; best = p; } });
+      picked = best; setMenu(false); showLabel(); drawDots();
+    }
+    function draw() {
+      drawTiles(); drawDots();
       Array.prototype.forEach.call(chips.children, function (b, j) { b.setAttribute("aria-pressed", String(j === sel)); b.classList.toggle("on", j === sel); });
       leg.replaceChildren(); leg.hidden = by !== "kind";
       if (by === "kind") cats.filter(function (k) { return !off[k]; }).forEach(function (k) { var s = el("span"), d = el("i"); d.style.background = kcol(k); s.appendChild(d); s.appendChild(document.createTextNode(KIND[k])); leg.appendChild(s); });
@@ -400,7 +438,42 @@
       b.addEventListener("click", function () { sel = sel === i ? -1 : i; if (picked && sel >= 0 && picked.day !== sel) { picked = null; showLabel(); } draw(); showCap(); });
       chips.appendChild(b);
     });
-    mw.appendChild(svg); mw.appendChild(lab); mw.appendChild(menu); mw.appendChild(burger);
+    [["+", "Zoom in", 1], ["−", "Zoom out", -1]].forEach(function (z) {
+      var b = el("button", null, z[0]); b.type = "button"; b.setAttribute("aria-label", z[1]);
+      b.addEventListener("click", function () { zoomAt(vw / 2, vh / 2, z[2]); render(); }); zoomBox.appendChild(b);
+    });
+    var fb = el("button", "fit", "⤢"); fb.type = "button"; fb.setAttribute("aria-label", "Whole trip");
+    fb.addEventListener("click", function () { fit(); render(); }); zoomBox.appendChild(fb);
+    function rel(e) { var r = mw.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+    function onUi(e) { return e.target.closest && e.target.closest("button,.tmmenu,.tmlab"); }
+    mw.addEventListener("pointerdown", function (e) {
+      if (onUi(e)) return;
+      mw.setPointerCapture(e.pointerId); ptrs[e.pointerId] = rel(e);
+      tap = Object.keys(ptrs).length === 1 ? { p: rel(e), t: Date.now(), moved: false } : null;
+    });
+    mw.addEventListener("pointermove", function (e) {
+      var old = ptrs[e.pointerId]; if (!old) return;
+      var now = rel(e), ids = Object.keys(ptrs);
+      if (tap && Math.hypot(now[0] - tap.p[0], now[1] - tap.p[1]) > 6) tap.moved = true;
+      if (ids.length === 1) { var s = scale(); view.x -= (now[0] - old[0]) / s; view.y = Math.max(0, Math.min(1, view.y - (now[1] - old[1]) / s)); }
+      else {   // two fingers: zoom by how the distance changed, and follow the middle
+        var o = ptrs[ids[0] === String(e.pointerId) ? ids[1] : ids[0]], d0 = Math.hypot(old[0] - o[0], old[1] - o[1]), d1 = Math.hypot(now[0] - o[0], now[1] - o[1]);
+        if (d0 > 0 && d1 > 0) zoomAt((now[0] + o[0]) / 2, (now[1] + o[1]) / 2, Math.log(d1 / d0) / Math.LN2);
+        var s2 = scale(); view.x -= (now[0] - old[0]) / 2 / s2; view.y = Math.max(0, Math.min(1, view.y - (now[1] - old[1]) / 2 / s2));
+      }
+      ptrs[e.pointerId] = now; render();
+    });
+    function up(e) {
+      if (!ptrs[e.pointerId]) return;
+      if (e.type === "pointerup" && tap && !tap.moved && Date.now() - tap.t < 500) pick(tap.p[0], tap.p[1]);
+      delete ptrs[e.pointerId]; tap = null;
+    }
+    mw.addEventListener("pointerup", up); mw.addEventListener("pointercancel", up);
+    mw.addEventListener("wheel", function (e) { e.preventDefault(); var q = rel(e); zoomAt(q[0], q[1], -e.deltaY / 300); render(); }, { passive: false });
+    mw.addEventListener("dblclick", function (e) { if (onUi(e)) return; var q = rel(e); zoomAt(q[0], q[1], 1); render(); });
+    function size() { vw = mw.clientWidth || vw; vh = mw.clientHeight || vh; if (!fitted) { fit(); fitted = true; } render(); }
+    if (window.ResizeObserver) new ResizeObserver(size).observe(mw); else requestAnimationFrame(size);
+    mw.appendChild(tl); mw.appendChild(svg); mw.appendChild(attr); mw.appendChild(zoomBox); mw.appendChild(lab); mw.appendChild(menu); mw.appendChild(burger);
     box.appendChild(mw); box.appendChild(leg); box.appendChild(chips); box.appendChild(cap);
     drawMenu(); showCap(); draw();
     wrap.appendChild(el("h2", null, "Map of the trip")); wrap.appendChild(box);
