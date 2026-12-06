@@ -9,6 +9,7 @@
   /* activity kind colours: --<kind> for text and map dots, --<kind>-bg for the chip */
   --walk:var(--stone); --walk-bg:var(--stone-bg); --eat:var(--lantern); --eat-bg:var(--lantern-bg);
   --view:var(--river); --view-bg:var(--river-bg); --market:var(--roof); --market-bg:var(--roof-bg);
+  --day1:#ff6b6b; --day2:#ffa94d; --day3:#ffe066; --day4:#69db7c; --day5:#4dd4e8; --day6:#74a7ff; --day7:#b197fc; --day8:#f783ac;   /* one colour per day on the trip map */
   --landmark:#6fd0bf; --landmark-bg:#12332e; --museum:#b9a3e3; --museum-bg:#2a2140;
   --palace:#e0c35a; --palace-bg:#33290c; --church:#d3a581; --church-bg:#33241a;
   --park:#8fd493; --park-bg:#183019; --spa:#8cb8ec; --spa-bg:#172a40;
@@ -148,3 +149,17 @@ nav a[aria-current="page"]{border-color:var(--river);color:var(--river);backgrou
 .go p.how{color:var(--ink)}
 .go p.how b{font-weight:500}
 .pager{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0}
+
+.tm h2{font-family:var(--display);font-weight:500;font-size:17px;margin:0 0 8px}
+.tripmap{gap:10px}
+.dchips{display:flex;flex-wrap:wrap;gap:6px}
+.dchip{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 11px;font:inherit;font-size:12px;cursor:pointer}
+.dchip i{width:10px;height:10px;border-radius:50%;flex:none}
+.dchip.on{border-color:var(--ink);background:var(--stone-bg)}
+.dchip.zoom{color:var(--river);margin-left:auto}
+.dchip:focus-visible{outline:2px solid var(--river);outline-offset:2px}
+.tmcap{padding:0 4px 4px;font-size:13px;min-height:38px}
+.tmcap b{display:block;font-weight:500}
+.tmcap small{color:var(--muted);font-size:12px}
+.tmcap a{display:block;margin-top:2px}
+.dchip[hidden]{display:none}
