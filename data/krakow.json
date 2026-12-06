@@ -326,8 +326,8 @@
   {
    "id": "d2",
    "n": "Tue 29 Dec",
-   "title": "Wawel Castle, Kazimierz and a sunset on Krakus Mound",
-   "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy in Kazimierz, sunset from the oldest mound in the city and the Park of a Million Lights after dark. Steak at Moo Moo and the Kazimierz bars.",
+   "title": "Wawel Castle, Kazimierz, a shooting range and the Park of a Million Lights",
+   "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy and a walk through Kazimierz, then one ride east: real guns at the shooting range, the Park of a Million Lights after dark and dinner right next to it, close to the hotel. An early night.",
    "stops": [
     {
      "t": "08:30",
@@ -441,21 +441,10 @@
       50.049,
       19.9498
      ],
-     "q": "Kładka Ojca Bernatka Kraków"
-    },
-    {
-     "t": "15:00",
-     "k": "view",
-     "name": "Sunset from Krakus Mound",
-     "d": "About 20 minutes uphill from the bridge. Free, open all the time, with a 360° view over the city; the sun sets around 15:40. Locals come here, tourists rarely do. The path gets muddy, so wear good shoes. On the way down, pass Ghetto Heroes Square with its 70 empty chairs.",
-     "ll": [
-      50.038,
-      19.9585
-     ],
-     "q": "Kopiec Krakusa Kraków",
+     "q": "Kładka Ojca Bernatka Kraków",
      "b": {
       "name": "Free museum: the art gallery in the Cloth Hall",
-      "d": "If it rains, skip the mound and take a Bolt to the Main Square (about 10 min). 29 Dec is a Tuesday, the free day: the Gallery of 19th-Century Polish Art upstairs in the Cloth Hall (Sukiennice, National Museum) is free for the permanent rooms on Tuesdays; open 10:00 to 18:00, last entry 20 minutes before closing. Big paintings and a terrace café over the square. Free tickets are given at the box office on the day and it gets busy; holiday hours were not confirmed, so check mnk.pl. Then a Bolt to the light park.",
+      "d": "If it rains, skip the walk and take a Bolt to the Main Square (about 10 min). 29 Dec is a Tuesday, the free day: the permanent rooms of the Gallery of 19th-Century Polish Art upstairs in the Cloth Hall (Sukiennice, National Museum) are free on Tuesdays; open 10:00 to 18:00, last entry 20 minutes before closing. Big paintings and a terrace café over the square. Free tickets are given at the box office on the day and it gets busy; holiday hours were not confirmed, so check mnk.pl. Then a Bolt to the shooting range.",
       "ll": [
        50.0617,
        19.9373
@@ -464,9 +453,26 @@
      },
      "go": {
       "m": "taxi",
+      "by": "Two Bolt or Uber cars to the Cracow Shooting Academy",
+      "time": "about 15–20 min",
+      "d": "About 6 km east, in Rybitwy. This is the only ride of the afternoon: the range, the light park and dinner are all on the east side, close to each other and to the hotel."
+     }
+    },
+    {
+     "t": "15:00",
+     "k": "play",
+     "name": "Cracow Shooting Academy",
+     "d": "A shooting range with real pistols, rifles and assault rifles, under an instructor; you pick a package by the number of guns and rounds. Open every day 09:00–20:00 and booking is required, so book a slot for eight for about 15:00 (it was moved from 30 December to fit the route). Plan about 1.5 hours. Bring passports or ID cards; most sources say the minimum age is 18. No alcohol before.",
+     "ll": [
+      50.03801,
+      20.01037
+     ],
+     "q": "Cracow Shooting Academy Jana Surzyckiego 16 Kraków",
+     "go": {
+      "m": "taxi",
       "by": "Two Bolt or Uber cars to the Park of a Million Lights",
-      "time": "about 15 min",
-      "d": "About 4 km from the foot of the mound to al. Pokoju. Tram stop for the park: Ogród Doświadczeń."
+      "time": "about 10–15 min",
+      "d": "About 4.5 km north, to al. Pokoju. Tram stop for the park: Ogród Doświadczeń."
      }
     },
     {
@@ -480,128 +486,58 @@
      ],
      "q": "Park Miliona Świateł Ogród Doświadczeń al. Pokoju 68 Kraków",
      "go": {
-      "m": "taxi",
-      "by": "Two Bolt or Uber cars to Kazimierz",
-      "time": "about 15 min",
-      "d": "About 4 km back west to dinner on Szeroka."
+      "m": "walk",
+      "by": "Walk to dinner",
+      "time": "5–10 min",
+      "d": "All three dinner places are on or just off al. Pokoju, 300 to 700 m from the park."
      }
     },
     {
-     "t": "19:30",
+     "t": "19:00",
      "k": "eat",
-     "name": "Dinner in Kazimierz",
-     "d": "Book for eight.",
+     "name": "Dinner next to the park",
+     "d": "Eat where you are instead of riding back to the centre: three places within a short walk of the light park. Book a table for eight if you can (I could not check booking rules).",
      "opts": [
       {
-       "n": "Moo Moo Steak & Wine, Szeroka 3",
-       "s": "steakhouse on the main square of Kazimierz; book for eight",
+       "n": "Pod Jabłonią, al. Pokoju 60",
+       "s": "Polish restaurant with a big garden, 450 m from the park; more of a family place, so ask for a large table",
        "ll": [
-        50.05319,
-        19.94788
+        50.0657,
+        19.9932
        ],
-       "q": "Moo Moo Steak & Wine Szeroka 3 Kraków"
+       "q": "Restauracja Pod Jabłonią Aleja Pokoju 60 Kraków"
       },
       {
-       "n": "Starka, Józefa 14",
-       "s": "Polish food and house-flavoured vodkas",
+       "n": "Sphinx, al. Pokoju 67",
+       "s": "grill and Mediterranean dishes in the M1 shopping-centre area, 300 m from the park; fast and easy for a group",
        "ll": [
-        50.0507,
-        19.9455
+        50.0643,
+        19.9986
        ],
-       "q": "Starka Józefa 14 Kraków"
+       "q": "Sphinx al. Pokoju 67 Kraków"
       },
       {
-       "n": "Ciao Pastabar, Plac Wolnica 10",
-       "s": "the viral TikTok pasta place: fresh pasta made on site, and \"Pasta alla forma\" tossed in a giant Grana Padano wheel in the front window; small, few tables, served in takeaway dishes, so eight may not get seats together",
+       "n": "Viale Verde Ristorante, al. Pokoju 81",
+       "s": "described as an elegant restaurant, 700 m east of the park; check the menu online first",
        "ll": [
-        50.0488,
-        19.9448
+        50.0675,
+        20.0076
        ],
-       "q": "Ciao Pastabar Plac Wolnica 10 Kraków"
-      }
-     ]
-    },
-    {
-     "t": "21:30",
-     "k": "bar",
-     "name": "Kazimierz bars",
-     "d": "Three of the classic Kazimierz bars, two minutes apart.",
-     "opts": [
-      {
-       "n": "Alchemia, Estery 5",
-       "s": "candle-lit rooms, mismatched furniture, concerts in the cellar",
-       "ll": [
-        50.0514,
-        19.9451
-       ],
-       "q": "Alchemia Estery 5 Kraków"
-      },
-      {
-       "n": "Hevre, Meiselsa 18",
-       "s": "huge bar in a former prayer house, with old murals on the walls",
-       "ll": [
-        50.0518,
-        19.9425
-       ],
-       "q": "Hevre Meiselsa 18 Kraków"
-      },
-      {
-       "n": "Eszeweria, Józefa 9",
-       "s": "dark, candle-lit rooms and old furniture",
-       "ll": [
-        50.0506,
-        19.9446
-       ],
-       "q": "Eszeweria Józefa 9 Kraków"
-      }
-     ]
-    },
-    {
-     "t": "23:15",
-     "k": "eat",
-     "name": "Late-night snack: the blue van sausage",
-     "d": "A Kraków ritual after the bars. From Plac Nowy it is 10 minutes' walk north to the market hall on Grzegórzecka; the van is cash only and closed on Sundays.",
-     "opts": [
-      {
-       "n": "Niebieska Nyska, Hala Targowa, Grzegórzecka 5",
-       "s": "grilled kiełbasa with mustard and bread from a blue 1970s van, from about 20:00 until 2–3 at night",
-       "ll": [
-        50.0569,
-        19.9498
-       ],
-       "q": "Kiełbaski z Niebieskiej Nyski Hala Targowa Kraków"
-      },
-      {
-       "n": "Endzior, Plac Nowy 4",
-       "s": "a second zapiekanka if you stayed in Kazimierz",
-       "ll": [
-        50.0517,
-        19.9447
-       ],
-       "q": "Endzior zapiekanki Plac Nowy Kraków"
-      },
-      {
-       "n": "Przypiecek, Sławkowska 32",
-       "s": "pierogi round the clock, on the way home",
-       "ll": [
-        50.0647,
-        19.9395
-       ],
-       "q": "Przypiecek Sławkowska 32 Kraków"
+       "q": "Viale Verde Ristorante al. Pokoju 81 Kraków"
       }
      ],
      "go": {
       "m": "taxi",
       "by": "Two Bolt or Uber cars to the hotel",
-      "time": "about 15 min",
-      "d": "From the market hall on Grzegórzecka, about 4 km. Tram 9 from the Hala Targowa / Grzegórzki area also runs to Park Wodny, but late at night a taxi is quicker."
+      "time": "about 10 min",
+      "d": "About 3 km north-west. Tomorrow starts at 08:30 for the salt mine."
      }
     },
     {
-     "t": "23:45",
+     "t": "20:30",
      "k": "home",
      "name": "Back to the hotel",
-     "d": "",
+     "d": "An early night on purpose: the salt mine tomorrow starts at 08:30, and the night out is on 30 December.",
      "ll": [
       50.0891,
       19.9808
@@ -613,8 +549,8 @@
   {
    "id": "d3",
    "n": "Wed 30 Dec",
-   "title": "The Wieliczka Salt Mine and a shooting range",
-   "theme": "The main event: the Wieliczka Salt Mine, 3.5 km of chambers and lakes carved in salt deep underground. Lunch by the mine and the brine graduation tower, then real guns at the Cracow Shooting Academy on the way back. The big shop next to the hotel, a rest, then a bar and club night in the Old Town.",
+   "title": "The Wieliczka Salt Mine and a night out in the Old Town",
+   "theme": "The main event: the Wieliczka Salt Mine, 3.5 km of chambers and lakes carved in salt deep underground. Lunch by the mine and the brine graduation tower, then one ride back to the hotel for the big shop and a rest. In the evening, dinner and a bar and club night in the Old Town.",
    "stops": [
     {
      "t": "08:30",
@@ -691,44 +627,33 @@
      "q": "Tężnia solankowa Wieliczka",
      "go": {
       "m": "taxi",
-      "by": "Two Bolt or Uber cars to the Cracow Shooting Academy",
-      "time": "about 15–20 min",
-      "d": "About 10 km back towards Kraków, in Rybitwy."
+      "by": "Two Bolt or Uber cars to the hotel",
+      "time": "about 35 min",
+      "d": "About 20 km back, straight to the shopping centre next to the hotel."
      }
     },
     {
-     "t": "15:00",
-     "k": "play",
-     "name": "Cracow Shooting Academy",
-     "d": "A shooting range with real pistols, rifles and assault rifles, under an instructor; you pick a package by the number of guns and rounds. Open every day 09:00–20:00 and booking is required, so book a slot for eight. Bring passports or ID cards; most sources say the minimum age is 18. No alcohol before.",
-     "ll": [
-      50.03801,
-      20.01037
-     ],
-     "q": "Cracow Shooting Academy Jana Surzyckiego 16 Kraków",
-     "go": {
-      "m": "taxi",
-      "by": "Two Bolt or Uber cars back to the hotel",
-      "time": "about 20 min",
-      "d": "About 8 km; stop at the shopping centre next to the hotel for the big shop."
-     }
-    },
-    {
-     "t": "16:30",
+     "t": "15:30",
      "k": "shop",
      "name": "The big shop next to the hotel",
-     "d": "Shops close early on 31 December and nearly all are closed on 1 January, so buy food and drinks for New Year's Eve and New Year's Day now at a supermarket in the Krokus or Serenada shopping centre (Bora-Komorowskiego 37 and 41), a short walk from the hotel. Check their 30 December hours on Google Maps.",
+     "d": "Shops close early on 31 December and nearly all are closed on 1 January, so buy food and drinks for New Year's Eve and New Year's Day now at a supermarket in the Krokus or Serenada shopping centre (Bora-Komorowskiego 37 and 41), a short walk from the hotel. Check their 30 December hours on Google Maps. You are coming straight from the mine, so this is the one stop between Wieliczka and the hotel.",
      "ll": [
       50.0905,
       19.984
      ],
-     "q": "Centrum Handlowe Krokus Bora-Komorowskiego 37 Kraków"
+     "q": "Centrum Handlowe Krokus Bora-Komorowskiego 37 Kraków",
+     "go": {
+      "m": "walk",
+      "by": "Walk to the hotel",
+      "time": "about 5 min",
+      "d": "The shopping centres are a short walk from the hotel."
+     }
     },
     {
-     "t": "17:15",
+     "t": "16:30",
      "k": "home",
      "name": "Rest at the hotel",
-     "d": "Put the shopping away and rest.",
+     "d": "Put the shopping away and rest: tonight runs until about 02:00.",
      "ll": [
       50.0891,
       19.9808
@@ -809,6 +734,41 @@
        ],
        "q": "Prozak 2.0 Plac Dominikański 6 Kraków"
       }
+     ]
+    },
+    {
+     "t": "00:45",
+     "k": "eat",
+     "name": "Late-night snack: the blue van sausage",
+     "d": "A Kraków ritual after the bars. The blue van stands at the market hall on Grzegórzecka, on the way back to the hotel; it is cash only and closed on Sundays (30 December is a Wednesday). Przypiecek is by the Main Square and open round the clock.",
+     "opts": [
+      {
+       "n": "Przypiecek, Sławkowska 32",
+       "s": "pierogi round the clock, on the way home",
+       "ll": [
+        50.0647,
+        19.9395
+       ],
+       "q": "Przypiecek Sławkowska 32 Kraków"
+      },
+      {
+       "n": "Endzior, Plac Nowy 4",
+       "s": "a zapiekanka at the Okrąglak if you are near Plac Nowy",
+       "ll": [
+        50.0517,
+        19.9447
+       ],
+       "q": "Endzior zapiekanki Plac Nowy Kraków"
+      },
+      {
+       "n": "Niebieska Nyska, Hala Targowa, Grzegórzecka 5",
+       "s": "grilled kiełbasa with mustard and bread from a blue 1970s van, from about 20:00 until 2–3 at night",
+       "ll": [
+        50.0569,
+        19.9498
+       ],
+       "q": "Kiełbaski z Niebieskiej Nyski Hala Targowa Kraków"
+      }
      ],
      "go": {
       "m": "taxi",
@@ -818,7 +778,7 @@
      }
     },
     {
-     "t": "02:00",
+     "t": "01:45",
      "k": "home",
      "name": "Back to the hotel",
      "d": "",
@@ -833,8 +793,8 @@
   {
    "id": "d4",
    "n": "Thu 31 Dec",
-   "title": "Salwator, Kościuszko Mound and New Year's Eve",
-   "theme": "Tram 12 across town for a late brunch and a walk west along the river to the mound with the widest view of the city. A nap at the hotel, dinner, then the evening is blocked for New Year's Eve: pick one of three free options.",
+   "title": "Salwator, Kościuszko Mound and New Year's Eve in the centre",
+   "theme": "Tram 12 across town for a late brunch and a walk west along the river to the mound with the widest view of the city. A nap at the hotel, then the booked dinner at Salta Resto in Kazimierz at 20:30, a drink, and a walk through the Old Town to be on the Main Square at midnight.",
    "stops": [
     {
      "t": "09:45",
@@ -913,22 +873,12 @@
       "name": "Tram 12 back from Cichy Kącik",
       "d": "If it rains, skip the climb: walk to the Cichy Kącik loop, ride tram 12 back towards Krupnicza and warm up in a café.",
       "q": "Cichy Kącik tram stop Kraków"
-     }
-    },
-    {
-     "t": "13:45",
-     "k": "park",
-     "name": "Back across Błonia",
-     "d": "The huge meadow where the Pope said mass; walk straight across it and through Jordan Park towards Krupnicza.",
-     "ll": [
-      50.06,
-      19.912
-     ],
-     "q": "Błonia Kraków",
-     "b": {
-      "name": "Tram 12 from Cichy Kącik",
-      "d": "Skip the meadow: walk down to the Cichy Kącik loop and ride tram 12 back towards Podwale.",
-      "q": "Cichy Kącik tram stop Kraków"
+     },
+     "go": {
+      "m": "walk",
+      "by": "Back across Błonia",
+      "time": "about 50 min on foot to Krupnicza",
+      "d": "The huge meadow where the Pope said mass: walk straight across it and through Jordan Park towards Krupnicza. Or skip it: walk down to the Cichy Kącik loop and ride tram 12 back towards Podwale."
      }
     },
     {
@@ -976,7 +926,7 @@
      "t": "15:30",
      "k": "home",
      "name": "Nap and get ready",
-     "d": "Rest before a long night. Charge your phones and agree on a meeting point in case you lose each other at midnight (mobile networks get slow).",
+     "d": "Rest before a long night: dinner is booked for 20:30 and midnight is on the Main Square. Charge your phones and agree on a meeting point in case you lose each other (mobile networks get slow at midnight).",
      "ll": [
       50.0891,
       19.9808
@@ -984,92 +934,91 @@
      "q": "Hotel Swing Dobrego Pasterza 124 Kraków",
      "go": {
       "m": "tram",
-      "by": "Tram 12 from Park Wodny to Basztowa LOT",
-      "time": "about 20 min",
-      "d": "Leave about 18:30. Tram 12 to Basztowa LOT, or two Bolt cars if you book a table further away."
+      "by": "Tram 12 from Park Wodny to Basztowa LOT, then walk to Kazimierz",
+      "time": "about 20 min by tram, then 35 min on foot",
+      "d": "Leave the hotel about 19:00. From Basztowa walk through the Old Town past the Main Square and its Christmas market and down Grodzka to Miodowa, about 2.5 km; you arrive around 20:10. Holiday timetables can be thin, so check Jakdojade; or order two Bolt XL cars from the hotel, about 20 min and pricier on New Year's Eve."
      }
     },
     {
-     "t": "19:00",
+     "t": "20:30",
      "k": "eat",
-     "name": "Dinner before the night",
-     "d": "Most restaurants serve set New Year's Eve menus that must be booked weeks ahead. If you cannot book, eat at the hotel restaurant or bring food from yesterday's shop and eat at the hotel before you go.",
-     "opts": [
-      {
-       "n": "Morskie Oko, Plac Szczepański 8",
-       "s": "highlander food, long tables for a group",
-       "ll": [
-        50.0646,
-        19.9353
-       ],
-       "q": "Morskie Oko restauracja Plac Szczepański 8 Kraków"
-      },
-      {
-       "n": "Chimera, Św. Anny 3",
-       "s": "Polish dishes in a brick cellar",
-       "ll": [
-        50.0613,
-        19.9345
-       ],
-       "q": "Chimera Restauracja Św. Anny 3 Kraków"
-      },
-      {
-       "n": "Pod Baranem, Św. Gertrudy 21",
-       "s": "Polish classics",
-       "ll": [
-        50.056,
-        19.9389
-       ],
-       "q": "Pod Baranem Świętej Gertrudy 21 Kraków"
-      }
-     ]
+     "name": "Dinner at Salta Resto (reserved for 20:30)",
+     "d": "Argentine steakhouse in Kazimierz, across from the Temple Synagogue; the table is already booked for 20:30 (phone from a listing: +48 534 133 333; confirm the booking and the number of seats). From the New Year's Eve menu 2026/27: starters 39–99 zł (beef tartare 65, ceviche 56, gambas croquetas 46, fish soup 42), burgers 84 and 99 zł (Wagyu), mains such as duck breast 76 zł and smoked Ibérico ribs 89 zł, desserts 25–29 zł. Steaks are priced per 100 g (Argentine striploin 44 zł, ribeye 54, tenderloin 75; Polish dry-aged T-bone 55; the bone-in ribeye won gold at the World Steak Challenge 2026), so a 250 g ribeye is about 135 zł; every steak comes with chimichurri, béarnaise or herb butter, sides are 16–27 zł. Plan about two hours.",
+     "ll": [
+      50.0517,
+      19.9475
+     ],
+     "q": "Salta Resto Miodowa 19 Kraków",
+     "go": {
+      "m": "walk",
+      "by": "Stay in Kazimierz for a drink",
+      "time": "5 min",
+      "d": "The Kazimierz bars are two minutes from the restaurant."
+     }
     },
     {
-     "t": "21:00",
-     "k": "party",
-     "name": "New Year's Eve: to be decided",
-     "d": "The group will pick the place for the night. Until then, the three free options below are placeholders. This time is blocked for New Year's Eve. All three are free to enter. Kraków bans fireworks from 2026 and the city no longer runs a show; the 2026/27 programme had not been announced in October 2026, so check krakow.pl and pik.krakow.pl in December. Drinking alcohol in public is illegal in Poland, and glass is usually not allowed on the square. From the hotel, the Main Square is the easiest to get back from; Krakus Mound is the furthest.",
+     "t": "22:30",
+     "k": "bar",
+     "name": "A drink in Kazimierz before midnight",
+     "d": "One quiet round before the walk to the Main Square. On New Year's Eve some bars sell tickets or take reservations only; if the door says no, any bar on Plac Nowy will do. Leave by 23:15.",
      "opts": [
       {
-       "n": "Main Square (Rynek Główny)",
-       "s": "the city's big open-air gathering in front of the Cloth Hall, traditionally free; recent years had a stage or light show and a countdown. the easiest to reach from the hotel: tram 12 to Basztowa LOT, then 5 minutes on foot",
+       "n": "Alchemia, Estery 5",
+       "s": "candle-lit rooms, mismatched furniture, concerts in the cellar",
        "ll": [
-        50.0617,
-        19.9373
+        50.0514,
+        19.9451
        ],
-       "q": "Rynek Główny Kraków"
+       "q": "Alchemia Estery 5 Kraków"
       },
       {
-       "n": "Plac Nowy and the Kazimierz bars",
-       "s": "the square in Kazimierz fills up at midnight; bar-hop between Alchemia, Singer and Eszeweria, which usually have no entry fee, though some may sell New Year tickets, so check. 30 minutes' walk",
+       "n": "Hevre, Meiselsa 18",
+       "s": "huge bar in a former prayer house, with old murals on the walls",
        "ll": [
-        50.0517,
-        19.9447
+        50.0518,
+        19.9425
        ],
-       "q": "Plac Nowy Kraków"
+       "q": "Hevre Meiselsa 18 Kraków"
       },
       {
-       "n": "Krakus Mound",
-       "s": "the locals' alternative: watch midnight over the whole city from the top, quiet and free. Bring a torch and warm layers. 40 minutes' walk or 15 by taxi before 23:00",
+       "n": "Eszeweria, Józefa 9",
+       "s": "dark, candle-lit rooms and old furniture",
        "ll": [
-        50.038,
-        19.9585
+        50.0506,
+        19.9446
        ],
-       "q": "Kopiec Krakusa Kraków"
+       "q": "Eszeweria Józefa 9 Kraków"
       }
      ],
      "go": {
-      "m": "ride",
-      "by": "Back to the hotel: night tram, taxi or a long walk",
-      "time": "about 55 min on foot from the Main Square",
-      "d": "Taxis are scarce and expensive after midnight. From the Main Square it is about 4.5 km on foot, out along Lubicz to Rondo Mogilskie and up the tram line. Check in Jakdojade whether tram 12 or a night line runs that night; from Plac Nowy or Krakus Mound wait for a taxi or a tram rather than walk."
+      "m": "walk",
+      "by": "Walk to the Main Square",
+      "time": "about 30 min",
+      "d": "From Plac Nowy along Dietla and Stradom, then Grodzka: about 2.2 km through the Old Town. Leave by 23:15 to be on the square before midnight."
      }
     },
     {
-     "t": "01:00",
+     "t": "23:45",
+     "k": "party",
+     "name": "Midnight on the Main Square",
+     "d": "Be on the square by 23:45; the crowd gathers in front of the Cloth Hall (Sukiennice) and the Christmas market stays open until 1 January. The city has not announced a 2026/27 programme (nothing found in early December) and there is no concert. In 2025/26 the Cloth Hall facade carried a 3D light projection on a loop from about 21:00 to 01:00, and Visit Krakow expects a similar one this year, but it is not confirmed: check krakow.pl and karnet.krakowculture.pl in the last days of December. Fireworks are not expected. Drinking alcohol in public is illegal in Poland and glass is usually not allowed on the square. After midnight: stay on the square, try the bars around Mikołajska (Black Gallery, Wódka Cafe Bar) or walk to Plac Nowy for a zapiekanka; entry to clubs may need a New Year ticket.",
+     "ll": [
+      50.0617,
+      19.9373
+     ],
+     "q": "Rynek Główny Kraków",
+     "go": {
+      "m": "taxi",
+      "by": "Two Bolt XL or Uber XL cars to the hotel, or a night tram",
+      "time": "about 15 min",
+      "d": "Taxis are scarce and cost more right after midnight: order a car 15 minutes before you want to leave, or wait until 01:00–01:30 when the crowd thins. Check in Jakdojade whether tram 12 or a night line runs that night. Walking is about 4.5 km and 55 minutes, along Lubicz to Rondo Mogilskie and up the tram line."
+     }
+    },
+    {
+     "t": "01:30",
      "k": "home",
      "name": "Back to the hotel",
-     "d": "",
+     "d": "1 January starts late: the alarm is at 11:15.",
      "ll": [
       50.0891,
       19.9808
