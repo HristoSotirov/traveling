@@ -44,7 +44,7 @@
   ],
   [
    "Getting around",
-   "The hotel is out of the centre, so each day starts and ends with a ride. The new tram line to Mistrzejowice (open since 26 September 2026) runs along Dobrego Pasterza; the Park Wodny stop is outside the hotel. Tram 12 goes to Basztowa at the north edge of the Old Town (about 20 minutes) and on along Podwale and Piłsudskiego to Błonia and Salwator; tram 9 goes to Grzegórzki and Zabłocie, near Kazimierz and Podgórze; tram 16 goes to the main station (Dworzec Główny Tunel) and east to Nowa Huta. Buy tickets by card at the machine inside the tram; a 24-hour or 72-hour ticket is easiest. Plan every ride in the Jakdojade app, which also shows holiday timetables. Late at night, or for seven people with bags, use two Bolt or Uber cars: about 15 minutes to the Old Town."
+   "The hotel is out of the centre, so each day starts and ends with a ride. The new tram line to Mistrzejowice (open since 26 September 2026) runs along Dobrego Pasterza; the Park Wodny stop is outside the hotel. Tram 12 goes to Basztowa at the north edge of the Old Town (about 20 minutes) and on along Podwale and Piłsudskiego to Błonia and Salwator; tram 9 goes to Grzegórzki and Zabłocie, near Kazimierz and Podgórze; tram 16 goes to the main station (Dworzec Główny Tunel) and east to Nowa Huta. Buy tickets by card at the machine inside the tram; a 24-hour or 72-hour ticket is easiest. Plan every ride in the Jakdojade app, which also shows holiday timetables. Late at night, or for eight people, use two Bolt or Uber cars (four in each; with big bags, order XL cars): about 15 minutes to the Old Town."
   ],
   [
    "Markets",
@@ -122,7 +122,7 @@
      "t": "12:20",
      "k": "transit",
      "name": "Land at Kraków Airport (KRK)",
-     "d": "Ryanair FR 8976 lands at 12:20, Kraków time (one hour behind Bulgaria). The hotel is on the other side of the city, about 20 km away. Easiest for seven people with bags: two Bolt or Uber cars straight to the hotel, about 30–40 minutes. Cheaper: the airport train to Kraków Główny (about 20 minutes; tickets at the machine on the platform), then tram 16 from the Dworzec Główny Tunel stop under the station to Park Wodny, about 15 minutes; about an hour door to door.",
+     "d": "Ryanair FR 8976 lands at 12:20, Kraków time (one hour behind Bulgaria). The hotel is on the other side of the city, about 20 km away. Easiest for eight people with bags: two Bolt XL or Uber XL cars (a standard car takes four people with little room for bags) straight to the hotel, about 30–40 minutes. Cheaper: the airport train to Kraków Główny (about 20 minutes; tickets at the machine on the platform), then tram 16 from the Dworzec Główny Tunel stop under the station to Park Wodny, about 15 minutes; about an hour door to door.",
      "ll": [
       50.0777,
       19.7848
@@ -165,7 +165,7 @@
      "opts": [
       {
        "n": "Pizzatopia, Szewska 22",
-       "s": "build-your-own pizza baked in a few minutes; quick, cheap and easy for seven",
+       "s": "build-your-own pizza baked in a few minutes; quick, cheap and easy for eight",
        "ll": [
         50.06284,
         19.93385
@@ -227,7 +227,7 @@
      "t": "17:15",
      "k": "play",
      "name": "Optional: Pixel Planet",
-     "d": "Optional, if you feel like it. An interactive game venue on the Main Square (Rynek Główny 30), good fun for a group of seven and the same whatever the weather; plan about 1.5 hours. Book a slot ahead and check the opening hours, which we could not confirm.",
+     "d": "Optional, if you feel like it. An interactive game venue on the Main Square (Rynek Główny 30), good fun for a group of eight and the same whatever the weather; plan about 1.5 hours. Book a slot ahead and check the opening hours, which we could not confirm.",
      "ll": [
       50.06208,
       19.93577
@@ -238,7 +238,7 @@
      "t": "19:00",
      "k": "eat",
      "name": "Dinner on the square",
-     "d": "All three are on or just off the Main Square. Book a table for seven; December evenings fill up.",
+     "d": "All three are on or just off the Main Square. Book a table for eight; December evenings fill up.",
      "opts": [
       {
        "n": "Hard Rock Cafe, Plac Mariacki 9",
@@ -251,7 +251,7 @@
       },
       {
        "n": "Moo Moo Steak & Wine, Sienna 9",
-       "s": "steakhouse with a wine list, a few steps from the square; book for seven",
+       "s": "steakhouse with a wine list, a few steps from the square; book for eight",
        "ll": [
         50.06061,
         19.94034
@@ -260,7 +260,7 @@
       },
       {
        "n": "Tawerna Wilczy Dół, Szpitalna 22",
-       "s": "the medieval tavern from TikTok that looks straight out of The Witcher: wooden beams, lanterns, hearty food at about 40 to 60 zł; 5 minutes from the square; book for seven (+48 692 324 253); opening hours not confirmed",
+       "s": "the medieval tavern from TikTok that looks straight out of The Witcher: wooden beams, lanterns, hearty food at about 40 to 60 zł; 5 minutes from the square; book for eight (+48 692 324 253); opening hours not confirmed",
        "ll": [
         50.06295,
         19.94118
@@ -277,7 +277,7 @@
      "opts": [
       {
        "n": "TAG, Podwale 7",
-       "s": "one of the World's 50 Best Bars and called the best bar in Poland: classic cocktails with a twist in a gallery-like room. Small, so book for seven (tagcocktails.com); smart casual; tram 12 stops outside",
+       "s": "one of the World's 50 Best Bars and called the best bar in Poland: classic cocktails with a twist in a gallery-like room. Small, so book for eight (tagcocktails.com); smart casual; tram 12 stops outside",
        "ll": [
         50.06339,
         19.9324
@@ -490,11 +490,11 @@
      "t": "19:30",
      "k": "eat",
      "name": "Dinner in Kazimierz",
-     "d": "Book for seven.",
+     "d": "Book for eight.",
      "opts": [
       {
        "n": "Moo Moo Steak & Wine, Szeroka 3",
-       "s": "steakhouse on the main square of Kazimierz; book for seven",
+       "s": "steakhouse on the main square of Kazimierz; book for eight",
        "ll": [
         50.05319,
         19.94788
@@ -512,7 +512,7 @@
       },
       {
        "n": "Ciao Pastabar, Plac Wolnica 10",
-       "s": "the viral TikTok pasta place: fresh pasta made on site, and \"Pasta alla forma\" tossed in a giant Grana Padano wheel in the front window; small, few tables, served in takeaway dishes, so seven may not get seats together",
+       "s": "the viral TikTok pasta place: fresh pasta made on site, and \"Pasta alla forma\" tossed in a giant Grana Padano wheel in the front window; small, few tables, served in takeaway dishes, so eight may not get seats together",
        "ll": [
         50.0488,
         19.9448
@@ -637,7 +637,7 @@
      "t": "09:15",
      "k": "mine",
      "name": "Wieliczka Salt Mine: the Tourist Route",
-     "d": "The main event of the day. A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours. It is 17–18 °C underground, so wear layers and good shoes. Your tour company, Discover Cracow, is at Dembowskiego 7, two minutes from the Daniłowicz Shaft where the tours go down: check the start time and meeting point on your booking. Book ahead: this is the holiday week, the tours sell out and English tours are limited. Book the Discover Cracow tour for seven, or an English tour on wieliczka-saltmine.com, and set this stop to its start time. The mine is open 09:00–17:00.",
+     "d": "The main event of the day. A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours. It is 17–18 °C underground, so wear layers and good shoes. Your tour company, Discover Cracow, is at Dembowskiego 7, two minutes from the Daniłowicz Shaft where the tours go down: check the start time and meeting point on your booking. Book ahead: this is the holiday week, the tours sell out and English tours are limited. Book the Discover Cracow tour for eight, or an English tour on wieliczka-saltmine.com, and set this stop to its start time. The mine is open 09:00–17:00.",
      "ll": [
       49.98458,
       20.05668
@@ -700,7 +700,7 @@
      "t": "15:00",
      "k": "play",
      "name": "Cracow Shooting Academy",
-     "d": "A shooting range with real pistols, rifles and assault rifles, under an instructor; you pick a package by the number of guns and rounds. Open every day 09:00–20:00 and booking is required, so book a slot for seven. Bring passports or ID cards; most sources say the minimum age is 18. No alcohol before.",
+     "d": "A shooting range with real pistols, rifles and assault rifles, under an instructor; you pick a package by the number of guns and rounds. Open every day 09:00–20:00 and booking is required, so book a slot for eight. Bring passports or ID cards; most sources say the minimum age is 18. No alcohol before.",
      "ll": [
       50.03801,
       20.01037
@@ -767,7 +767,7 @@
       },
       {
        "n": "Czarna Kaczka, Poselska 22 (from the TikTok food guide)",
-       "s": "the duck place: roast duck with apples and sides, book for seven",
+       "s": "the duck place: roast duck with apples and sides, book for eight",
        "ll": [
         50.0573,
         19.9392
