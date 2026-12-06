@@ -294,7 +294,7 @@
 
   // ---------- map of the whole trip ----------
   // One schematic map per city: every place of every day as a dot, no routes. The area is always the whole trip
-  // (places more than 7 km from the middle, such as a salt mine or an airport, are left off and named in the corner).
+  // (places more than 7 km from the middle, such as a salt mine or an airport, are left off).
   // Colour by day (--day1 to --day8) or by category (the kind colours); a day button dims the other days, and the
   // burger menu in the corner picks the colouring and which categories show. A tapped dot is named bottom left on the map.
   function tripMap(C) {
@@ -324,8 +324,6 @@
     var cats = Object.keys(KIND).filter(function (k) { return pts.some(function (p) { return p.k === k; }); }), count = {};
     pts.forEach(function (p) { count[p.k] = (count[p.k] || 0) + 1; });
     var sel = -1, by = "day", off = {}, picked = null, menuOpen = false;
-    var seen = {}, names = []; far.forEach(function (p) { var n = p.name.split(",")[0]; if (!seen[n]) { seen[n] = 1; names.push(n); } });
-    var offText = names.length ? "Off the map: " + names.slice(0, 2).join(", ") + (names.length > 2 ? " +" + (names.length - 2) : "") : "";
 
     var wrap = el("section", "tm"), box = el("div", "mapbox tripmap"), mw = el("div", "mapw");
     var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Map of all places of the trip" });
@@ -367,7 +365,6 @@
         var ht = sv("text", { x: X(hotel[1]).toFixed(1), y: (Y(hotel[0]) + 4).toFixed(1), "text-anchor": "middle", "font-size": 11, "font-weight": 600, "font-family": "JetBrains Mono, monospace", fill: "var(--bg)" }); ht.textContent = "H"; svg.appendChild(ht);
       }
       var nt = sv("text", { x: W - 14, y: 20, "text-anchor": "end", "font-size": 11, "font-family": "JetBrains Mono, monospace", fill: "var(--muted)" }); nt.textContent = "N ↑"; svg.appendChild(nt);
-      if (offText) { var ot = sv("text", { x: 10, y: 20, "font-size": 10, "font-family": "JetBrains Mono, monospace", fill: "var(--muted)" }); ot.textContent = offText.length > 40 ? offText.slice(0, 39) + "…" : offText; svg.appendChild(ot); }
       Array.prototype.forEach.call(chips.children, function (b, j) { b.setAttribute("aria-pressed", String(j === sel)); b.classList.toggle("on", j === sel); });
       leg.replaceChildren(); leg.hidden = by !== "kind";
       if (by === "kind") cats.filter(function (k) { return !off[k]; }).forEach(function (k) { var s = el("span"), d = el("i"); d.style.background = kcol(k); s.appendChild(d); s.appendChild(document.createTextNode(KIND[k])); leg.appendChild(s); });
