@@ -97,9 +97,11 @@
   function load(path, cacheKey, cb, fail) {
     var cached = store(cacheKey), shown = false;
     if (cached) { try { cb(JSON.parse(cached), true); shown = true; } catch (e) { store(cacheKey, null); } }
-    fetch(path, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    // A 404 means the file was removed (for example a deleted city): drop the stored copy and fail even if it was shown.
+    var gone = false;
+    fetch(path, { cache: "no-cache" }).then(function (r) { if (!r.ok) { gone = r.status === 404; throw new Error(r.status); } return r.text(); })
       .then(function (txt) { if (txt !== cached) { store(cacheKey, txt); cb(JSON.parse(txt), false); } })
-      .catch(function () { if (!shown) fail(); });
+      .catch(function () { if (gone) store(cacheKey, null); if (!shown || gone) fail(); });
   }
 
   // ---------- home page ----------
