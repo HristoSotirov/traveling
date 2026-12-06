@@ -74,11 +74,11 @@
   // Icon button (top right of the home page) that copies the site link, without a city, ready to send.
   var ICON_LINK = "M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7";
   var ICON_OK = "M5 12.5l4.5 4.5L19 7.5";
-  function copyButton() {
+  function copyButton(shareUrl) {
     var b = el("button", "icon-btn"); b.type = "button"; b.title = "Copy link"; b.setAttribute("aria-label", "Copy link");
     var svg = iconSvg(ICON_LINK), path = svg.firstChild; b.appendChild(svg);
     b.addEventListener("click", function () {
-      var url = location.origin + location.pathname;
+      var url = shareUrl || location.origin + location.pathname;   // a city or day gets its own share page, so chats show a preview
       function done(ok) {
         if (!ok) { window.prompt("Copy this link:", url); return; }
         path.setAttribute("d", ICON_OK); b.setAttribute("aria-label", "Link copied"); b.classList.add("ok");
@@ -241,7 +241,9 @@
     app.replaceChildren();
     document.title = D ? D.n + " · " + (C.title || C.name) : C.title || C.name;
     var stayLabel = (C.stay && C.stay.label) || KIND.home;   // e.g. "Airbnb" or "Hotel" instead of "Stay"
-    var top = el("div", "top"), bk = el("a", "back", D ? "← " + C.name : "← Cities"); bk.href = D ? "#/" + C.id : "#/cities"; top.appendChild(bk); app.appendChild(top);
+    var top = el("div", "top"), bk = el("a", "back", D ? "← " + C.name : "← Cities"); bk.href = D ? "#/" + C.id : "#/cities"; top.appendChild(bk);
+    top.appendChild(copyButton(location.origin + location.pathname.replace(/[^\/]*$/, "") + C.id + "/" + (D ? D.id + "/" : "")));
+    app.appendChild(top);
     if (D) day(C, D, stayLabel); else overview(C, stayLabel);
     if (C.note) app.appendChild(el("p", "note", C.note));
     window.scrollTo(0, y);
