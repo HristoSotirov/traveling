@@ -127,8 +127,7 @@
         var tg = el("div", "tags");
         (c.ready ? c.tags || [] : ["Coming soon"]).forEach(function (t) { tg.appendChild(el("span", "tag", t)); });
         a.appendChild(tg);
-        li.appendChild(a); if (c.ready) { var cb = copyButton(shareUrl(c.id + "/")); cb.classList.add("card-copy"); li.appendChild(cb); }
-        ul.appendChild(li);
+        li.appendChild(a); ul.appendChild(li);
       });
       box.replaceChildren(ul);
     }, function () { box.replaceChildren(el("p", "empty", "Could not load the cities. Check your connection and try again.")); });
@@ -283,8 +282,7 @@
       var dots = el("span", "dots"); dots.setAttribute("aria-hidden", "true");
       D.stops.forEach(function (p) { var d = el("i"); d.style.background = kcol(p.k); dots.appendChild(d); });
       a.appendChild(dots);
-      li.appendChild(a); var db = copyButton(shareUrl(C.id + "/" + D.id + "/")); db.classList.add("card-copy"); li.appendChild(db);
-      ul.appendChild(li);
+      li.appendChild(a); ul.appendChild(li);
     });
     app.appendChild(ul);
   }
