@@ -252,7 +252,7 @@
       var st = el("p", "stay"); st.appendChild(el("b", null, stayLabel));
       st.appendChild(el("span", null, C.stay.name));
       var sl = el("span", "links");
-      if (C.stay.url) sl.appendChild(link(C.stay.url, "Listing →"));
+      if (C.stay.url) sl.appendChild(link(C.stay.url, (C.stay.urlLabel || "Listing") + " →"));
       sl.appendChild(link(stayUrl(C.stay), "Directions →"));
       st.appendChild(sl); h.appendChild(st);
     }

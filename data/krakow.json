@@ -18,6 +18,7 @@
   "label": "Hotel",
   "name": "Hotel Swing, Dobrego Pasterza 124, next to the Park Wodny water park, about 4.5 km north-east of the Main Square",
   "url": "https://maps.google.com/?q=Hotel+Swing,+Dobrego+Pasterza+124,+31-416+Krak%C3%B3w,+Poland&ftid=0x47165ac095233bc7:0x265fa757046cc4b0",
+  "urlLabel": "Map",
   "ll": [
    50.0891,
    19.9808
@@ -109,7 +110,7 @@
    50.048
   ]
  ],
- "note": "The maps are approximate, not to scale, and routes are straight lines between stops. Ridden legs (tram, taxi, plane) are dotted and not counted in the distance; the rows between stops say which tram to take and how long it takes. For the real street route use the “Open route” button. Opening hours, prices and dates come from public sources and may change; holiday hours around 31 December and 1 January especially. The “Photos” links open an image search.",
+ "note": "The maps are approximate, not to scale, and routes are straight lines between stops. Ridden legs (tram, taxi, plane) are dotted and counted as ride distance, not walking; the rows between stops say which tram to take and how long it takes. For the real street route use the “Open route” button. Opening hours, prices and dates come from public sources and may change; holiday hours around 31 December and 1 January especially. The “Photos” links open an image search.",
  "days": [
   {
    "id": "d1",
