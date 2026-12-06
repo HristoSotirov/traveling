@@ -74,12 +74,15 @@
   // Icon button (top right of the home page) that copies the site link, without a city, ready to send.
   var ICON_LINK = "M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7";
   var ICON_OK = "M5 12.5l4.5 4.5L19 7.5";
-  function shareUrl(path) { return location.origin + location.pathname.replace(/[^\/]*$/, "") + path; }   // the share page of a city or day (a link with a preview)
+  // Chats such as Instagram remember a link's preview by its address. Bump SHARE_V whenever a preview (picture, title or text) changes,
+  // so the copied link is a new address and shows the new preview instead of the remembered one.
+  var SHARE_V = 1;
+  function shareUrl(path) { return location.origin + location.pathname.replace(/[^\/]*$/, "") + path + "?s=" + SHARE_V; }   // the share page of a city or day (a link with a preview)
   function copyButton(shareUrl) {
     var b = el("button", "icon-btn"); b.type = "button"; b.title = "Copy link"; b.setAttribute("aria-label", "Copy link");
     var svg = iconSvg(ICON_LINK), path = svg.firstChild; b.appendChild(svg);
     b.addEventListener("click", function () {
-      var url = shareUrl || location.origin + location.pathname;   // a city or day gets its own share page, so chats show a preview
+      var url = shareUrl || location.origin + location.pathname + "?s=" + SHARE_V;   // a city or day gets its own share page, so chats show a preview
       function done(ok) {
         if (!ok) { window.prompt("Copy this link:", url); return; }
         path.setAttribute("d", ICON_OK); b.setAttribute("aria-label", "Link copied"); b.classList.add("ok");
