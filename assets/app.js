@@ -294,7 +294,7 @@
 
   // ---------- map of the whole trip ----------
   // One schematic map per city: every place of every day as a dot, no routes. The area is always the whole trip
-  // (places more than 7 km from the middle, such as a salt mine or an airport, are left off).
+  // (only places more than 30 km from the middle, such as another city, are left off).
   // Colour by day (--day1 to --day8) or by category (the kind colours); a day button dims the other days, and the
   // burger menu in the corner picks the colouring and which categories show. A tapped dot is named bottom left on the map.
   function tripMap(C) {
@@ -311,8 +311,8 @@
     var cla = med(pts.map(function (p) { return p.ll[0]; })), clo = med(pts.map(function (p) { return p.ll[1]; }));
     var mx = 111320 * Math.cos(C.lat * Math.PI / 180), my = 110574, W = 360, H = 300, M = 26;
     function dist(ll) { return Math.sqrt(Math.pow((ll[1] - clo) * mx, 2) + Math.pow((ll[0] - cla) * my, 2)); }
-    var hotel = C.stay && C.stay.ll && dist(C.stay.ll) <= 7000 ? C.stay.ll : null;
-    var near = pts.filter(function (p) { return dist(p.ll) <= 7000; }), far = pts.filter(function (p) { return dist(p.ll) > 7000; });
+    var hotel = C.stay && C.stay.ll && dist(C.stay.ll) <= 30000 ? C.stay.ll : null;
+    var near = pts.filter(function (p) { return dist(p.ll) <= 30000; }), far = pts.filter(function (p) { return dist(p.ll) > 30000; });
     if (!near.length) { near = pts; far = []; }
     var all = near.map(function (p) { return p.ll; }); if (hotel) all.push(hotel);
     var la = all.map(function (x) { return x[0]; }), lo = all.map(function (x) { return x[1]; });
