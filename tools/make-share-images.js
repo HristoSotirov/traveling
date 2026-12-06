@@ -20,7 +20,7 @@ const card = b => `<style>${css}</style><body><div class="line"></div><div class
 (async () => {
   fs.mkdirSync(out, { recursive: true });
   const cities = JSON.parse(fs.readFileSync(path.join(root, "data/cities.json"), "utf8")).filter(c => c.ready);
-  const items = [{ file: "home", html: card(`<h1 class="small">Day-by-day city trips</h1><p class="sub">${esc(cities.map(c => c.name).join(" · "))}. Maps, times and food options for every day.</p>`) }];
+  const items = [{ file: "home", html: card(`<h1 class="small">Day-by-day city trips</h1><p class="sub">Maps, times and food for every day.</p>`) }];
   cities.forEach(c => {
     const C = JSON.parse(fs.readFileSync(path.join(root, "data", c.id + ".json"), "utf8"));
     items.push({ file: c.id, html: card(`<img class="flag" src="${uri("assets/flags/" + c.flag + ".svg", "image/svg+xml")}"><h1>${esc(c.name)}</h1><p class="sub">${esc(C.lead || C.title || "")}</p><div class="tags">${(c.tags || []).map(t => `<span>${esc(t)}</span>`).join("")}</div>`) });
