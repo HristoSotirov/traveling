@@ -115,7 +115,7 @@ No other file needs to change.
 
 ## Map of the trip
 
-The city page shows a schematic map of every place of the whole trip (`tripMap()` in `assets/app.js`): one dot per stop and per food or bar option, one colour per day (`--day1` to `--day8` in `assets/style.css`), the hotel as a square marked H, and no routes. Tap a day to show only it (the map fits that day's places) or a dot to see its name. "Zoom to centre" switches between the whole area and the centre. It is built from the `ll` of the stops, so it needs no extra data; stops of kind `home` and `transit` are not drawn, and places more than 7 km from the middle of the trip are left off and named in the corner.
+The city page shows a schematic map of every place of the whole trip (`tripMap()` in `assets/app.js`): one dot per stop and per food or bar option, the hotel as a square marked H, and no routes. The map always shows the whole area; places more than 7 km from the middle of the trip (a salt mine, an airport) are left off and named in the corner. Dots are coloured by day (`--day1` to `--day8` in `assets/style.css`) or by category (the kind colours). A day button dims the other days; the burger menu in the map's corner picks the colouring and which categories show. A tapped dot is named bottom left on the map, and below the map the selected day stays with its "Open day" link. It is built from the `ll` of the stops, so it needs no extra data; stops of kind `home` and `transit` are not drawn.
 
 ## Link previews
 
