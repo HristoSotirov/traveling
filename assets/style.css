@@ -42,7 +42,7 @@ h1{font-family:var(--display);font-weight:600;font-size:27px;line-height:1.2;mar
 .fx output{font-family:var(--mono);font-weight:500}
 .fx small{margin-left:auto;color:var(--muted);font-size:12px}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);padding-block:8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-nav a{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 10px;text-align:center;color:var(--ink);text-decoration:none;font-weight:500;font-size:14px}
+nav a{display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 10px;text-align:center;color:var(--ink);text-decoration:none;font-weight:500;font-size:14px}
 nav a:focus-visible,.map:focus-visible,.dir:focus-visible{outline:2px solid var(--river);outline-offset:2px}
 section.day{display:flex;flex-direction:column;gap:12px;scroll-margin-top:64px}
 h2{font-family:var(--display);font-weight:500;font-size:19px;line-height:1.25;margin:0;text-wrap:balance}
@@ -143,4 +143,3 @@ nav a[aria-current="page"]{border-color:var(--river);color:var(--river);backgrou
 .go p.how{color:var(--ink)}
 .go p.how b{font-weight:500}
 .pager{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0}
-.pager .next{text-align:right}

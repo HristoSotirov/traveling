@@ -59,7 +59,7 @@ CLAUDE.md               guide for Claude Code sessions in this repo
 | `facts` | list of `[label, text]` shown in the "Good to know" box, which is collapsed by default |
 | `currency` | `{code, rate, sample}`: ISO code, fallback rate in local units per 1 euro, and the sample amount the converter starts with. Leave it out for euro countries. The live rate comes from api.frankfurter.dev (ECB) |
 | `river` | optional `[lon, lat]` points drawn as a river on the map |
-| `stay` | optional `{label, name, url, ll, q}`: where the group sleeps. Shown under the lead with the listing link and directions, and as a button at the start of the day bar that opens directions to it. `label` (for example `Airbnb` or `Hotel`) replaces the word "Stay" on that button, the heading and the `home` stop chips. `q`, if given, is the address used for directions instead of the coordinates |
+| `stay` | optional `{label, name, url, urlLabel, ll, q}`: where the group sleeps. Shown under the lead with the listing link and directions, and as a button at the start of the day bar that opens directions to it. `label` (for example `Airbnb` or `Hotel`) replaces the word "Stay" on that button, the heading and the `home` stop chips. `q`, if given, is the address used for directions instead of the coordinates. `urlLabel` names the `url` link (default `Listing`; for example `Map` when the link is a Google Maps page) |
 | `note` | footnote shown at the bottom |
 | `days` | list of days (below) |
 
