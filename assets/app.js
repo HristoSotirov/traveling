@@ -74,6 +74,7 @@
   // Icon button (top right of the home page) that copies the site link, without a city, ready to send.
   var ICON_LINK = "M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7";
   var ICON_OK = "M5 12.5l4.5 4.5L19 7.5";
+  function shareUrl(path) { return location.origin + location.pathname.replace(/[^\/]*$/, "") + path; }   // the share page of a city or day (a link with a preview)
   function copyButton(shareUrl) {
     var b = el("button", "icon-btn"); b.type = "button"; b.title = "Copy link"; b.setAttribute("aria-label", "Copy link");
     var svg = iconSvg(ICON_LINK), path = svg.firstChild; b.appendChild(svg);
@@ -126,7 +127,8 @@
         var tg = el("div", "tags");
         (c.ready ? c.tags || [] : ["Coming soon"]).forEach(function (t) { tg.appendChild(el("span", "tag", t)); });
         a.appendChild(tg);
-        li.appendChild(a); ul.appendChild(li);
+        li.appendChild(a); if (c.ready) { var cb = copyButton(shareUrl(c.id + "/")); cb.classList.add("card-copy"); li.appendChild(cb); }
+        ul.appendChild(li);
       });
       box.replaceChildren(ul);
     }, function () { box.replaceChildren(el("p", "empty", "Could not load the cities. Check your connection and try again.")); });
@@ -242,7 +244,7 @@
     document.title = D ? D.n + " · " + (C.title || C.name) : C.title || C.name;
     var stayLabel = (C.stay && C.stay.label) || KIND.home;   // e.g. "Airbnb" or "Hotel" instead of "Stay"
     var top = el("div", "top"), bk = el("a", "back", D ? "← " + C.name : "← Cities"); bk.href = D ? "#/" + C.id : "#/cities"; top.appendChild(bk);
-    top.appendChild(copyButton(location.origin + location.pathname.replace(/[^\/]*$/, "") + C.id + "/" + (D ? D.id + "/" : "")));
+    top.appendChild(copyButton(shareUrl(C.id + "/" + (D ? D.id + "/" : ""))));
     app.appendChild(top);
     if (D) day(C, D, stayLabel); else overview(C, stayLabel);
     if (C.note) app.appendChild(el("p", "note", C.note));
@@ -281,7 +283,8 @@
       var dots = el("span", "dots"); dots.setAttribute("aria-hidden", "true");
       D.stops.forEach(function (p) { var d = el("i"); d.style.background = kcol(p.k); dots.appendChild(d); });
       a.appendChild(dots);
-      li.appendChild(a); ul.appendChild(li);
+      li.appendChild(a); var db = copyButton(shareUrl(C.id + "/" + D.id + "/")); db.classList.add("card-copy"); li.appendChild(db);
+      ul.appendChild(li);
     });
     app.appendChild(ul);
   }
