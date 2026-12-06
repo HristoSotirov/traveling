@@ -108,9 +108,18 @@ The home page has a one-tap install button (arrow icon, top right) next to Copy 
 
 1. Add an entry to `data/cities.json`: `id`, `name`, `country`, `flag` (two-letter country code with a matching `assets/flags/<code>.svg`), `tags` (a few short words for the trip, for example `Winter`, `3 days`) and `ready`.
 2. Copy `data/prague.json` to `data/<id>.json` and fill in the fields above.
-3. Commit and push to `main`. The site deploys automatically.
+3. Run `node tools/make-share-images.js` and then `node tools/make-share-pages.js` (see "Link previews" below) and commit the new files.
+4. Commit and push to `main`. The site deploys automatically.
 
 No other file needs to change.
+
+## Link previews
+
+Chats such as Instagram, WhatsApp and Messenger build a preview (picture, title, text) from the page a link points to, and they never see the part after `#`. So every city and every day has a tiny share page that carries the preview tags and then sends the visitor to the app: `/<city>/` and `/<city>/<day>/` (for example `/krakow/d2/`). The home page has its own tags in `index.html`. The copy-link button in the app (home, city and day pages) copies the matching share link.
+
+- `node tools/make-share-pages.js` writes the share pages from `data/`. Run it after adding a city or changing a city title, lead, day name, day title or day theme.
+- `node tools/make-share-images.js` draws `assets/share/home.png` and one picture per city (needs Playwright). Run it after adding a city.
+- The pages use the site address in `BASE` at the top of `make-share-pages.js`; set `SITE_URL` to build for another address.
 
 ## Run locally
 
