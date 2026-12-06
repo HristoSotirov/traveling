@@ -38,6 +38,7 @@ Before finishing any change:
 2. Parse every JSON file in `data/` (for example `node -e "JSON.parse(require('fs').readFileSync('data/prague.json'))"`).
 3. Serve locally with `python3 -m http.server 8000` and check, on a phone-width viewport:
    - the home page lists all cities
+   - the city page shows the map of the trip, and tapping a day or "Zoom to centre" redraws it
    - opening a city lists its days, and opening a day shows its map and stops on its own page
    - on a day page, "← <city>", the day bar and the previous/next buttons work
    - reloading the site opens the same city (and the same day, on a day page)
