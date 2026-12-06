@@ -161,7 +161,7 @@
      "t": "14:30",
      "k": "eat",
      "name": "Late lunch in the Old Town",
-     "d": "All three are 5 to 10 minutes from the gate.",
+     "d": "All three are 5 to 10 minutes from the gate; Pizzatopia and Krakowiacy are next door to each other.",
      "opts": [
       {
        "n": "Pizzatopia, Szewska 22",
@@ -182,13 +182,13 @@
        "q": "Mr Pancake Krupnicza 21A Kraków"
       },
       {
-       "n": "Przypiecek, Sławkowska 32",
-       "s": "pierogi bar open around the clock, quick and cheap",
+       "n": "Pierogarnia Krakowiacy, Szewska 23",
+       "s": "pierogi, self-service, with a folk interior and waitresses in folk costume; reviews say it is more for the atmosphere than the food",
        "ll": [
-        50.0647,
-        19.9395
+        50.06301,
+        19.93426
        ],
-       "q": "Przypiecek Sławkowska 32 Kraków"
+       "q": "Pierogarnia Krakowiacy Szewska 23 Kraków"
       }
      ]
     },
@@ -226,8 +226,8 @@
     {
      "t": "17:15",
      "k": "play",
-     "name": "Pixel Planet",
-     "d": "An interactive game venue on the Main Square (Rynek Główny 30), good fun for a group of seven and the same whatever the weather; plan about 1.5 hours. Book a slot ahead and check the opening hours, which we could not confirm.",
+     "name": "Optional: Pixel Planet",
+     "d": "Optional, if you feel like it. An interactive game venue on the Main Square (Rynek Główny 30), good fun for a group of seven and the same whatever the weather; plan about 1.5 hours. Book a slot ahead and check the opening hours, which we could not confirm.",
      "ll": [
       50.06208,
       19.93577
@@ -330,7 +330,7 @@
    "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy in Kazimierz, sunset from the oldest mound in the city and the Park of a Million Lights after dark. Steak at Moo Moo and the Kazimierz bars.",
    "stops": [
     {
-     "t": "08:45",
+     "t": "08:30",
      "k": "home",
      "name": "Leave the hotel",
      "d": "",
@@ -347,7 +347,7 @@
      }
     },
     {
-     "t": "09:15",
+     "t": "09:00",
      "k": "eat",
      "name": "Stary Kleparz market and breakfast",
      "d": "Walk through Stary Kleparz, the locals' food market since the Middle Ages, two minutes from the Basztowa LOT stop: fruit, pickles, cheese and pączki (Polish doughnuts). Buy an obwarzanek, the braided Kraków bagel, from a blue street cart for about 3 zł. Bread & Butter is 3 minutes from the market; the other two are on the way south.",
@@ -382,10 +382,10 @@
      ]
     },
     {
-     "t": "10:45",
+     "t": "10:15",
      "k": "palace",
      "name": "Wawel Castle",
-     "d": "Walk the Royal Route down Grodzka; Chimney Cake Bakery at Św. Gertrudy 24 is on the way. The hill and the arcaded courtyard are free. Inside the castle, the State Rooms, Royal Private Apartments and the Treasury and Armoury each need a timed ticket: buy them ahead on the official site, bilety.wawel.krakow.pl, as the daily tickets run out. The cathedral, with the royal tombs and the climb to the Sigismund Bell, has its own ticket. Today is the day: the castle is closed on 1 January, and in winter some rooms close early, so go in the morning. Leave down the path to the Vistula and the dragon statue, then walk along the river to Kazimierz.",
+     "d": "Walk the Royal Route down Grodzka; Chimney Cake Bakery at Św. Gertrudy 24 is on the way. Plan about 3 hours and see as much as you like. The hill and the arcaded courtyard are free. Inside the castle, each route needs its own timed ticket: the State Rooms, the Royal Private Apartments, and the Treasury and Armoury. The cathedral, with the royal tombs, the crypt and the climb to the Sigismund Bell, has its own ticket. Buy the ones you want ahead on the official site, bilety.wawel.krakow.pl, because the daily tickets run out; skip any that look less interesting. Today is the day: the castle is closed on 1 January, and in winter some rooms close early, so start in the morning. Leave down the path to the Vistula and the dragon statue, then walk along the river to Kazimierz.",
      "ll": [
       50.054,
       19.9354
@@ -398,7 +398,7 @@
      }
     },
     {
-     "t": "12:45",
+     "t": "13:15",
      "k": "eat",
      "name": "Zapiekanki on Plac Nowy (from the TikTok food guide)",
      "d": "This is the place from the TikTok: the round market hall (Okrąglak) in the middle of Plac Nowy, ringed with zapiekanki windows. A zapiekanka is a long open baguette with mushrooms, cheese and toppings of your choice; a large one is cheap enough to share. Cash is safest; the queues move fast. The windows stay open late, so they work after the bars too.",
@@ -433,7 +433,7 @@
      ]
     },
     {
-     "t": "13:45",
+     "t": "14:00",
      "k": "walk",
      "name": "Kazimierz courtyards and the Bernatek footbridge",
      "d": "Walk Józefa and Szeroka streets and look into the courtyards. Then cross the Bernatek footbridge with its hanging acrobat sculptures to Podgórze.",
@@ -616,7 +616,7 @@
      "t": "08:30",
      "k": "home",
      "name": "Leave the hotel",
-     "d": "Have breakfast at the hotel first if you booked it (buffet from 07:00).",
+     "d": "Breakfast is not included in the room. Pay for the hotel buffet (listings say about 60 zł, from 07:00) or pick something up at a Żabka on the way.",
      "ll": [
       50.0891,
       19.9808
@@ -633,7 +633,7 @@
      "t": "09:15",
      "k": "mine",
      "name": "Wieliczka Salt Mine: the Tourist Route",
-     "d": "The main event of the day. A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours. It is 17–18 °C underground, so wear layers and good shoes. Your tour company, Discover Cracow, is at Dembowskiego 7, two minutes from the Daniłowicz Shaft where the tours go down: check the start time and meeting point on your booking. If you buy tickets yourselves, book an English tour on wieliczka-saltmine.com; the mine is open 09:00–17:00.",
+     "d": "The main event of the day. A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours. It is 17–18 °C underground, so wear layers and good shoes. Your tour company, Discover Cracow, is at Dembowskiego 7, two minutes from the Daniłowicz Shaft where the tours go down: check the start time and meeting point on your booking. Book ahead: this is the holiday week, the tours sell out and English tours are limited. Book the Discover Cracow tour for seven, or an English tour on wieliczka-saltmine.com, and set this stop to its start time. The mine is open 09:00–17:00.",
      "ll": [
       49.98458,
       20.05668
@@ -1023,8 +1023,8 @@
     {
      "t": "21:00",
      "k": "party",
-     "name": "New Year's Eve: pick one",
-     "d": "This time is blocked for New Year's Eve. All three are free to enter. Kraków bans fireworks from 2026 and the city no longer runs a show; the 2026/27 programme had not been announced in October 2026, so check krakow.pl and pik.krakow.pl in December. Drinking alcohol in public is illegal in Poland, and glass is usually not allowed on the square. From the hotel, the Main Square is the easiest to get back from; Krakus Mound is the furthest.",
+     "name": "New Year's Eve: to be decided",
+     "d": "The group will pick the place for the night. Until then, the three free options below are placeholders. This time is blocked for New Year's Eve. All three are free to enter. Kraków bans fireworks from 2026 and the city no longer runs a show; the 2026/27 programme had not been announced in October 2026, so check krakow.pl and pik.krakow.pl in December. Drinking alcohol in public is illegal in Poland, and glass is usually not allowed on the square. From the hotel, the Main Square is the easiest to get back from; Krakus Mound is the furthest.",
      "opts": [
       {
        "n": "Main Square (Rynek Główny)",
