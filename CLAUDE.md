@@ -53,4 +53,4 @@ Push to `main`. `.github/workflows/pages.yml` publishes the repository root to G
 
 Paste this when you start a session on this repository:
 
-> Read CLAUDE.md and README.md. Add Budapest as a 3-day itinerary in `data/budapest.json`, following the same format as `data/prague.json`. Use the dates and daylight for December. Give three food options at every meal stop, with real places and coordinates. Update the entry in `data/cities.json` to `ready: true`. Run the checks from CLAUDE.md, then commit and push to a branch and open a pull request.
+> Read CLAUDE.md and README.md. Add <city> as a 3-day itinerary in `data/<id>.json`, following the same format as `data/prague.json`. Use the dates and daylight for the travel month. Give three food options at every meal stop, with real places and coordinates. Add the city to `data/cities.json` with its flag in `assets/flags/` and `ready: true`. Run the checks from CLAUDE.md, then commit and push to a branch and open a pull request.

@@ -39,7 +39,6 @@ manifest.webmanifest    makes the site installable as an app
 sw.js                   offline cache
 data/cities.json        list shown on the home page
 data/prague.json        full itinerary for Prague
-data/budapest.json      full itinerary for Budapest
 data/krakow.json        full itinerary for Kraków (six days, New Year, from Hotel Swing)
 .github/workflows/      GitHub Pages deployment
 CLAUDE.md               guide for Claude Code sessions in this repo
@@ -106,7 +105,7 @@ The home page has a one-tap install button (arrow icon, top right) next to Copy 
 ## Adding a city
 
 1. Add an entry to `data/cities.json`: `id`, `name`, `country`, `flag` (two-letter country code with a matching `assets/flags/<code>.svg`), `tags` (a few short words for the trip, for example `Winter`, `3 days`) and `ready`.
-2. Copy `data/budapest.json` to `data/<id>.json` and fill in the fields above.
+2. Copy `data/prague.json` to `data/<id>.json` and fill in the fields above.
 3. Commit and push to `main`. The site deploys automatically.
 
 No other file needs to change.

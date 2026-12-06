@@ -13,19 +13,6 @@
   "ready": true
  },
  {
-  "id": "budapest",
-  "name": "Budapest",
-  "country": "Hungary",
-  "flag": "hu",
-  "tags": [
-   "Winter",
-   "3 days",
-   "Christmas markets",
-   "Thermal baths"
-  ],
-  "ready": true
- },
- {
   "id": "krakow",
   "name": "Kraków",
   "country": "Poland",
