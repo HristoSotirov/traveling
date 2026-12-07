@@ -213,7 +213,18 @@
      }
     },
     {
-     "t": "16:15",
+     "t": "16:00",
+     "k": "play",
+     "name": "Optional: Bunny Cafe",
+     "d": "A small cafe on Długa where rabbits hop around you; you pay a small fee (listings say about 20 zł) to stroke and feed them. It is a few minutes' walk from the Planty and the Barbican. Listings give the hours as daily 11:00–21:00, and the rabbits nap from 15:00 to 16:00, so come at 16:00. Check bunnycafe.pl for current hours, the price and whether a group of eight fits at once (I could not confirm either). Skip it if you would rather stay longer at the market.",
+     "ll": [
+      50.0666,
+      19.9388
+     ],
+     "q": "Bunny Cafe Długa 4 Kraków"
+    },
+    {
+     "t": "16:45",
      "k": "market",
      "name": "Christmas market on the Main Square",
      "d": "Guides disagree on when the market ends: some say about 1 January, others 26 December, so check krakow.pl. Even without the stalls, the lit-up square is the place to start. Have a grzaniec (mulled wine) and try oscypek, smoked sheep's cheese with cranberry. Prices on the square are high, so have dinner elsewhere. On the hour, listen for the trumpet call (hejnał) from St Mary's tower.",
@@ -224,7 +235,7 @@
      "q": "Rynek Główny Kraków Christmas market"
     },
     {
-     "t": "17:15",
+     "t": "17:30",
      "k": "play",
      "name": "Optional: Pixel Planet",
      "d": "Optional, if you feel like it. An interactive game venue on the Main Square (Rynek Główny 30), good fun for a group of eight and the same whatever the weather; plan about 1.5 hours. Book a slot ahead and check the opening hours, which we could not confirm.",
@@ -549,14 +560,14 @@
   {
    "id": "d3",
    "n": "Wed 30 Dec",
-   "title": "The Wieliczka Salt Mine and a night out in the Old Town",
-   "theme": "The main event: the Wieliczka Salt Mine, 3.5 km of chambers and lakes carved in salt deep underground. Lunch by the mine and the brine graduation tower, then one ride back to the hotel for the big shop and a rest. In the evening, dinner and a bar and club night in the Old Town.",
+   "title": "The Wieliczka Salt Mine on two routes and a night out in the Old Town",
+   "theme": "The main event: two tours at the Wieliczka Salt Mine, the Miners' Route in the morning and the Tourist Route in the afternoon, with lunch between them. Tickets for both are booked in English for eight. Then back to the hotel to rest, dinner in the Old Town and a bar and club night.",
    "stops": [
     {
-     "t": "08:30",
+     "t": "09:30",
      "k": "home",
      "name": "Leave the hotel",
-     "d": "Breakfast is not included in the room. Pay for the hotel buffet (listings say about 60 zł, from 07:00) or pick something up at a Żabka on the way.",
+     "d": "Breakfast is not included in the room. Pay for the hotel buffet (listings say about 60 zł, from 07:00), or pick something up at a Żabka on the way. Leave at 09:30 so there is time if the roads are slow.",
      "ll": [
       50.0891,
       19.9808
@@ -564,27 +575,33 @@
      "q": "Hotel Swing Dobrego Pasterza 124 Kraków",
      "go": {
       "m": "taxi",
-      "by": "Two Bolt or Uber cars to Wieliczka",
+      "by": "Two Bolt or Uber cars to the Regis Shaft",
       "time": "about 30 min",
-      "d": "About 20 km to the salt mine, south-east of the city. By public transport: tram 16 to Dworzec Główny Tunel, then the SKA1 train to Wieliczka Rynek-Kopalnia (about 25 minutes; every 30 to 60 minutes, so check the timetable), then 5 minutes on foot; about an hour in all."
+      "d": "About 20 km to the salt mine, south-east of the city. Be at the Regis Shaft (pl. Kościuszki 9) by 10:30: the ticket says to go to the entrance 15 minutes before the start. By public transport: tram 16 to Dworzec Główny Tunel, then the SKA1 train to Wieliczka Rynek-Kopalnia (about 25 minutes; every 30 to 60 minutes, so check the timetable), then a short walk; about an hour in all."
      }
     },
     {
-     "t": "09:15",
+     "t": "10:45",
      "k": "mine",
-     "name": "Wieliczka Salt Mine: the Tourist Route",
-     "d": "The main event of the day. A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours. It is 17–18 °C underground, so wear layers and good shoes. Your tour company, Discover Cracow, is at Dembowskiego 7, two minutes from the Daniłowicz Shaft where the tours go down: check the start time and meeting point on your booking. Book ahead: this is the holiday week, the tours sell out and English tours are limited. Book the Discover Cracow tour for eight, or an English tour on wieliczka-saltmine.com, and set this stop to its start time. The mine is open 09:00–17:00.",
+     "name": "Wieliczka Salt Mine: the Miners' Route",
+     "d": "Your tickets: Miners' Route, individual tour, English, 30 December at 10:45. Meet at the Regis Shaft, pl. Kościuszki 9, 15 minutes before the start (10:30) with the tickets on your phone or printed. This is the hands-on route: you wear a helmet and a lamp and see the mine as the miners worked it. The official site says groups are small, from age 10, in Polish and English. Dress in layers and wear good shoes; it is cool underground. I could not confirm how long it lasts, so check the length on the ticket page: this plan assumes about three hours.",
      "ll": [
-      49.98458,
-      20.05668
+      49.9837,
+      20.0612
      ],
-     "q": "Salt Mines Tour Krakow by Discover Cracow Dembowskiego 7 Wieliczka"
+     "q": "Szyb Regis Wieliczka plac Kościuszki 9",
+     "go": {
+      "m": "walk",
+      "by": "Walk to the Daniłowicz Shaft and lunch",
+      "time": "about 5 min",
+      "d": "About 350 m, from the Regis Shaft to the street where the restaurants are (Daniłowicza and Dembowskiego)."
+     }
     },
     {
-     "t": "12:30",
+     "t": "14:00",
      "k": "eat",
      "name": "Lunch by the mine",
-     "d": "All three are at the mine.",
+     "d": "All three are within a few minutes of the Daniłowicz Shaft, where the next tour starts at 15:30. Plan to finish by about 15:00 and be at the shaft at 15:15.",
      "opts": [
       {
        "n": "Karczma Halit, Daniłowicza 9",
@@ -605,55 +622,55 @@
        "q": "Warzelnia Smaków Daniłowicza 13 Wieliczka"
       },
       {
-       "n": "Miners' Inn (Karczma Górnicza), underground",
-       "s": "restaurant on level III of the mine, open only to visitors on the Tourist Route: eat at the end of the tour, before the lift up",
+       "n": "Kopalnia Smaku, Dembowskiego 7",
+       "s": "restaurant in the heart of Wieliczka, close to the mine (reviewers rate it 4.3); check the menu and hours on Google Maps",
        "ll": [
-        49.98304,
-        20.0557
+        49.9846,
+        20.0566
        ],
-       "q": "Karczma Górnicza Kopalnia Soli Wieliczka"
+       "q": "Kopalnia Smaku Dembowskiego 7 Wieliczka"
       }
      ]
     },
     {
-     "t": "13:45",
+     "t": "14:50",
      "k": "park",
-     "name": "The brine graduation tower",
-     "d": "Five minutes from the mine: a tall wooden tower over which salt water from the mine trickles, so the air around it feels like sea air. Paid entry; open every day except 1 January; check the ticket office hours on kopalnia.pl.",
+     "name": "Optional: the brine graduation tower",
+     "d": "If lunch finishes early: a tall wooden tower over which salt water from the mine trickles, so the air around it feels like sea air; about 30 minutes. It is a separate, small ticket (sold at the tower, at the ticket machines and online), not part of your two tour tickets, and the tower is closed in bad weather. Check the 30 December hours on kopalnia.pl. Skip it if lunch runs long: be at the Daniłowicz Shaft by 15:15.",
      "ll": [
       49.98438,
       20.05212
      ],
      "q": "Tężnia solankowa Wieliczka",
      "go": {
-      "m": "taxi",
-      "by": "Two Bolt or Uber cars to the hotel",
-      "time": "about 35 min",
-      "d": "About 20 km back, straight to the shopping centre next to the hotel."
+      "m": "walk",
+      "by": "Walk to the Daniłowicz Shaft",
+      "time": "about 5 min",
+      "d": "Be at the Daniłowicz/Paderewski Shaft, ul. Daniłowicza 10, by 15:15."
      }
     },
     {
      "t": "15:30",
-     "k": "shop",
-     "name": "The big shop next to the hotel",
-     "d": "Shops close early on 31 December and nearly all are closed on 1 January, so buy food and drinks for New Year's Eve and New Year's Day now at a supermarket in the Krokus or Serenada shopping centre (Bora-Komorowskiego 37 and 41), a short walk from the hotel. Check their 30 December hours on Google Maps. You are coming straight from the mine, so this is the one stop between Wieliczka and the hotel.",
+     "k": "mine",
+     "name": "Wieliczka Salt Mine: the Tourist Route",
+     "d": "Your tickets: Tourist Route, individual tour, English, 30 December at 15:30. Meet at the Daniłowicz/Paderewski Shaft, ul. Daniłowicza 10, 15 minutes before the start (15:15). A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours, so you come out at about 18:00–18:30. It is 17–18 °C underground. The Miners' Inn restaurant on level III is open to Tourist Route visitors if anyone wants a snack at the end.",
      "ll": [
-      50.0905,
-      19.984
+      49.98458,
+      20.05668
      ],
-     "q": "Centrum Handlowe Krokus Bora-Komorowskiego 37 Kraków",
+     "q": "Kopalnia Soli Wieliczka Szyb Daniłowicza ul. Daniłowicza 10",
      "go": {
-      "m": "walk",
-      "by": "Walk to the hotel",
-      "time": "about 5 min",
-      "d": "The shopping centres are a short walk from the hotel."
+      "m": "taxi",
+      "by": "Two Bolt or Uber cars to the hotel",
+      "time": "about 35 min",
+      "d": "About 20 km back to the hotel. Order the cars as you come up in the lift."
      }
     },
     {
-     "t": "16:30",
+     "t": "19:15",
      "k": "home",
      "name": "Rest at the hotel",
-     "d": "Put the shopping away and rest: tonight runs until about 02:00.",
+     "d": "A short rest and a shower: you have been on your feet since the morning, and tonight runs until about 02:30.",
      "ll": [
       50.0891,
       19.9808
@@ -663,11 +680,11 @@
       "m": "tram",
       "by": "Tram 12 from Park Wodny to Basztowa LOT",
       "time": "about 20 min",
-      "d": "Leave about 19:00. Tram 12 to Basztowa LOT, then 5–10 minutes on foot to dinner."
+      "d": "Leave about 20:00. Tram 12 to Basztowa LOT, then 5–10 minutes on foot to dinner."
      }
     },
     {
-     "t": "19:30",
+     "t": "20:30",
      "k": "eat",
      "name": "Dinner in the Old Town",
      "d": "Casual and filling before a night out.",
@@ -702,7 +719,7 @@
      ]
     },
     {
-     "t": "21:30",
+     "t": "22:30",
      "k": "bar",
      "name": "Bar and club night",
      "d": "Black Gallery and Wódka are on the same street as Moaburger, a minute apart; Prozak 2.0 is 5 minutes away. Start with vodka shots, then go on. Check Prozak's programme and entry fee on its page.",
@@ -737,7 +754,7 @@
      ]
     },
     {
-     "t": "00:45",
+     "t": "01:30",
      "k": "eat",
      "name": "Late-night snack: the blue van sausage",
      "d": "A Kraków ritual after the bars. The blue van stands at the market hall on Grzegórzecka, on the way back to the hotel; it is cash only and closed on Sundays (30 December is a Wednesday). Przypiecek is by the Main Square and open round the clock.",
@@ -778,7 +795,7 @@
      }
     },
     {
-     "t": "01:45",
+     "t": "02:30",
      "k": "home",
      "name": "Back to the hotel",
      "d": "",
