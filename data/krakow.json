@@ -594,7 +594,7 @@
       "m": "walk",
       "by": "Walk to the Daniłowicz Shaft and lunch",
       "time": "about 5 min",
-      "d": "About 350 m, from the Regis Shaft to the street where the restaurants are (Daniłowicza and Dembowskiego)."
+      "d": "About 400 m, from the Regis Shaft to the street where the restaurants are (Daniłowicza and Dembowskiego)."
      }
     },
     {
@@ -655,10 +655,10 @@
      "name": "Wieliczka Salt Mine: the Tourist Route",
      "d": "Your tickets: Tourist Route, individual tour, English, 30 December at 15:30. Meet at the Daniłowicz/Paderewski Shaft, ul. Daniłowicza 10, 15 minutes before the start (15:15). A guided walk of 3.5 km through chambers, chapels and lakes carved in salt, with about 800 steps down and a lift back up; 2 to 3 hours, so you come out at about 18:00–18:30. It is 17–18 °C underground. The Miners' Inn restaurant on level III is open to Tourist Route visitors if anyone wants a snack at the end.",
      "ll": [
-      49.98458,
-      20.05668
+      49.98305,
+      20.0557
      ],
-     "q": "Kopalnia Soli Wieliczka Szyb Daniłowicza ul. Daniłowicza 10",
+     "q": "Szyb Daniłowicza Wieliczka ul. Daniłowicza 10",
      "go": {
       "m": "taxi",
       "by": "Two Bolt or Uber cars to the hotel",
