@@ -284,7 +284,7 @@
      "t": "21:00",
      "k": "bar",
      "name": "Cocktails, then back to the hotel",
-     "d": "Three bars within 5 minutes of the square.",
+     "d": "Three bars within 5 minutes of the square, and a games pub 10 minutes away.",
      "opts": [
       {
        "n": "TAG, Podwale 7",
@@ -312,6 +312,15 @@
         19.9357
        ],
        "q": "Piwnica pod Baranami Rynek Główny 27 Kraków"
+      },
+      {
+       "n": "Cosmic Games Pub, Karmelicka 27",
+       "s": "space-themed pub with more than 200 board games (free to borrow if you order drinks) plus console games, beer pong, table football and air hockey; a 10-minute walk from the square. I could not confirm the opening hours: check cosmicgames.pl or call (+48 782 101 823, from a listing), and book for eight",
+       "ll": [
+        50.06622,
+        19.93015
+       ],
+       "q": "Cosmic Games Pub Karmelicka 27 Kraków"
       }
      ],
      "go": {
