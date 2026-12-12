@@ -350,7 +350,7 @@
    "theme": "Tram 12 into town, a local market and breakfast, then down the Royal Route to Wawel Castle. Lunch on Plac Nowy and a walk through Kazimierz, then one ride east: real guns at the shooting range, the Park of a Million Lights after dark and dinner right next to it, close to the hotel. An early night.",
    "stops": [
     {
-     "t": "08:30",
+     "t": "07:45",
      "k": "home",
      "name": "Leave the hotel",
      "d": "",
@@ -367,10 +367,10 @@
      }
     },
     {
-     "t": "09:00",
+     "t": "08:15",
      "k": "eat",
      "name": "Stary Kleparz market and breakfast",
-     "d": "Walk through Stary Kleparz, the locals' food market since the Middle Ages, two minutes from the Basztowa LOT stop: fruit, pickles, cheese and pączki (Polish doughnuts). Buy an obwarzanek, the braided Kraków bagel, from a blue street cart for about 3 zł. Bread & Butter is 3 minutes from the market; the other two are on the way south.",
+     "d": "Walk through Stary Kleparz, the locals' food market since the Middle Ages, two minutes from the Basztowa LOT stop: fruit, pickles, cheese and pączki (Polish doughnuts). Buy an obwarzanek, the braided Kraków bagel, from a blue street cart for about 3 zł. Bread & Butter is 3 minutes from the market; the other two are on the way south. Opening hours of the stalls and cafés this early are not confirmed, so have a plan B nearby. Leave the market by 08:50 to be at the castle by 09:15.",
      "opts": [
       {
        "n": "Bread & Butter, Pędzichów 23",
@@ -402,10 +402,10 @@
      ]
     },
     {
-     "t": "10:00",
+     "t": "09:30",
      "k": "palace",
-     "name": "Wawel Castle: the Wawel for Enthusiasts ticket, entry at 10:00",
-     "d": "The group has the Wawel for Enthusiasts ticket with entry at 10:00. Be at the castle about 15 minutes earlier: the official page says the paper ticket is collected at The Lost Wawel, and the ticket has individual entry times, so check the time on it. Walk the Royal Route down Grodzka; Chimney Cake Bakery at Św. Gertrudy 24 is on the way. The ticket (199 zł, 149 zł reduced) covers all exhibitions open that day, with an audio guide for the Royal Private Apartments, the State Rooms, the Crown Treasury, the Armoury and the Castle Underground, and also the climb of the Sandomierska Tower and the exit through the Dragon's Den; the official page says about 5 hours. You can leave sooner, and the plan assumes you are out by about 13:00; if you stay longer, move lunch and Kazimierz later. Not confirmed: whether it includes the Between the Walls exhibition, whether the cathedral and its tombs are included (one source says it has a separate ticket), and whether the Dragon's Den is open in winter. The hill and the arcaded courtyard are free. The castle is open Tuesday to Sunday 9:00–17:00 and closed on 1 January. Leave down the path to the Vistula and the dragon statue, then walk along the river to Kazimierz.",
+     "name": "Wawel Castle: the Wawel for Enthusiasts ticket, entry at 09:30",
+     "d": "The ticket is the Wawel for Enthusiasts with entry at 09:30, and the plan is to be out of the castle by 13:00, about 3.5 hours. Be at The Lost Wawel by about 09:15: the official page says the paper ticket is collected there and that the entrance time on the ticket must be observed. From Stary Kleparz walk the Royal Route down Grodzka (about 25 minutes); Chimney Cake Bakery at Św. Gertrudy 24 is on the way. The ticket (199 zł, 149 zł reduced) covers all exhibitions open that day, with an audio guide for the Royal Private Apartments, the State Rooms, the Crown Treasury, the Armoury and the Castle Underground, plus the climb of the Sandomierska Tower and the exit through the Dragon's Den; the official page says about 5 hours, so with 3.5 hours do the big rooms first and keep the tower and the Dragon's Den exit for last, because the exit leads down towards the Vistula. Not confirmed: whether it includes the Between the Walls exhibition, whether the cathedral and its tombs are included (one source says it has a separate ticket), whether the Dragon's Den is open in winter, and whether any exhibition has its own time on the ticket. The hill and the arcaded courtyard are free. The castle is open Tuesday to Sunday 9:00–17:00 and closed on 1 January. After the exit walk along the river to Kazimierz.",
      "ll": [
       50.054,
       19.9354
