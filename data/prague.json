@@ -3,8 +3,8 @@
  "name": "Prague",
  "en": "Prague",
  "local": "Praha",
- "title": "Prague in December",
- "lead": "Three days on foot, away from the crowds: a library tower, quiet gardens, hill-top sunsets, local pubs and jazz cellars. The sun sets before 16:00, so the day is for sights and the evening for markets and bars.",
+ "title": "Prague, 14–17 December",
+ "lead": "Four days in Prague, Monday 14 to Thursday 17 December. The bus arrives on Monday between morning and noon, Tuesday has a festival at midday (time and place not known yet), Wednesday is the one free full day, and the flight home leaves on Thursday at 11:55. The sun sets before 16:00, so the day is for sights and the evening for markets and bars.",
  "lat": 50.08,
  "hours": [
   7,
@@ -16,6 +16,14 @@
  ],
  "facts": [
   [
+   "Dates",
+   "Monday 14 December: arrival by bus between morning and noon. Tuesday 15: a festival at midday, time and place not known. Wednesday 16: the free day. Thursday 17: flight FB302 leaves at 11:55."
+  ],
+  [
+   "Getting around",
+   "The hotel is in Chodov, at the south-east end of metro line C. Line C goes straight to Muzeum, at Wenceslas Square (about 15 minutes), where line A goes on to Můstek and the Old Town. The metro runs until about midnight; after that use a taxi or the night buses. A 24-hour ticket is cheaper than single rides on the days with many rides."
+  ],
+  [
    "Light",
    "Sunrise around 7:50, sunset around 15:50. The best light is around 15:00. All times are Prague time, one hour behind Bulgarian time."
   ],
@@ -25,7 +33,7 @@
   ],
   [
    "Markets",
-   "The main markets (Old Town Square and Wenceslas Square) usually run from 28 November to 6 January, 10:00–22:00; one guide says 20 November, so check prague.eu. The smaller ones close on 24 December: Náměstí Míru from 20 November, Náměstí Republiky from 25 November, Tylovo náměstí from 26 November. Each evening in this plan is a different market, and dinner and the bar come after it."
+   "The main markets (Old Town Square and Wenceslas Square) usually run from 28 November to 6 January, 10:00–22:00; one guide says 20 November, so check prague.eu. The smaller ones close on 24 December. In this plan the Old Town Square market is on Monday and the Wenceslas Square market on Tuesday."
   ],
   [
    "Closed in winter",
@@ -98,96 +106,58 @@
  "days": [
   {
    "id": "d1",
-   "n": "Day 1",
-   "title": "Quiet Old Town, Josefov and a sunset from Letná",
-   "theme": "Start before the crowds, find a few secret corners in the Old Town, watch the sun go down over the bridges from Letná hill, then end in a cocktail bar.",
+   "n": "Mon 14 Dec",
+   "title": "Arrive by bus, the Old Town clock and a night walk over the bridge",
+   "theme": "The bus arrives sometime between morning and noon. Drop the bags at the hotel, have lunch in the Old Town, see the Astronomical Clock, a chimney cake and the sunset on Charles Bridge, then the Christmas market, dinner and a jazz bar in Malá Strana.",
    "stops": [
     {
-     "t": "08:15",
-     "k": "walk",
-     "name": "Charles Bridge at first light",
-     "d": "Sunrise is around 7:50. In winter the bridge is almost empty in the early morning, unlike at midday. Walk to the middle and back, then turn towards the Old Town.",
+     "t": "11:00",
+     "k": "transit",
+     "name": "Arrive by bus (time not known yet)",
+     "d": "The exact time is not known: somewhere between morning and noon. Most long-distance coaches stop at Florenc, but check the ticket for the stop. Everything below shifts with the arrival: if the bus is early, leave the bags at the hotel reception (or go straight to lunch with them) and start the day from the lunch stop.",
      "ll": [
-      50.0865,
-      14.4114
+      50.0903,
+      14.4396
      ],
-     "q": "Charles Bridge Prague"
+     "q": "Praha ÚAN Florenc",
+     "go": {
+      "m": "metro",
+      "by": "Metro C from Florenc to Chodov",
+      "time": "about 25 min",
+      "d": "Line C runs straight from Florenc to Chodov. Buy a 24-hour ticket at the machine or with a contactless card at the gate. If the coach stops somewhere else, ask the driver or look at the ticket for the nearest metro."
+     }
     },
     {
-     "t": "09:00",
-     "k": "landmark",
-     "name": "Infinity Book Tower (Idiom) in the Municipal Library",
-     "d": "A round tower of books, built by Matej Krén in the library hall at Mariánské náměstí. It is free to see and went viral on TikTok and Instagram. Sources disagree on the opening times: most give Tuesday to Friday from 9:00 and Monday from 13:00, and the weekend hours conflict, so check the library website. The queue is about 30 minutes off-season.",
+     "t": "12:30",
+     "k": "home",
+     "name": "Drop the bags at the hotel",
+     "d": "Check-in time is not confirmed (hotels usually start around 14:00), so if the room is not ready, leave the bags at the reception. The hotel is in Chodov, in the south-east, about 35 minutes by metro from the Old Town.",
      "ll": [
-      50.0867,
-      14.4183
+      50.0312,
+      14.4905
      ],
-     "q": "Idiom Infinity Book Tower Municipal Library Prague"
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4",
+     "go": {
+      "m": "metro",
+      "by": "Metro C from Chodov to Muzeum, then metro A to Můstek",
+      "time": "about 30 min",
+      "d": "At Muzeum change from line C to line A (one stop to Můstek, at the foot of Wenceslas Square). The Old Town Square is a 5-minute walk from Můstek."
+     }
     },
     {
-     "t": "09:45",
+     "t": "13:30",
      "k": "eat",
-     "name": "Coffee or breakfast on Valentinská",
-     "d": "Three places on one street, 3 minutes from the square.",
+     "name": "Lunch in the Old Town",
+     "d": "Three places within ten minutes of the Old Town Square. Havelská Koruna is a cheap canteen that closes early in the evening; Lokál is a pub with draught beer. Come before 14:00 to avoid the queues.",
      "opts": [
       {
-       "n": "Liberica Cafe, Valentinská 10",
-       "s": "coffee",
+       "n": "Havelská Koruna, Havelská 23",
+       "s": "cheap Czech canteen lunch that locals queue for",
        "ll": [
-        50.0886,
-        14.4169
+        50.0846,
+        14.4232
        ],
-       "q": "Liberica Cafe Prague Valentinská",
-       "id": "ChIJ2YdNm-iUC0cRtBa1xNiWLhk"
-      },
-      {
-       "n": "Mistral Cafe, Valentinská 11",
-       "s": "coffee and brunch",
-       "ll": [
-        50.0883,
-        14.4163
-       ],
-       "q": "Mistral Cafe Prague",
-       "id": "ChIJ9XdFnuiUC0cR78EyLOsi128"
-      },
-      {
-       "n": "Coffee & Waffles, Valentinská 6",
-       "s": "breakfast all day",
-       "ll": [
-        50.088,
-        14.4168
-       ],
-       "q": "Coffee & Waffles Prague Valentinská",
-       "id": "ChIJRwWjouiUC0cRUzz0-DOQkQE"
-      }
-     ]
-    },
-    {
-     "t": "10:30",
-     "k": "walk",
-     "name": "Josefov, the Jewish Quarter",
-     "d": "Pařížská street and the old synagogues from outside. The museums are paid and closed on Saturday.",
-     "ll": [
-      50.09,
-      14.4186
-     ],
-     "q": "Josefov Prague Pařížská"
-    },
-    {
-     "t": "12:00",
-     "k": "eat",
-     "name": "Lunch where locals eat",
-     "d": "A pub, a butcher counter and a cheap canteen, all within ten minutes of each other. Come before 12:00; there are queues.",
-     "opts": [
-      {
-       "n": "Lokál Dlouhááá, Dlouhá 33",
-       "s": "Czech food and draught beer",
-       "ll": [
-        50.0907,
-        14.4258
-       ],
-       "q": "Lokál Dlouhááá Prague",
-       "id": "ChIJGWh--8GUC0cR4myQM-Wv3QI"
+       "q": "Havelská Koruna Prague"
       },
       {
        "n": "Naše maso, Dlouhá 39",
@@ -199,54 +169,90 @@
        "q": "Naše maso Dlouhá Prague"
       },
       {
-       "n": "Havelská Koruna, Havelská 23",
-       "s": "cheap Czech canteen lunch that locals queue for",
+       "n": "Lokál Dlouhááá, Dlouhá 33",
+       "s": "Czech food and draught beer",
        "ll": [
-        50.0846,
-        14.4232
+        50.0907,
+        14.4258
        ],
-       "q": "Havelská Koruna Prague"
+       "q": "Lokál Dlouhááá Prague",
+       "id": "ChIJGWh--8GUC0cR4myQM-Wv3QI"
       }
      ]
     },
     {
-     "t": "13:30",
-     "k": "walk",
-     "name": "Ungelt courtyard and the passages around Old Town Square",
-     "d": "Walk through the Týn courtyard (Ungelt), the old merchants' yard behind the Týn Church, and the arcades around the square. One local guide also lists the Hrzánská Arcade, reopened in 2024. All are free and much quieter than the square itself.",
+     "t": "15:00",
+     "k": "landmark",
+     "name": "Old Town Square and the Astronomical Clock",
+     "d": "The medieval clock on the Old Town Hall tower puts on its show of the twelve apostles on the hour, so be in front of it a few minutes before 15:00. The square also has the twin towers of the Týn Church, which are lit at night, and the Jan Hus monument. The hourly show times in winter and the ticket for the tower are not confirmed.",
      "ll": [
-      50.0881,
-      14.4233
+      50.087,
+      14.4208
      ],
-     "q": "Ungelt Týn courtyard Prague"
+     "q": "Prague Astronomical Clock Old Town Square"
     },
     {
-     "t": "15:00",
+     "t": "15:20",
+     "k": "eat",
+     "name": "A chimney cake on the way to the bridge",
+     "d": "Staropražské tradiční Trdlo sells chimney cakes (trdlo) filled with ice cream, fruit or sauce. The Karlova street shop is on the walk from the square to the bridge, about 12 minutes; the other two are at either end of the route.",
+     "opts": [
+      {
+       "n": "Staropražské tradiční Trdlo, Karlova 165/13",
+       "s": "chimney cake (trdlo) with ice cream or toppings, on the way to the bridge; check the hours",
+       "ll": [
+        50.0862,
+        14.4177
+       ],
+       "q": "Staropražské tradiční Trdlo Karlova 13 Praha"
+      },
+      {
+       "n": "Staropražské tradiční Trdlo, Mostecká 55/3",
+       "s": "the same shop at the Malá Strana end of the bridge",
+       "ll": [
+        50.0885,
+        14.4095
+       ],
+       "q": "Staropražské tradiční Trdlo Mostecká 3 Praha"
+      },
+      {
+       "n": "Staropražské tradiční Trdlo, Na Můstku 383/1",
+       "s": "the same shop at the Můstek end of Wenceslas Square",
+       "ll": [
+        50.0847,
+        14.4236
+       ],
+       "q": "Staropražské tradiční Trdlo Na Můstku 1 Praha"
+      }
+     ]
+    },
+    {
+     "t": "15:40",
      "k": "view",
-     "name": "Sunset from the Letná terrace",
-     "d": "Walk across the Čechův bridge (about 20 minutes) and climb the stairs to Letná. The terrace near the Hanavský pavilion frames the bridges, the river and the Old Town roofs; the sun sets at about 15:50. The Letná beer garden is closed in winter, and the park is big enough that it rarely feels crowded.",
+     "name": "Charles Bridge at sunset",
+     "d": "Walk to the middle of the bridge. The sun sets at about 15:50 and the castle lights go on soon after, so you get the castle in daylight, in the dusk and lit up in one visit. Mind pickpockets in the crowd.",
      "ll": [
-      50.0958,
-      14.4157
+      50.0865,
+      14.4114
      ],
-     "q": "Letná Park Prague Hanavský pavilon"
+     "q": "Charles Bridge Prague"
     },
     {
      "t": "16:45",
      "k": "market",
-     "name": "Christmas market on Wenceslas Square",
-     "d": "The other big market of the city, on the boulevard below the National Museum: mulled wine, sausages and chimney cakes, lit up after dark. It usually runs from 28 November to 6 January, 10:00–22:00. In the 2025/26 season only the lower part of the square hosted it because of renovation, so check. About 15 minutes' walk from the Old Town.",
+     "name": "Christmas market on Old Town Square",
+     "d": "Walk back across the bridge (about 15 minutes) to the biggest market of the city: mulled wine (svařák), sausages, potato pancakes and baked bread, with the tree and the lit towers of the Týn Church. It usually runs from 28 November to 6 January, 10:00–22:00; check prague.eu.",
      "ll": [
-      50.0815,
-      14.4285
+      50.0873,
+      14.4219
      ],
-     "q": "Wenceslas Square Christmas market Prague"
+     "q": "Old Town Square Christmas market Prague"
     },
     {
-     "t": "19:30",
+     "t": "19:00",
      "k": "eat",
-     "name": "Dinner",
-     "d": "Two are in the Old Town, one is a famous literary pub. Book ahead, or come early for the pub.",
+     "name": "Dinner in the Old Town",
+     "d": "Three Czech restaurants and pubs within a few minutes of the square. For a group of unknown size, call or write a day before; the pub is better early.",
      "opts": [
       {
        "n": "Restaurace Mlejnice, Kožná 14",
@@ -280,75 +286,245 @@
      ]
     },
     {
-     "t": "21:30",
+     "t": "21:00",
      "k": "bar",
-     "name": "A drink after dinner",
-     "d": "Three cocktail bars within ten minutes of each other. Book a table in advance: one guide says Hemingway Bar stops taking reservations at 21:00 and has a queue by 22:00 at weekends. AnonymouS Bar also has a line most Saturdays.",
+     "name": "Jazz or a late drink in Malá Strana",
+     "d": "Walk back over the lit Charles Bridge, with the castle above you. Three bars within five minutes of each other: a jazz and blues cellar, a long-running bar with many spirits, and a courtyard café-bar. Check the jazz programme.",
      "opts": [
       {
-       "n": "Hemingway Bar, Karolíny Světlé 26",
-       "s": "classic cocktail bar, open from the early evening; reserve a table",
+       "n": "U Malého Glena, Karmelitská 23",
+       "s": "small jazz and blues cellar; some nights free entry",
        "ll": [
-        50.0825,
-        14.4156
+        50.0838,
+        14.4047
        ],
-       "q": "Hemingway Bar Prague Karolíny Světlé"
+       "q": "U Malého Glena Prague Karmelitská"
       },
       {
-       "n": "Black Angel's Bar, Staroměstské nám. 29",
-       "s": "medieval cellar under the Hotel U Prince; enter through the hotel lobby",
+       "n": "Blue Light Bar, Josefská 1",
+       "s": "long-running bar with many spirits, open until 03:00",
+       "ll": [
+        50.0885,
+        14.4048
+       ],
+       "q": "Blue Light Bar Prague Josefská"
+      },
+      {
+       "n": "Café Club Míšeňská, Míšeňská 3",
+       "s": "courtyard café-bar, open until midnight",
        "ll": [
         50.0877,
-        14.4216
+        14.408
        ],
-       "q": "Black Angel's Bar Prague U Prince"
-      },
-      {
-       "n": "AnonymouS Bar, Michalská 12",
-       "s": "hacker-themed bar with a puzzle menu, open until 02:00",
-       "ll": [
-        50.0862,
-        14.419
-       ],
-       "q": "AnonymouS Bar Prague Michalská"
+       "q": "Café Club Míšeňská Prague",
+       "id": "ChIJF5uR_uOUC0cRUtzknVj7Xqw"
       }
-     ]
+     ],
+     "go": {
+      "m": "metro",
+      "by": "Metro A from Malostranská to Muzeum, then metro C to Chodov",
+      "time": "about 40 min door to door",
+      "d": "Malostranská is at the foot of the castle hill, a 10-minute walk from the bars. The metro runs until about midnight; after that a taxi or the night bus. Check the last train."
+     }
+    },
+    {
+     "t": "23:15",
+     "k": "home",
+     "name": "Back at the hotel",
+     "d": "Chodov, in the south-east of the city.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4"
     }
    ]
   },
   {
    "id": "d2",
-   "n": "Day 2",
-   "title": "Castle, Strahov, Petřín and a garden with peacocks",
-   "theme": "Start at the castle before the groups, take the quiet back lanes to Strahov, walk up Petřín, finish in the Malá Strana gardens and listen to jazz in a cellar.",
+   "n": "Tue 15 Dec",
+   "title": "A quiet morning at Vyšehrad, the festival and an evening at Wenceslas Square",
+   "theme": "The middle of the day is blocked for the festival; its time and place are not known yet. The morning is a short trip to Vyšehrad on the same metro line as the hotel. In the evening the market on Wenceslas Square, dinner and a Harry Potter style bar.",
+   "stops": [
+    {
+     "t": "09:30",
+     "k": "home",
+     "name": "Breakfast and leave the hotel",
+     "d": "Whether breakfast is included is not known; if not, there is a big shopping centre by Chodov metro with cafés. The hotel is in Chodov, in the south-east.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4",
+     "go": {
+      "m": "metro",
+      "by": "Metro C from Chodov to Vyšehrad",
+      "time": "about 15 min",
+      "d": "Line C, no change. From the Vyšehrad station it is a 10-minute walk to the fortress."
+     }
+    },
+    {
+     "t": "10:00",
+     "k": "landmark",
+     "name": "Vyšehrad fortress, basilica and cemetery",
+     "d": "A hill fort over the Vltava, 1.5 km from the centre and much quieter than the castle. The grounds are free; inside are the Basilica of St Peter and St Paul and the Vyšehrad cemetery, where Smetana, Dvořák and Mucha are buried. The ramparts have views of the river and the castle. Opening times and tickets of the basilica and the cemetery in winter are not confirmed.",
+     "ll": [
+      50.0644,
+      14.4197
+     ],
+     "q": "Vyšehrad Prague fortress",
+     "go": {
+      "m": "metro",
+      "by": "Walk to Vyšehrad station, metro C to Muzeum, or a taxi",
+      "time": "about 30 min",
+      "d": "The place of the festival is not known yet; update the route when it is."
+     }
+    },
+    {
+     "t": "12:00",
+     "k": "party",
+     "name": "Festival (time and place not known yet)",
+     "d": "The festival blocks the middle of the day. The time and place are not known yet, so the pin is only a placeholder at the hotel. When they are known, move the pin and the time, and shift the evening below. Everything after this stop is optional, depending on how long it lasts and how tired people are.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4",
+     "go": {
+      "m": "metro",
+      "by": "Metro to Muzeum (line C or A, depending on where the festival is)",
+      "time": "about 15–30 min",
+      "d": "Muzeum is at the foot of Wenceslas Square. Change the route when the place is known."
+     }
+    },
+    {
+     "t": "17:00",
+     "k": "market",
+     "name": "Christmas market on Wenceslas Square",
+     "d": "The other big market of the city, on the boulevard below the National Museum, with mulled wine, sausages and chimney cakes, lit after dark. It is next to the Muzeum metro station, on the hotel line. It usually runs from 28 November to 6 January, 10:00–22:00.",
+     "ll": [
+      50.0815,
+      14.4285
+     ],
+     "q": "Wenceslas Square Christmas market Prague"
+    },
+    {
+     "t": "19:00",
+     "k": "eat",
+     "name": "Dinner near Wenceslas Square",
+     "d": "Výtopna is the railway restaurant, where small trains bring the drinks and food to the table, so it is the fun choice; for a group of unknown size book on vytopna.cz or by phone. The other two are classic pubs and cafés within ten minutes.",
+     "opts": [
+      {
+       "n": "Výtopna Railway Restaurant, Václavské náměstí 56",
+       "s": "model trains carry the drinks and food to the tables along a long bar; the site lists 11:00–24:00 every day; book through vytopna.cz, otherwise there can be a long wait; the number of seats for a big group is not known",
+       "ll": [
+        50.0812,
+        14.4284
+       ],
+       "q": "Výtopna Railway Restaurant Václavské náměstí 56 Praha"
+      },
+      {
+       "n": "U Pinkasů, Jungmannova 16",
+       "s": "old Pilsner Urquell pub close to Wenceslas Square; check the opening hours",
+       "ll": [
+        50.0822,
+        14.4236
+       ],
+       "q": "U Pinkasů Jungmannova Praha"
+      },
+      {
+       "n": "Café Louvre, Národní 22",
+       "s": "big old café-restaurant with high ceilings, open for food and coffee; check the hours",
+       "ll": [
+        50.0819,
+        14.4192
+       ],
+       "q": "Café Louvre Národní 22 Praha"
+      }
+     ]
+    },
+    {
+     "t": "21:00",
+     "k": "bar",
+     "name": "A Harry Potter style bar in Vinohrady",
+     "d": "Magická sova is a bar inspired by wizards and magic; the owners say it is not an official Harry Potter bar. It is about 15 minutes from Wenceslas Square by metro A (Flora or Jiřího z Poděbrad) and a short walk. The other two bars are in nearby Žižkov.",
+     "opts": [
+      {
+       "n": "Magická sova, Slezská 981/57",
+       "s": "bar inspired by wizards and magic (the owners say it is not an official Harry Potter bar); its site gives 16:00–22:00 Monday to Thursday and Sunday and 16:00–23:30 on Friday and Saturday; coordinates are approximate",
+       "ll": [
+        50.0786,
+        14.45
+       ],
+       "q": "Magická sova Slezská 57 Praha"
+      },
+      {
+       "n": "Bukowski's Bar, Bořivojova 86",
+       "s": "cocktail bar, a favourite of locals and expats",
+       "ll": [
+        50.0852,
+        14.4439
+       ],
+       "q": "Bukowski's Bar Prague Bořivojova"
+      },
+      {
+       "n": "Tiki Taky, Cimburkova 22",
+       "s": "tiki bar, open late",
+       "ll": [
+        50.0864,
+        14.4488
+       ],
+       "q": "Tiki Taky Prague Cimburkova"
+      }
+     ],
+     "go": {
+      "m": "metro",
+      "by": "Metro A to Muzeum, then metro C to Chodov",
+      "time": "about 30 min door to door",
+      "d": "The metro runs until about midnight; check the last train, or take a taxi."
+     }
+    },
+    {
+     "t": "23:00",
+     "k": "home",
+     "name": "Back at the hotel",
+     "d": "Chodov, in the south-east of the city.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "n": "Wed 16 Dec",
+   "title": "The free day: castle, Strahov, Petřín, the Dancing House and a boat trip",
+   "theme": "The one sure full free day. The castle and the Strahov library in the morning, Petřín and Kampa in the afternoon with the sunset at about 15:50, then the Dancing House, a boat trip, dinner at U Dvou koček and the helmet bar. Drop Petřín or the boat if the day gets long.",
    "stops": [
     {
      "t": "08:45",
      "k": "palace",
      "name": "Prague Castle",
-     "d": "Be at the second courtyard before 9:00. The grounds are free from 6 to 22, paid buildings are open from 9 to 16. A Circuit B ticket is from 250 CZK, Circuit A from 350 CZK, valid for two days. Tuesday and Wednesday are quietest.",
+     "d": "From the hotel: metro C to Muzeum, metro A to Malostranská, then tram 22 or a walk uphill, about 55 minutes in all; leave by 07:50. Be at the second courtyard before 9:00. The grounds are free from 6 to 22, paid buildings are open from 9 to 16. A Circuit B ticket is from 250 CZK, Circuit A from 350 CZK, valid for two days. Wednesday is one of the quietest days.",
      "ll": [
       50.0909,
       14.4005
      ],
-     "q": "Prague Castle"
+     "q": "Prague Castle",
+     "go": {
+      "m": "walk",
+      "by": "Walk to Strahov through Nový Svět",
+      "time": "about 25 min",
+      "d": "Past Loreta Square and Nový Svět, a quiet cobbled lane."
+     }
     },
     {
      "t": "10:15",
-     "k": "walk",
-     "name": "Nový Svět, the quiet lane behind the castle",
-     "d": "A short walk from Loreta Square, a cobbled lane of small houses under the Černín Palace gardens. It is a residential street, so stay quiet; it is usually very peaceful.",
-     "ll": [
-      50.0905,
-      14.3962
-     ],
-     "q": "Nový Svět Prague Hradčany"
-    },
-    {
-     "t": "10:45",
      "k": "museum",
-     "name": "Strahov Library and Monastery",
-     "d": "The Baroque library is open daily from 9:00 to 17:00 and closed on 24 and 25 December. On the normal ticket you look into the halls from the doorway; the price is about 220 CZK, but guides quote 180–350 CZK.",
+     "name": "Strahov Library, the Basilica and the monastery",
+     "d": "The Baroque library of the Strahov Monastery, with the painted ceiling of the Philosophical Hall, is often called one of the most beautiful libraries in the world. Next to it is the Basilica of the Assumption of the Virgin Mary. The library is open daily from 9:00 to 17:00 and closed on 24 and 25 December. On the normal ticket you look into the halls from the doorway; the price is about 220 CZK, but guides quote 180–350 CZK. Opening times of the basilica are not confirmed. Nový Svět, the quiet lane behind the castle, is on the way here.",
      "ll": [
       50.0865,
       14.3883
@@ -392,339 +568,228 @@
      ]
     },
     {
-     "t": "13:30",
+     "t": "13:15",
      "k": "view",
      "name": "Petřín hill and tower",
-     "d": "Walk up from Strahov through the park, about 15 minutes. The tower is open from 10:00 to 18:00 in December (city website; 10:00–15:00 on 24 December). The funicular was closed from September 2024 and was due to reopen in 2026; check whether it runs, or walk.",
+     "d": "Walk up from Strahov through the park, about 15 minutes. The tower is open from 10:00 to 18:00 in December (city website). The funicular reopened on 22 September 2026 after two years and runs daily 7:00–22:15, every 10 minutes (operator DPP); it is closed for maintenance from time to time, so check dpp.cz on the day. From the top, go down by funicular to Újezd, with the city below: it saves the walk and brings you out next to Kampa. Going down it does not stop at Nebozízek.",
      "ll": [
       50.0835,
       14.3951
      ],
      "q": "Petrin Tower Prague",
-     "id": "ChIJd71LDf2UC0cRkcGvwf8x33E"
+     "id": "ChIJd71LDf2UC0cRkcGvwf8x33E",
+     "go": {
+      "m": "ride",
+      "by": "Funicular from Petřín down to Újezd, then walk to Kampa",
+      "time": "about 15 min",
+      "d": "The funicular ride is about 4 minutes; Kampa is a 5-minute walk from the lower station. If the funicular is closed, walk down through the park."
+     }
     },
     {
-     "t": "15:00",
+     "t": "14:45",
      "k": "park",
-     "name": "Kampa, Vojan Gardens and Prague's narrowest street",
-     "d": "On the way down from Petřín, cross Kampa island and the John Lennon Wall. Then Vojan Gardens: the oldest partly preserved garden in Prague, free, with peacocks and a chapel built like a stalactite cave. Enter from U Lužického semináře. In December it is open only from 8:00 to 16:00, so go in by 15:30. The gap in the wall nearby is Prague's narrowest street, which went viral on TikTok; it has a traffic light because only one person fits at a time.",
+     "name": "Kampa, Vojan Gardens, the narrowest street and the sunset by the Čertovka",
+     "d": "On the way down from Petřín, cross Kampa island and the John Lennon Wall. Prague's narrowest street is a passage by the Čertovka stream next to a restaurant, about 70 cm wide and with a pedestrian traffic light (the exact spot is not checked). Then Vojan Gardens: the oldest partly preserved garden in Prague, free, with peacocks and a chapel built like a stalactite cave. Enter from U Lužického semináře; the gardens close at 16:00 in December. The sun sets at about 15:50: stand by the Čertovka mill stream or on the bank by the bridge and watch the sky over the castle.",
      "ll": [
       50.0878,
       14.4087
      ],
-     "q": "Vojanovy sady Prague"
+     "q": "Vojanovy sady Prague",
+     "go": {
+      "m": "walk",
+      "by": "Walk south along the river to the Dancing House",
+      "time": "about 25 min",
+      "d": "Along Janáčkovo nábřeží, past the Jiráskův bridge. Tram 17 on the embankment is the shortcut."
+     }
     },
     {
-     "t": "15:50",
-     "k": "view",
-     "name": "Sunset on the Malá Strana bank by the Čertovka",
-     "d": "The sun sets at about 15:50. Stand by the Čertovka mill stream or on the bank by the bridge and watch the sky over the castle.",
+     "t": "16:30",
+     "k": "landmark",
+     "name": "The Dancing House",
+     "d": "The glass and concrete building that looks like a pair of dancers (Ginger and Fred), by Frank Gehry and Vlado Milunić. It is best seen from the embankment, in the dusk. Its terrace and the restaurant on top are paid; opening times in winter are not confirmed.",
      "ll": [
-      50.0868,
-      14.4097
+      50.0755,
+      14.4141
      ],
-     "q": "Čertovka Prague Malá Strana"
+     "q": "Dancing House Prague",
+     "go": {
+      "m": "tram",
+      "by": "Tram 17 along the embankment, or walk, to the Old Town piers",
+      "time": "about 15 min",
+      "d": "The piers are on the Old Town bank of the river near the Čechův bridge. Boarding points depend on the company, so check the ticket."
+     }
     },
     {
-     "t": "16:45",
-     "k": "market",
-     "name": "Christmas market on Old Town Square",
-     "d": "Walk back over the lit Charles Bridge (about 20 minutes) to the biggest market of the city: mulled wine (svařák), sausage, potato pancakes, baked bread and trdelník, with the tree and the lit towers. It usually runs from 28 November to 6 January, 10:00–22:00 (one guide says it opens on 20 November; check prague.eu).",
+     "t": "17:15",
+     "k": "landmark",
+     "name": "A boat trip on the Vltava",
+     "d": "Several companies run trips of about one hour from the piers on the Old Town bank, with the castle and the bridges lit up. In winter there are fewer sailings, and the price and the times are not confirmed; check on the day and book if the group is big. Take warm clothes, the deck can be cold.",
      "ll": [
-      50.0873,
-      14.4219
+      50.0917,
+      14.4162
      ],
-     "q": "Old Town Square Christmas market Prague"
+     "q": "Vltava river cruise Prague Čechův most pier",
+     "go": {
+      "m": "walk",
+      "by": "Walk to Uhelný trh",
+      "time": "about 15 min",
+      "d": "Along Smetanovo nábřeží and then Karlova street to Uhelný trh, a small square in the Old Town."
+     }
     },
     {
-     "t": "19:30",
+     "t": "19:00",
      "k": "eat",
-     "name": "Dinner in Malá Strana",
-     "d": "Walk back over the bridge. Three places in Malá Strana: a grand café-restaurant at the foot of Petřín and two Czech restaurants.",
+     "name": "Dinner in the Old Town",
+     "d": "U Dvou koček is a beer hall with Pilsner Urquell on tap; the other two are repeats from other days and are close to it. For a group of unknown size, call a day before and ask for a long table.",
      "opts": [
       {
-       "n": "Café Savoy, Vítězná 5",
-       "s": "grand classic café-restaurant at the foot of Petřín",
+       "n": "U Dvou koček, Uhelný trh 415/10",
+       "s": "Old Town beer hall with Pilsner Urquell on tap; listings give 11:00–23:00 every day; roast duck with dumplings and red cabbage is on the photo that was shared; for a large group ask for a long table",
        "ll": [
-        50.0803,
-        14.4061
+        50.08218,
+        14.41805
        ],
-       "q": "Café Savoy Prague Vítězná"
+       "q": "U Dvou koček Uhelný trh 10 Praha"
       },
       {
-       "n": "Tlustá myš, Všehrdova 19",
-       "s": "Czech food, near Újezd",
+       "n": "Café Louvre, Národní 22",
+       "s": "big old café-restaurant with high ceilings, open for food and coffee; check the hours",
        "ll": [
-        50.083,
-        14.4056
+        50.0819,
+        14.4192
        ],
-       "q": "Tlustá myš Prague Všehrdova",
-       "id": "ChIJg3iEVOOUC0cRGqR-ikc7Trw"
+       "q": "Café Louvre Národní 22 Praha"
       },
       {
-       "n": "U Glaubiců, Malostranské nám. 5",
-       "s": "Czech food on the square",
+       "n": "Restaurace Mincovna, Staroměstské nám. 7",
+       "s": "right on the square, Czech food",
        "ll": [
-        50.0877,
-        14.4035
+        50.0883,
+        14.4213
        ],
-       "q": "U Glaubiců Prague",
-       "id": "ChIJXXFEO-KUC0cRXxm7CSQYrzM"
+       "q": "Restaurace Mincovna Prague",
+       "id": "ChIJm2N1DumUC0cR_7qczhYWur4"
       }
      ]
     },
     {
-     "t": "21:30",
+     "t": "21:15",
      "k": "bar",
-     "name": "Jazz or a late drink",
-     "d": "Three bars within ten minutes of each other. U Malého Glena is a small blues and jazz cellar; check the programme and start time.",
+     "name": "The helmet bar, or two cocktail bars close by",
+     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu (its sister bar, Shrink's Office, is a different bar on Jungmannova 11). The Alchemist Bar is near Můstek. Ask in advance if there is a table for a big group.",
      "opts": [
       {
-       "n": "U Malého Glena, Karmelitská 23",
-       "s": "small jazz and blues cellar; some nights free entry",
+       "n": "My People Bar, Michalská 970/20",
+       "s": "the helmet bar: you wear a helmet and a raincoat, drink three shots and other guests hit the helmet; about 660 CZK was listed (old price); you sign a waiver, and some reviews warn about head injuries; check the hours",
        "ll": [
-        50.0838,
-        14.4047
+        50.0864,
+        14.4194
        ],
-       "q": "U Malého Glena Prague Karmelitská"
+       "q": "My People Bar Michalská 20 Praha"
       },
       {
-       "n": "Blue Light Bar, Josefská 1",
-       "s": "long-running bar with many spirits, open until 03:00",
+       "n": "AnonymouS Bar, Michalská 12",
+       "s": "hacker-themed bar with a puzzle menu, open until 02:00",
        "ll": [
-        50.0885,
-        14.4048
+        50.0862,
+        14.419
        ],
-       "q": "Blue Light Bar Prague Josefská"
+       "q": "AnonymouS Bar Prague Michalská"
       },
       {
-       "n": "Café Club Míšeňská, Míšeňská 3",
-       "s": "courtyard café-bar, open until midnight",
+       "n": "The Alchemist Bar, Provaznická 386/1",
+       "s": "cocktail bar with showy drinks (flames, smoke); listings give 19:00–02:00 Sunday to Thursday, but sources differ, so check before going; about 7 minutes from Michalská, near Můstek",
        "ll": [
-        50.0877,
-        14.408
+        50.0846,
+        14.4229
        ],
-       "q": "Café Club Míšeňská Prague",
-       "id": "ChIJF5uR_uOUC0cRUtzknVj7Xqw"
+       "q": "The Alchemist Bar Provaznická 1 Praha"
       }
-     ]
+     ],
+     "go": {
+      "m": "metro",
+      "by": "Metro A from Můstek to Muzeum, then metro C to Chodov",
+      "time": "about 40 min door to door",
+      "d": "Michalská is a 5-minute walk from Můstek. The metro runs until about midnight; check the last train, or take a taxi."
+     }
+    },
+    {
+     "t": "23:30",
+     "k": "home",
+     "name": "Back at the hotel",
+     "d": "Chodov, in the south-east of the city.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4"
     }
    ]
   },
   {
-   "id": "d3",
-   "n": "Day 3",
-   "title": "Vinohrady, Žižkov and the Vítkov sunset",
-   "theme": "A local day away from the centre: a neighbourhood market, a vineyard park, the TV tower, a sunset on Vítkov hill and the pubs of Žižkov.",
+   "id": "d4",
+   "n": "Thu 17 Dec",
+   "title": "Back to Sofia: flight FB302 at 11:55",
+   "theme": "Check out early and go to the airport. The flight FB302 leaves Prague at 11:55 and lands in Sofia at 14:45, Sofia time (one hour ahead of Prague).",
    "stops": [
     {
-     "t": "10:00",
-     "k": "eat",
-     "name": "Breakfast or coffee in Vinohrady",
-     "d": "A sourdough bakery, a classic breakfast café and a brunch spot, all in Vinohrady. Pekárna Praktika has no sign outside, mills its own flour and sells out early, so go first.",
-     "opts": [
-      {
-       "n": "Pekárna Praktika, Bělehradská 66",
-       "s": "sourdough bakery with heritage-grain loaves; open Tuesday to Saturday, sells out within a couple of hours",
-       "ll": [
-        50.0713,
-        14.4392
-       ],
-       "q": "Pekárna Praktika Bělehradská Prague"
-      },
-      {
-       "n": "Zanzibar, near náměstí Míru",
-       "s": "café open since 1995; known for breakfast and pancakes",
-       "ll": [
-        50.0763,
-        14.4369
-       ],
-       "q": "Zanzibar cafe Vinohrady Prague"
-      },
-      {
-       "n": "Bistro Café Laskavá, Vinohrady",
-       "s": "brunch all day, from 8:00 (9:00 at weekends)",
-       "ll": [
-        50.0759,
-        14.4429
-       ],
-       "q": "Bistro Café Laskavá Prague Vinohrady"
-      }
-     ]
-    },
-    {
-     "t": "10:45",
-     "k": "church",
-     "name": "Church of St Ludmila at náměstí Míru",
-     "d": "The Neo-Gothic church on Vinohrady's main square, with two tall spires. The square is the centre of the district; the market here is in the evening.",
+     "t": "07:45",
+     "k": "home",
+     "name": "Check out and leave for the airport",
+     "d": "Be at the airport about two hours before the flight, so by about 09:55 (check this on the ticket and on the airline's page). Pack the night before.",
      "ll": [
-      50.0752,
-      14.4377
+      50.0312,
+      14.4905
      ],
-     "q": "Church of St Ludmila Náměstí Míru Prague"
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4",
+     "go": {
+      "m": "taxi",
+      "by": "Taxi or Bolt to Václav Havel Airport",
+      "time": "about 35–45 min",
+      "d": "The easiest for a group with bags is two cars. By public transport: metro C and A to Nádraží Veleslavín, then bus 119 to the airport; about 1 hour 15 minutes. Leave earlier on the public route."
+     }
     },
     {
-     "t": "11:30",
-     "k": "park",
-     "name": "Havlíčkovy sady (Grébovka) and its vineyard",
-     "d": "A landscaped hill park with a vineyard, a wooden gazebo and a wine cellar. In winter the vines are bare and the park is quiet. Opening times of the cellar and the grotto in winter are not confirmed.",
+     "t": "09:00",
+     "k": "transit",
+     "name": "Václav Havel Airport Prague (PRG)",
+     "d": "Check in and drop the bags. Check the terminal on the ticket. There are cafés and shops after security if there is time.",
      "ll": [
-      50.0697,
-      14.4467
+      50.1008,
+      14.26
      ],
-     "q": "Havlíčkovy sady Grébovka Prague"
+     "q": "Václav Havel Airport Prague"
     },
     {
-     "t": "12:45",
-     "k": "eat",
-     "name": "Lunch in Vinohrady",
-     "d": "Three Czech places in Vinohrady. They are mostly listed in local guides, so check that they are open.",
-     "opts": [
-      {
-       "n": "Restaurace Matylda, Londýnská 52",
-       "s": "Czech food, well rated",
-       "ll": [
-        50.0768,
-        14.4412
-       ],
-       "q": "Restaurace Matylda Londýnská Prague"
-      },
-      {
-       "n": "Vycep Vinohrady, Korunní 92",
-       "s": "modern Czech food",
-       "ll": [
-        50.0744,
-        14.4476
-       ],
-       "q": "Vycep Vinohrady Korunní Prague"
-      },
-      {
-       "n": "Hostinec U Vodoucha, Vinohrady",
-       "s": "Czech pub food and a good beer list",
-       "ll": [
-        50.0775,
-        14.4423
-       ],
-       "q": "Hostinec U Vodoucha Prague Vinohrady"
-      }
-     ]
-    },
-    {
-     "t": "14:15",
-     "k": "park",
-     "name": "Riegrovy sady",
-     "d": "A hill park above the city with views of the castle. It is a favourite spot for sunset among locals and is busy on warm evenings; in December it is much quieter. Walk through on your way to Žižkov.",
+     "t": "11:55",
+     "k": "transit",
+     "name": "Flight FB302 Prague → Sofia",
+     "d": "Departs at 11:55 (Prague time). Lands in Sofia at 14:45, Sofia time.",
      "ll": [
-      50.0792,
-      14.4425
+      50.1008,
+      14.26
      ],
-     "q": "Riegrovy sady Prague"
-    },
-    {
-     "t": "15:15",
-     "k": "view",
-     "name": "Sunset on Vítkov hill",
-     "d": "A local guide calls it a favourite for the best sunset panorama over the city, free and usually without crowds. The statue of Jan Žižka on horseback is one of the largest in the world. Opening times of the National Monument building are not confirmed, so plan on the outdoor view.",
-     "ll": [
-      50.0877,
-      14.4505
-     ],
-     "q": "Vítkov National Monument Prague"
-    },
-    {
-     "t": "16:15",
-     "k": "landmark",
-     "name": "Žižkov TV Tower",
-     "d": "The 1980s tower with giant crawling babies on its legs. The observation deck costs about 350 CZK; guides give opening times from 9:00 to 23:30 or midnight, so check before you go. The view at dusk is good.",
-     "ll": [
-      50.0813,
-      14.4506
-     ],
-     "q": "Žižkov Television Tower Prague"
-    },
-    {
-     "t": "17:45",
-     "k": "market",
-     "name": "Christmas market on náměstí Míru",
-     "d": "The local Christmas market on Vinohrady's main square, usually from 20 November to 24 December, about 10:00–20:00, so it closes after Christmas Eve. It is smaller and more local than the Old Town market. About 20 minutes' walk from the TV Tower.",
-     "ll": [
-      50.0752,
-      14.4377
-     ],
-     "q": "Náměstí Míru Christmas market Prague"
-    },
-    {
-     "t": "19:30",
-     "k": "eat",
-     "name": "Dinner in Žižkov",
-     "d": "A 20-minute walk from the market. Three Czech pubs and halls in Žižkov, the district with the most pubs per head in Prague (a claim locals make). Czech beer is cheap here.",
-     "opts": [
-      {
-       "n": "U Sadu, Škroupovo nám.",
-       "s": "neighbourhood pub just under the TV Tower; old-timers and young locals",
-       "ll": [
-        50.0818,
-        14.4498
-       ],
-       "q": "U Sadu Prague Škroupovo náměstí"
-      },
-      {
-       "n": "Pivnice U Jary, Žižkov",
-       "s": "casual Czech beer hall, well rated on Tripadvisor",
-       "ll": [
-        50.0866,
-        14.4521
-       ],
-       "q": "Pivnice U Jary Prague Žižkov"
-      },
-      {
-       "n": "Hostinec U Slovanské lípy, Žižkov",
-       "s": "hearty Czech dinner",
-       "ll": [
-        50.0857,
-        14.4528
-       ],
-       "q": "Hostinec U Slovanské lípy Prague"
-      }
-     ]
-    },
-    {
-     "t": "21:30",
-     "k": "bar",
-     "name": "Žižkov bars",
-     "d": "Three very different bars within ten minutes of each other. U Vystřelenýho Oka opens at 16:30 and the beer costs about 45 CZK; Bukowski's is a cocktail bar open from 19:00; Tiki Taky is a tiki bar that stays open late.",
-     "opts": [
-      {
-       "n": "U Vystřelenýho Oka, U Božích bojovníků 3",
-       "s": "legendary Žižkov pub under the Žižka statue",
-       "ll": [
-        50.0872,
-        14.4476
-       ],
-       "q": "U Vystřelenýho Oka Prague Žižkov"
-      },
-      {
-       "n": "Bukowski's Bar, Bořivojova 86",
-       "s": "cocktail bar, a favourite of locals and expats",
-       "ll": [
-        50.0852,
-        14.4439
-       ],
-       "q": "Bukowski's Bar Prague Bořivojova"
-      },
-      {
-       "n": "Tiki Taky, Cimburkova 22",
-       "s": "tiki bar, open late",
-       "ll": [
-        50.0864,
-        14.4488
-       ],
-       "q": "Tiki Taky Prague Cimburkova"
-      }
-     ]
+     "q": "Václav Havel Airport Prague",
+     "go": {
+      "m": "plane",
+      "by": "Flight FB302 to Sofia",
+      "time": "about 2 hours",
+      "d": ""
+     }
     }
    ]
   }
  ],
- "note": "The maps are approximate, not to scale, and routes are straight lines between stops. For the real street route use the “Open route” button. The less-known places come from several local guides and travel sites; coordinates are approximate, and opening hours, prices and dates come from public sources and may change. The “Photos” links open an image search."
+ "note": "The maps are approximate, not to scale, and routes are straight lines between stops. For the real street route use the “Open route” button. The group size is not known, so the plan has no numbers of people. The less-known places come from several local guides and travel sites; coordinates are approximate, and opening hours, prices and dates come from public sources and may change. The “Photos” links open an image search.",
+ "stay": {
+  "label": "Hotel",
+  "name": "Top Hotel Praha, Blažimská 1781/4, Chodov, in the south-east of Prague; this comes from a shared link and is not yet confirmed as the booked hotel, and the pin is approximate",
+  "url": "https://www.tophotel.cz",
+  "urlLabel": "Website",
+  "ll": [
+   50.0312,
+   14.4905
+  ],
+  "q": "Top Hotel Praha Blažimská 1781/4 Praha 4"
+ }
 }

@@ -76,7 +76,7 @@
   var ICON_OK = "M5 12.5l4.5 4.5L19 7.5";
   // Chats such as Instagram remember a link's preview by its address. Add 1 to SHARE_V whenever a preview (picture, title or text) changes,
   // so the copied link is a new address and shows the new preview instead of the remembered one.
-  var SHARE_V = 7;
+  var SHARE_V = 8;
   function shareUrl(path) { return location.origin + location.pathname.replace(/[^\/]*$/, "") + path + "?v=" + SHARE_V; }   // the share page of a city or day (a link with a preview)
   function copyButton(shareUrl) {
     var b = el("button", "icon-btn"); b.type = "button"; b.title = "Copy link"; b.setAttribute("aria-label", "Copy link");
@@ -505,7 +505,7 @@
     return wrap;
   }
 
-  var MODE = { tram: "Tram", bus: "Bus", taxi: "Taxi", train: "Train", walk: "Walk", plane: "Plane", ride: "Ride" };   // ride: any of several, the note says which
+  var MODE = { tram: "Tram", bus: "Bus", taxi: "Taxi", train: "Train", walk: "Walk", plane: "Plane", ride: "Ride", metro: "Metro" };   // ride: any of several, the note says which
   function day(C, D, stayLabel) {
     var i0 = C.days.indexOf(D);
     // Day bar: the stay, then every day; the current day is marked.
