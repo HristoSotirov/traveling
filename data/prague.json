@@ -675,8 +675,8 @@
     {
      "t": "21:15",
      "k": "bar",
-     "name": "The helmet bar, or two bars next to it",
-     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu; Black Angel's is a medieval cellar on the square. Ask in advance if there is a table for a big group.",
+     "name": "The helmet bar, or two cocktail bars close by",
+     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu (its sister bar, Shrink's Office, is a different bar on Jungmannova 11). The Alchemist Bar is near Můstek. Ask in advance if there is a table for a big group.",
      "opts": [
       {
        "n": "My People Bar, Michalská 970/20",
@@ -697,13 +697,13 @@
        "q": "AnonymouS Bar Prague Michalská"
       },
       {
-       "n": "Black Angel's Bar, Staroměstské nám. 29",
-       "s": "medieval cellar under the Hotel U Prince; enter through the hotel lobby",
+       "n": "The Alchemist Bar, Provaznická 386/1",
+       "s": "cocktail bar with showy drinks (flames, smoke); listings give 19:00–02:00 Sunday to Thursday, but sources differ, so check before going; about 7 minutes from Michalská, near Můstek",
        "ll": [
-        50.0877,
-        14.4216
+        50.0846,
+        14.4229
        ],
-       "q": "Black Angel's Bar Prague U Prince"
+       "q": "The Alchemist Bar Provaznická 1 Praha"
       }
      ],
      "go": {
