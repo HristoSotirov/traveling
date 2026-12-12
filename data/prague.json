@@ -288,8 +288,8 @@
     {
      "t": "21:00",
      "k": "bar",
-     "name": "Jazz or a late drink in Malá Strana",
-     "d": "Walk back over the lit Charles Bridge, with the castle above you. Three bars within five minutes of each other: a jazz and blues cellar, a long-running bar with many spirits, and a courtyard café-bar. Check the jazz programme.",
+     "name": "Jazz or a cocktail after dinner",
+     "d": "The Alchemist Bar is in the Old Town near Můstek (a short walk from dinner). A jazz and blues cellar and a long-running bar with many spirits are in Malá Strana, over the lit Charles Bridge with the castle above you. Check the jazz programme.",
      "opts": [
       {
        "n": "U Malého Glena, Karmelitská 23",
@@ -310,14 +310,13 @@
        "q": "Blue Light Bar Prague Josefská"
       },
       {
-       "n": "Café Club Míšeňská, Míšeňská 3",
-       "s": "courtyard café-bar, open until midnight",
+       "n": "The Alchemist Bar, Provaznická 386/1",
+       "s": "cocktail bar with showy drinks (flames, smoke); listings give 19:00–02:00 Sunday to Thursday, but sources differ, so check before going; about 7 minutes from Michalská, near Můstek",
        "ll": [
-        50.0877,
-        14.408
+        50.0846,
+        14.4229
        ],
-       "q": "Café Club Míšeňská Prague",
-       "id": "ChIJF5uR_uOUC0cRUtzknVj7Xqw"
+       "q": "The Alchemist Bar Provaznická 1 Praha"
       }
      ],
      "go": {
@@ -693,7 +692,7 @@
      "t": "21:15",
      "k": "bar",
      "name": "The helmet bar, or two cocktail bars close by",
-     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu (its sister bar, Shrink's Office, is a different bar on Jungmannova 11). The Alchemist Bar is near Můstek. Ask in advance if there is a table for a big group.",
+     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu (its sister bar, Shrink's Office, is a different bar on Jungmannova 11). Hemingway Bar is a classic cocktail bar about 10 minutes away. Ask in advance if there is a table for a big group.",
      "opts": [
       {
        "n": "My People Bar, Michalská 970/20",
@@ -714,13 +713,13 @@
        "q": "AnonymouS Bar Prague Michalská"
       },
       {
-       "n": "The Alchemist Bar, Provaznická 386/1",
-       "s": "cocktail bar with showy drinks (flames, smoke); listings give 19:00–02:00 Sunday to Thursday, but sources differ, so check before going; about 7 minutes from Michalská, near Můstek",
+       "n": "Hemingway Bar, Karolíny Světlé 26",
+       "s": "classic cocktail bar, open from the early evening; reserve a table, one guide says it stops taking reservations at 21:00 and has a queue by 22:00 at weekends",
        "ll": [
-        50.0846,
-        14.4229
+        50.0825,
+        14.4156
        ],
-       "q": "The Alchemist Bar Provaznická 1 Praha"
+       "q": "Hemingway Bar Karolíny Světlé 26 Praha"
       }
      ],
      "go": {
