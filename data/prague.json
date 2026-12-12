@@ -130,8 +130,8 @@
     {
      "t": "12:30",
      "k": "home",
-     "name": "Drop the bags at the hotel",
-     "d": "Check-in time is not confirmed (hotels usually start around 14:00), so if the room is not ready, leave the bags at the reception. The hotel is in Chodov, in the south-east, about 35 minutes by metro from the Old Town.",
+     "name": "Drop the bags, then leave the hotel at about 13:00",
+     "d": "Be at the hotel at about 12:30 and leave again at about 13:00 by metro (about 30 minutes to the Old Town). Check-in time is not confirmed (hotels usually start around 14:00), so if the room is not ready, leave the bags at the reception. If the bus is late, leave straight after dropping the bags; if it is early, you can leave earlier. The hotel is in Chodov, in the south-east, about 35 minutes by metro from the Old Town.",
      "ll": [
       50.0312,
       14.4905
@@ -349,8 +349,8 @@
     {
      "t": "09:30",
      "k": "home",
-     "name": "Breakfast and leave the hotel",
-     "d": "Whether breakfast is included is not known; if not, there is a big shopping centre by Chodov metro with cafés. The hotel is in Chodov, in the south-east.",
+     "name": "Leave the hotel at 09:30 by metro",
+     "d": "Breakfast first (whether it is included is not known; if not, there is a big shopping centre by Chodov metro with cafés), then leave at 09:30 by metro C to Vyšehrad (about 15 minutes, then a 10-minute walk). The hotel is in Chodov, in the south-east.",
      "ll": [
       50.0312,
       14.4905
@@ -504,10 +504,27 @@
    "theme": "The one sure full free day. The castle and the Strahov library in the morning, Petřín and Kampa in the afternoon with the sunset at about 15:50, then the Dancing House, a boat trip, dinner at U Dvou koček and the helmet bar. Drop Petřín or the boat if the day gets long.",
    "stops": [
     {
+     "t": "07:45",
+     "k": "home",
+     "name": "Leave the hotel at 07:45 by metro and tram",
+     "d": "The longest ride of the trip, about 55 minutes: metro C to Muzeum, metro A to Malostranská, then tram 22 uphill to the castle (or a 15-minute walk). Have breakfast before, or take it with you. Leave by 07:45 to be at the second courtyard of the castle before 9:00.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4",
+     "go": {
+      "m": "metro",
+      "by": "Metro C to Muzeum, metro A to Malostranská, then tram 22 to the castle",
+      "time": "about 55 min",
+      "d": "A taxi or Bolt from Chodov to the castle is about 30–40 minutes in the morning, if the group prefers it."
+     }
+    },
+    {
      "t": "08:45",
      "k": "palace",
      "name": "Prague Castle",
-     "d": "From the hotel: metro C to Muzeum, metro A to Malostranská, then tram 22 or a walk uphill, about 55 minutes in all; leave by 07:50. Be at the second courtyard before 9:00. The grounds are free from 6 to 22, paid buildings are open from 9 to 16. A Circuit B ticket is from 250 CZK, Circuit A from 350 CZK, valid for two days. Wednesday is one of the quietest days.",
+     "d": "Be at the second courtyard before 9:00. The grounds are free from 6 to 22, paid buildings are open from 9 to 16. A Circuit B ticket is from 250 CZK, Circuit A from 350 CZK, valid for two days. Wednesday is one of the quietest days.",
      "ll": [
       50.0909,
       14.4005
@@ -735,7 +752,7 @@
     {
      "t": "07:45",
      "k": "home",
-     "name": "Check out and leave for the airport",
+     "name": "Leave the hotel at 07:45 by taxi",
      "d": "Be at the airport about two hours before the flight, so by about 09:55 (check this on the ticket and on the airline's page). Pack the night before.",
      "ll": [
       50.0312,
