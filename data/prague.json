@@ -655,8 +655,8 @@
     {
      "t": "19:00",
      "k": "eat",
-     "name": "Dinner in the Old Town",
-     "d": "U Dvou koček is a beer hall with Pilsner Urquell on tap; the other two are repeats from other days and are close to it. For a group of unknown size, call a day before and ask for a long table.",
+     "name": "Dinner in the Old Town, or at the medieval tavern under the castle",
+     "d": "U Dvou koček is a beer hall with Pilsner Urquell on tap; two others are repeats from other days and are close to it. U Krále Brabantského is the fourth choice: a medieval tavern under the castle with a grill and a show from 19:00, but far from the Old Town, so the bar after dinner moves to about 22:30. For a group of unknown size, call a day before and ask for a long table.",
      "opts": [
       {
        "n": "U Dvou koček, Uhelný trh 415/10",
@@ -685,6 +685,15 @@
        ],
        "q": "Restaurace Mincovna Prague",
        "id": "ChIJm2N1DumUC0cR_7qczhYWur4"
+      },
+      {
+       "n": "U Krále Brabantského, Thunovská 198/15",
+       "s": "medieval tavern under the castle where everything is cooked on an open fire grill; the medieval show runs Tuesday to Sunday, 19:00–22:00; open daily from 11:00 (closes 23:00, or 24:00 on Friday and Saturday); it is about 25–30 minutes from the Old Town, so this choice pushes the bar later; reserve (info@krcmabrabant.cz, +420 602 524 725) and ask about a group deposit",
+       "ll": [
+        50.0893,
+        14.4045
+       ],
+       "q": "U Krále Brabantského Thunovská 198/15 Praha"
       }
      ]
     },
