@@ -130,8 +130,8 @@
     {
      "t": "12:30",
      "k": "home",
-     "name": "Drop the bags at the hotel",
-     "d": "Check-in time is not confirmed (hotels usually start around 14:00), so if the room is not ready, leave the bags at the reception. The hotel is in Chodov, in the south-east, about 35 minutes by metro from the Old Town.",
+     "name": "Drop the bags, then leave the hotel at about 13:00",
+     "d": "Be at the hotel at about 12:30 and leave again at about 13:00 by metro (about 30 minutes to the Old Town). Check-in time is not confirmed (hotels usually start around 14:00), so if the room is not ready, leave the bags at the reception. If the bus is late, leave straight after dropping the bags; if it is early, you can leave earlier. The hotel is in Chodov, in the south-east, about 35 minutes by metro from the Old Town.",
      "ll": [
       50.0312,
       14.4905
@@ -288,8 +288,8 @@
     {
      "t": "21:00",
      "k": "bar",
-     "name": "Jazz or a late drink in Malá Strana",
-     "d": "Walk back over the lit Charles Bridge, with the castle above you. Three bars within five minutes of each other: a jazz and blues cellar, a long-running bar with many spirits, and a courtyard café-bar. Check the jazz programme.",
+     "name": "Jazz or a cocktail after dinner",
+     "d": "The Alchemist Bar is in the Old Town near Můstek (a short walk from dinner). A jazz and blues cellar and a long-running bar with many spirits are in Malá Strana, over the lit Charles Bridge with the castle above you. Check the jazz programme.",
      "opts": [
       {
        "n": "U Malého Glena, Karmelitská 23",
@@ -310,14 +310,13 @@
        "q": "Blue Light Bar Prague Josefská"
       },
       {
-       "n": "Café Club Míšeňská, Míšeňská 3",
-       "s": "courtyard café-bar, open until midnight",
+       "n": "The Alchemist Bar, Provaznická 386/1",
+       "s": "cocktail bar with showy drinks (flames, smoke); listings give 19:00–02:00 Sunday to Thursday, but sources differ, so check before going; about 7 minutes from Michalská, near Můstek",
        "ll": [
-        50.0877,
-        14.408
+        50.0846,
+        14.4229
        ],
-       "q": "Café Club Míšeňská Prague",
-       "id": "ChIJF5uR_uOUC0cRUtzknVj7Xqw"
+       "q": "The Alchemist Bar Provaznická 1 Praha"
       }
      ],
      "go": {
@@ -349,8 +348,8 @@
     {
      "t": "09:30",
      "k": "home",
-     "name": "Breakfast and leave the hotel",
-     "d": "Whether breakfast is included is not known; if not, there is a big shopping centre by Chodov metro with cafés. The hotel is in Chodov, in the south-east.",
+     "name": "Leave the hotel at 09:30 by metro",
+     "d": "Breakfast first (whether it is included is not known; if not, there is a big shopping centre by Chodov metro with cafés), then leave at 09:30 by metro C to Vyšehrad (about 15 minutes, then a 10-minute walk). The hotel is in Chodov, in the south-east.",
      "ll": [
       50.0312,
       14.4905
@@ -504,10 +503,27 @@
    "theme": "The one sure full free day. The castle and the Strahov library in the morning, Petřín and Kampa in the afternoon with the sunset at about 15:50, then the Dancing House, a boat trip, dinner at U Dvou koček and the helmet bar. Drop Petřín or the boat if the day gets long.",
    "stops": [
     {
+     "t": "07:45",
+     "k": "home",
+     "name": "Leave the hotel at 07:45 by metro and tram",
+     "d": "The longest ride of the trip, about 55 minutes: metro C to Muzeum, metro A to Malostranská, then tram 22 uphill to the castle (or a 15-minute walk). Have breakfast before, or take it with you. Leave by 07:45 to be at the second courtyard of the castle before 9:00.",
+     "ll": [
+      50.0312,
+      14.4905
+     ],
+     "q": "Top Hotel Praha Blažimská 1781/4 Praha 4",
+     "go": {
+      "m": "metro",
+      "by": "Metro C to Muzeum, metro A to Malostranská, then tram 22 to the castle",
+      "time": "about 55 min",
+      "d": "A taxi or Bolt from Chodov to the castle is about 30–40 minutes in the morning, if the group prefers it."
+     }
+    },
+    {
      "t": "08:45",
      "k": "palace",
      "name": "Prague Castle",
-     "d": "From the hotel: metro C to Muzeum, metro A to Malostranská, then tram 22 or a walk uphill, about 55 minutes in all; leave by 07:50. Be at the second courtyard before 9:00. The grounds are free from 6 to 22, paid buildings are open from 9 to 16. A Circuit B ticket is from 250 CZK, Circuit A from 350 CZK, valid for two days. Wednesday is one of the quietest days.",
+     "d": "Be at the second courtyard before 9:00. The grounds are free from 6 to 22, paid buildings are open from 9 to 16. A Circuit B ticket is from 250 CZK, Circuit A from 350 CZK, valid for two days. Wednesday is one of the quietest days.",
      "ll": [
       50.0909,
       14.4005
@@ -676,7 +692,7 @@
      "t": "21:15",
      "k": "bar",
      "name": "The helmet bar, or two cocktail bars close by",
-     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu (its sister bar, Shrink's Office, is a different bar on Jungmannova 11). The Alchemist Bar is near Můstek. Ask in advance if there is a table for a big group.",
+     "d": "My People Bar is the helmet bar. AnonymouS Bar is next door on Michalská, with a hacker theme and a puzzle menu (its sister bar, Shrink's Office, is a different bar on Jungmannova 11). Hemingway Bar is a classic cocktail bar about 10 minutes away. Ask in advance if there is a table for a big group.",
      "opts": [
       {
        "n": "My People Bar, Michalská 970/20",
@@ -697,13 +713,13 @@
        "q": "AnonymouS Bar Prague Michalská"
       },
       {
-       "n": "The Alchemist Bar, Provaznická 386/1",
-       "s": "cocktail bar with showy drinks (flames, smoke); listings give 19:00–02:00 Sunday to Thursday, but sources differ, so check before going; about 7 minutes from Michalská, near Můstek",
+       "n": "Hemingway Bar, Karolíny Světlé 26",
+       "s": "classic cocktail bar, open from the early evening; reserve a table, one guide says it stops taking reservations at 21:00 and has a queue by 22:00 at weekends",
        "ll": [
-        50.0846,
-        14.4229
+        50.0825,
+        14.4156
        ],
-       "q": "The Alchemist Bar Provaznická 1 Praha"
+       "q": "Hemingway Bar Karolíny Světlé 26 Praha"
       }
      ],
      "go": {
@@ -735,7 +751,7 @@
     {
      "t": "07:45",
      "k": "home",
-     "name": "Check out and leave for the airport",
+     "name": "Leave the hotel at 07:45 by taxi",
      "d": "Be at the airport about two hours before the flight, so by about 09:55 (check this on the ticket and on the airline's page). Pack the night before.",
      "ll": [
       50.0312,
