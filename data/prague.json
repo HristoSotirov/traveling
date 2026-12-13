@@ -235,7 +235,24 @@
       50.0865,
       14.4114
      ],
-     "q": "Charles Bridge Prague"
+     "q": "Charles Bridge Prague",
+     "go": {
+      "m": "walk",
+      "by": "Walk to Novotného lávka",
+      "time": "about 5 min",
+      "d": "Back from the bridge on the Old Town side, next to the Smetana Museum."
+     }
+    },
+    {
+     "t": "16:15",
+     "k": "bar",
+     "name": "Ice Pub Prague, a short visit",
+     "d": "A bar made of ice at the Old Town end of Charles Bridge (Novotného lávka 5): you get a thermal jacket and gloves and stay in 20-minute slots that start on the hour or half hour. The official site gives daily hours of 12:00–21:00 for the day visit (one drink included, about 300 CZK) and a night option from 21:00 with club admission and a cocktail (160 CZK); resellers quote about 12 euro. Hours and prices vary by source, so check on the official site or by phone (+420 222 220 502) and book a slot if the group is big. Here it is a 20-minute stop between the bridge and the market.",
+     "ll": [
+      50.0858,
+      14.4143
+     ],
+     "q": "Ice Pub Prague Novotného lávka 5"
     },
     {
      "t": "16:45",
