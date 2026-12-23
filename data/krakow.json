@@ -284,7 +284,7 @@
      "t": "21:00",
      "k": "bar",
      "name": "Cocktails, then back to the hotel",
-     "d": "Three bars within 5 minutes of the square, and a games pub 10 minutes away.",
+     "d": "Three bars within 5 minutes of the square, and a games pub 10 minutes away. The Piano Rouge is a fifth choice, with live music in the evening, on the square itself.",
      "opts": [
       {
        "n": "TAG, Podwale 7",
@@ -321,6 +321,15 @@
         19.93015
        ],
        "q": "Cosmic Games Pub Karmelicka 27 Kraków"
+      },
+      {
+       "n": "The Piano Rouge, Rynek Główny 46",
+       "s": "restaurant and bar on the Main Square with live piano jazz, pop and soul, said to run from 21:00 to midnight (one guide; the concert room); hours differ by source (some say closing at 23:00 on weekdays, others 02:00), so check, and phone +48 790 730 454 from a listing for a table; the pin is approximate",
+       "ll": [
+        50.0626,
+        19.9366
+       ],
+       "q": "The Piano Rouge Rynek Główny 46 Kraków"
       }
      ],
      "go": {
