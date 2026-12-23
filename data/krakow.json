@@ -1182,8 +1182,8 @@
     {
      "t": "18:00",
      "k": "eat",
-     "name": "Last dinner",
-     "d": "In Kazimierz. Book ahead and check that they are open on 1 January.",
+     "name": "Last dinner, with a former prayer house as a fourth choice",
+     "d": "In Kazimierz. Hevre is the fourth choice, a restaurant in a former prayer house. Book ahead and check that they are open on 1 January.",
      "opts": [
       {
        "n": "Hamsa, Szeroka 2",
@@ -1211,6 +1211,15 @@
         19.946
        ],
        "q": "Pierogi MR Vincent Bożego Ciała 12 Kraków"
+      },
+      {
+       "n": "Hevre, Meiselsa 18",
+       "s": "a restaurant and bar in a former Jewish prayer house, with peeling 19th-century frescoes and chandeliers (the TikTok does not name the place, so check that this is the one); listings give about 10:00 to midnight, and the kitchen may stop earlier, so check the menu and the hours for 1 January",
+       "ll": [
+        50.0509,
+        19.9449
+       ],
+       "q": "Hevre Meiselsa 18 Kraków"
       }
      ]
     },
