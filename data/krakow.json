@@ -405,7 +405,7 @@
      "t": "09:30",
      "k": "palace",
      "name": "Wawel Castle: the Wawel for Enthusiasts ticket, entry at 09:30",
-     "d": "The ticket is the Wawel for Enthusiasts with entry at 09:30, and the plan is to be out of the castle by 13:00, about 3.5 hours. Be at The Lost Wawel by about 09:15: the official page says the paper ticket is collected there and that the entrance time on the ticket must be observed. From Stary Kleparz walk the Royal Route down Grodzka (about 25 minutes); Chimney Cake Bakery at Św. Gertrudy 24 is on the way. The ticket (199 zł, 149 zł reduced) covers all exhibitions open that day, with an audio guide for the Royal Private Apartments, the State Rooms, the Crown Treasury, the Armoury and the Castle Underground, plus the climb of the Sandomierska Tower and the exit through the Dragon's Den; the official page says about 5 hours, so with 3.5 hours do the big rooms first and keep the tower and the Dragon's Den exit for last, because the exit leads down towards the Vistula. Not confirmed: whether it includes the Between the Walls exhibition, whether the cathedral and its tombs are included (one source says it has a separate ticket), whether the Dragon's Den is open in winter, and whether any exhibition has its own time on the ticket. The hill and the arcaded courtyard are free. The castle is open Tuesday to Sunday 9:00–17:00 and closed on 1 January. After the exit walk along the river to Kazimierz.",
+     "d": "The ticket is the Wawel for Enthusiasts with entry at 09:30, and the plan is to be out of the castle by 13:00, about 3.5 hours. Be at The Lost Wawel by about 09:15: the official page says the paper ticket is collected there and that the entrance time on the ticket must be observed. From Stary Kleparz walk the Royal Route down Grodzka (about 25 minutes); Chimney Cake Bakery at Św. Gertrudy 24 is on the way. The ticket (199 zł, 149 zł reduced) covers all exhibitions open that day, with an audio guide for the Royal Private Apartments, the State Rooms, the Crown Treasury, the Armoury and the Castle Underground, plus the climb of the Sandomierska Tower and the exit through the Dragon's Den; the official page says about 5 hours, so with 3.5 hours do the big rooms first and keep the tower and the Dragon's Den exit for last, because the exit leads down towards the Vistula. Not confirmed: whether it includes the Between the Walls exhibition, whether the cathedral and its tombs are included (one source says it has a separate ticket), whether the Dragon's Den is open in winter, and whether any exhibition has its own time on the ticket. The hill and the arcaded courtyard are free. The castle is open Tuesday to Sunday 9:00–17:00 and closed on 1 January. The dragon statue by the river breathes fire every few minutes; whether it does in winter is not confirmed. After the exit walk along the river to Kazimierz.",
      "ll": [
       50.054,
       19.9354
@@ -942,14 +942,31 @@
       }
      ],
      "go": {
-      "m": "tram",
-      "by": "Tram 12 back to Park Wodny",
-      "time": "about 25 min",
-      "d": "From the Podwale or Basztowa stops. Holiday-eve timetables can be thinner; check Jakdojade."
+      "m": "walk",
+      "by": "Walk to the Main Square",
+      "time": "about 10 min",
+      "d": "Through the Old Town to the square, past the Christmas market."
      }
     },
     {
-     "t": "15:30",
+     "t": "15:15",
+     "k": "church",
+     "name": "St Mary's Basilica and the Cloth Hall",
+     "d": "Two sights of the Main Square in about 45 minutes, in daylight (sunset around 15:45). St Mary's Basilica, with the Veit Stoss altarpiece, one of the largest Gothic altars in Europe: the official site says tourists can visit outside services, and on Sundays and holidays the altar opens from 14:10 to 18:00; a ticket is about 20 zł (one listing says 15 zł), sold at the visitor desk on the day, not in advance. Check the hours for 31 December and the Mass times at mariacki.com. The tower is closed from November to April, so the hourly trumpet call is not a tower visit; I did not find whether it is still played in winter. The Cloth Hall (Sukiennice) is the long hall in the middle of the square: the ground floor is free, with stalls of amber, wooden boxes and souvenirs, and the upper floor has the Gallery of 19th-Century Polish Art (Tuesday to Sunday 10:00–18:00, last entry about 17:40, 35 zł, 25 zł reduced, from a listing checked in October; holiday hours may differ, see mnk.pl). The crowd gathers in front of it at midnight.",
+     "ll": [
+      50.0616,
+      19.9394
+     ],
+     "q": "Bazylika Mariacka Kraków",
+     "go": {
+      "m": "tram",
+      "by": "Tram 12 from Podwale or Basztowa back to Park Wodny",
+      "time": "about 25 min",
+      "d": "Holiday-eve timetables can be thinner; check Jakdojade."
+     }
+    },
+    {
+     "t": "16:30",
      "k": "home",
      "name": "Nap and get ready",
      "d": "Rest before a long night: dinner is booked for 20:30 and midnight is on the Main Square. Charge your phones and agree on a meeting point in case you lose each other (mobile networks get slow at midnight).",
