@@ -740,7 +740,7 @@
      "t": "22:30",
      "k": "bar",
      "name": "Bar and club night",
-     "d": "Black Gallery and Wódka are on the same street as Moaburger, a minute apart; Prozak 2.0 is 5 minutes away. Start with vodka shots, then go on. Check Prozak's programme and entry fee on its page.",
+     "d": "Black Gallery and the Mikołajska vodka bar are on the same street as Moaburger, a minute apart; Prozak 2.0 is 5 minutes away. Start with vodka shots, then go on. The vodka bar takes walk-ins only and recommends its Kazimierz branch for a group of eight, which is a 5-minute Bolt ride away. Check Prozak's programme and entry fee on its page.",
      "opts": [
       {
        "n": "Black Gallery, Mikołajska 24",
@@ -753,12 +753,21 @@
       },
       {
        "n": "Wódka Cafe Bar, Mikołajska 5",
-       "s": "tiny vodka bar with about a hundred flavoured vodkas, from fig and wild rose to salted caramel; order a tasting flight of shots",
+       "s": "tiny vodka bar with about a hundred flavoured vodkas, from fig and wild rose to salted caramel; order a tasting flight of six shots; the bar answered by email that it takes walk-ins only and recommends its Kazimierz branch for a group this size",
        "ll": [
         50.06127,
         19.94152
        ],
        "q": "Wódka Cafe Bar Mikołajska 5 Kraków"
+      },
+      {
+       "n": "Wódka Cafe Bar Kazimierz, Meiselsa 15",
+       "s": "the same vodka bar's second branch, in Schindler's Passage in Kazimierz, recommended by the bar for a group of eight; walk-ins only, so no table can be booked, and its hours and menu for 30 December are not confirmed; about 15 to 20 minutes on foot from Mikołajska, or 5 minutes by Bolt; the pin is approximate",
+       "ll": [
+        50.0511,
+        19.9456
+       ],
+       "q": "Wódka Cafe Bar Meiselsa 15 Kraków"
       },
       {
        "n": "Prozak 2.0, Plac Dominikański 6",
